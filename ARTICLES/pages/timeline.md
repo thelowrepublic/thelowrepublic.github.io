@@ -122,6 +122,7 @@ The dated events of the Low Republic, from the ancient past to the end of 2 ABY.
 ### 11 BBY
 
 - The Convention closed. Emergency powers now expired after ninety days unless the Senate voted to keep them. No general has led troops in person since, with Obi-Wan Kenobi the sole exception.
+- The Convention had reorganised the Republic's institutions, among them [[Republic Intelligence]] and the forces of law.
 - [[Mon Mothma]] became the first Chancellor to serve under the new charter.
 - The Investigative Office exposed the Geonosis Programme at roughly eleven percent built. Vehn was impeached. The hull was scrapped.
 - Yularen opened a file on the Outland Command accounts.
@@ -223,7 +224,7 @@ The dated events of the Low Republic, from the ancient past to the end of 2 ABY.
 - Thrawn took command of the Union's fleet.
 - The Union's campaign against Collective infiltration began. Eriadu was put under curfew.
 - [[Bo-Katan Kryze]] fully took the north of Mandalore. Over the following year, Death Watch reopened the armouries in the south.
-- The Judicial Forces were revived after forty years of neglect.
+- The Judicial Forces were properly funded after decades of neglect.
 - The Templars embedded Quinlan Vos inside the Shadow Collective. They did not inform Ossus.
 - Luke Skywalker left Kenobi's command and was listed as rogue. In reality, Kenobi sent him.
 - [[Dedra Meero]] compiled Anakin Skywalker's forty-one confirmed appearances. The paper was not published, and she was reassigned. See [[Anakin Skywalker#The record]].

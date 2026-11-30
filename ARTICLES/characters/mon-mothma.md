@@ -32,7 +32,7 @@ Mon Mothma represented Chandrila in the Senate during the Clone Wars. She oppose
 
 *Main article: [[The Republic Remade#Administrations]]*
 
-She followed Ars Vehn, the only Chancellor the Senate has ever managed to remove. Mon Mothma was the first Chancellor to serve under the new [[The Republic Remade#The Constitutional Convention, 13–11 BBY|charter]]. She put the new charter into practice with complete competence, and lost the office six weeks after Yavin to [[Sevrin Dal]]. Dal was elected six weeks after Yavin on an open promise of revenge.
+She followed Ars Vehn, the only Chancellor the Senate has managed to remove since Finis Valorum. Mon Mothma was the first Chancellor to serve under the new [[The Republic Remade#The Constitutional Convention, 13–11 BBY|charter]]. She put the new charter into practice with complete competence, and lost the office six weeks after Yavin to [[Sevrin Dal]]. Dal was elected six weeks after Yavin on an open promise of revenge.
 
 ## In 2 ABY
 

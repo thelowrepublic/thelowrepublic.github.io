@@ -54,7 +54,7 @@ The [[The Republic Remade#The Constitutional Convention, 13–11 BBY|ninety-day 
 
 ## What each side fields
 
-What the Republic has grown since Yavin is not the [[The Republic Corps|Corps]]. The [[The Judicial Forces and the Sector Rangers|Judicial Forces]] were revived in 1 ABY after forty years of neglect and the Sector Rangers were properly funded for the first time in a century. The Ministry now spends the most on intel, private detectives, bounty hunters and security funds.
+What the Republic has grown since Yavin is not the [[The Republic Corps|Corps]]. The [[The Judicial Forces and the Sector Rangers|Judicial Forces]] were properly funded in 1 ABY after decades of neglect, and the Sector Rangers for the first time in a century. The Ministry now spends the most on intel, private detectives, bounty hunters and security funds.
 
 Its anti-Force programmes are the strangest line in the budget, fuelled by the paranoia of the [[The Nightborn|Nightborn]] rising to prominence. Over a year and a great deal of money have gone into securing and cordoning off the planet [[Myrkr]] to gather ysalamiri, a species of lizards that push the Force out of a bubble around them, and roughly two hundred of those are currently alive off-world. Cortosis-weave gauntlets are standard issue to escort units that expect to run into Nightborn. They will short out a lightsaber for about eight seconds, which is long enough. Taozin nodules, which hide a wearer from Force detection, are prohibited to Republic personnel and are worn by perhaps a third of [[Republic Intelligence]]. Lastly, a lot of budget goes into finding and securing any Sith ruins, so that Nightborn don't get to them first.
 

@@ -25,9 +25,13 @@ infobox:
 
 The **Judicial Forces** and the **Sector Rangers** are the [[The Galactic Republic|Republic]]'s officers of the law and its patrols, and it is they, rather than the [[The Republic Corps|Corps]], who carry its weight on the ground. Most of the fighting in the [[The Shadow War|Shadow War]] falls to them.
 
+## Reorganisation, 13–11 BBY
+
+Before the [[The Republic Remade#The Constitutional Convention, 13–11 BBY|Constitutional Convention]], the Judicial Department answered only to the Chancellor's office, and the Sector Rangers were a small branch of it that pursued criminals too dangerous for local law. The Judicial Forces had lost their military duties to the clone army in the Clone Wars, and what remained of them were investigators. The Convention took the Department out of the Chancellor's reach and placed it under the Ministry of Security, and made the Sector Rangers a force of their own, answering to the Ministry directly. The [[Senate Stances#The Republic Reformists|Republic Reformists]] count it among their first victories.
+
 ## Revival, 1 ABY
 
-What the Republic has grown since [[The Battle of Yavin|Yavin]] is not the [[The Republic Corps|Corps]]. The Judicial Forces were revived in 1 ABY after forty years of neglect and the Sector Rangers were properly funded for the first time in a century. The Ministry now spends the most on intel, private detectives, bounty hunters and security funds.
+What the Republic has grown since [[The Battle of Yavin|Yavin]] is not the [[The Republic Corps|Corps]]. The Convention had revitalised both forces on paper, but the money only followed after Yavin. The Judicial Forces were properly funded in 1 ABY after decades of neglect, and the Sector Rangers for the first time in a century. The Ministry now spends the most on intel, private detectives, bounty hunters and security funds.
 
 ## The two forces
 

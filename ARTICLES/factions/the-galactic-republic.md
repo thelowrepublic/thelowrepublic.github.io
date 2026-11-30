@@ -34,6 +34,8 @@ The Constitutional Convention of 13 to 11 BBY wrote the charter the Republic now
 
 What it achieved: emergency powers now expired automatically after ninety days unless the Senate voted to keep them, with no exceptions written in for any reason. Corporations were barred from holding Senate seats. The army and navy became permanent and answered to a civilian ministry rather than to the Chancellor. The courts were put out of the Chancellor's reach. And a standing Investigative Office was set up with the power to demand any record the government held.
 
+The Convention also reorganised the Republic's institutions, dividing responsibilities more clearly and flattening the hierarchy of power, and it is counted among the first victories of the [[Senate Stances#The Republic Reformists|Republic Reformists]]. It revitalised the [[The Judicial Forces and the Sector Rangers|Judicial Forces and the Sector Rangers]], and merged the military-focused [[Republic Intelligence]] and the Senate Bureau of Intelligence into the Strategic Information Service, answerable to both the Senate and the Investigative Office.
+
 The Convention also chose to say nothing whatsoever about how a sector might leave the Republic. The argument that won was that writing down a way out is an invitation to use it. So nothing was written down, keeping the status quo of no legal way to secede from the Republic. This turned out to prevent nothing.
 
 ## The Chancellors
@@ -46,7 +48,7 @@ The Convention also chose to say nothing whatsoever about how a sector might lea
 - 11 BBY – 0 ABY: [[Mon Mothma]]
 - 0 ABY – present: [[Sevrin Dal]]
 
-A Chancellor can be removed by the Senate on a two-thirds vote. Vehn is the only one it has ever managed. He was impeached in 11 BBY, when the Investigative Office exposed the [[The Republic Remade#The Geonosis Programme|Geonosis Programme]]. Three motions have been filed against Dal in two years. The best of them reached forty-one percent. All three came from the [[Senate Stances#The Rim self-rule bloc|Rim self-rule bloc]], and all three raised the number of sectors thinking about leaving.
+A Chancellor can be removed by the Senate on a two-thirds vote. Vehn is the only one it has managed since Finis Valorum. He was impeached in 11 BBY, when the Investigative Office exposed the [[The Republic Remade#The Geonosis Programme|Geonosis Programme]]. Three motions have been filed against Dal in two years. The best of them reached forty-one percent. All three came from the [[Senate Stances#The Rim self-rule bloc|Rim self-rule bloc]], and all three raised the number of sectors thinking about leaving.
 
 Dal is a Crystanian Rybet and a [[Senate Stances|Traditionalist]]. Dal was elected six weeks after [[The Battle of Yavin|Yavin]] on an open promise of revenge. He won with one sentence: the Republic would find the people responsible for Yavin and finish them. Two years on he has finished nobody.
 

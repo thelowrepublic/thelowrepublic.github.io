@@ -25,7 +25,7 @@ They are right that the charter works as written and right that the secessions b
 
 The Republic Reformists hold that the idea of the Republic is sound but its machinery is not. Centuries of law have compounded into something nobody can read, and it fails more the closer to the edge of the galaxy you are. Their answer is to rebuild the system from the ground up, so that distance from the Core stops deciding how fairly a world is treated. Sectors would then want to stay. [[Bail Organa]], Chancellor from 19 to 14 BBY, is of the Republic Reformist stance. So is [[Mon Mothma]], Chancellor from 11 BBY to 0 ABY.
 
-They have real results behind them, and several hundred archaic rules have been replaced with ones people can follow. In private they admit what finishing this process would cost. A generation of work, and the money that the Republic is spending on the war. They have never said what all the sectors that want to leave are supposed to do in the meantime.
+They have real results behind them, and several hundred archaic rules have been replaced with ones people can follow. They count the reorganisation of the Republic's institutions at the [[The Republic Remade#The Constitutional Convention, 13–11 BBY|Constitutional Convention]] among their first victories, though the stance had no name yet. In private they admit what finishing this process would cost. A generation of work, and the money that the Republic is spending on the war. They have never said what all the sectors that want to leave are supposed to do in the meantime.
 
 ## The Core Isolationists
 

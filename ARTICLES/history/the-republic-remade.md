@@ -36,7 +36,7 @@ After the death of [[The Death of Palpatine|Palpatine]] in 19 BBY, **the Republi
 
 Organa governed through the war's continuation, the [[The Long War|trials]] and the [[The Kamino Findings|Kamino findings]]. He stepped down exhausted, having pleased nobody. Vehn, a former sector admiral, won on public exhaustion and governed as the Security faction's man. Mon Mothma was the first Chancellor to serve under the new charter. Dal was elected six weeks after [[The Battle of Yavin|Yavin]] on an open promise of revenge.
 
-A Chancellor can be removed by the Senate on a two-thirds vote. Vehn is the only one it has ever managed. Three motions have been filed against Dal in two years. The best of them reached forty-one percent. All three came from the [[Senate Stances#The Rim self-rule bloc|Rim self-rule bloc]], and all three raised the number of sectors thinking about leaving.
+A Chancellor can be removed by the Senate on a two-thirds vote. Vehn is the only one it has managed since Finis Valorum. Three motions have been filed against Dal in two years. The best of them reached forty-one percent. All three came from the [[Senate Stances#The Rim self-rule bloc|Rim self-rule bloc]], and all three raised the number of sectors thinking about leaving.
 
 ## The Constitutional Convention, 13–11 BBY
 
@@ -46,7 +46,11 @@ It met under a Security government, which is the main reason it produced rules w
 
 What it achieved: emergency powers now expired automatically after ninety days unless the Senate voted to keep them, with no exceptions written in for any reason. Corporations were barred from holding Senate seats. The army and navy became permanent and answered to a civilian ministry rather than to the Chancellor. The courts were put out of the Chancellor's reach. And a standing [[The Galactic Republic#The Investigative Office|Investigative Office]] was set up with the power to demand any record the government held.
 
+It also reorganised the institutions of the Republic, to divide responsibilities between them more clearly and to make the structure of power less hierarchical. The old departments became ministries answerable to the Senate. The reform-minded senators who would later be called the [[Senate Stances#The Republic Reformists|Republic Reformists]] count it as one of their first victories. Among much else, it revitalised the [[The Judicial Forces and the Sector Rangers|Judicial Forces and the Sector Rangers]], and reformed the military-focused [[Republic Intelligence]] into the Strategic Information Service, folding the Senate Bureau of Intelligence into it as well. The new service carries less military overhead and is more strictly answerable to both the Senate and the Investigative Office, though it is still commonly called by its old name.
+
 What it failed at: giving the [[Galactic regions#The Outer Rim|Outer Rim]] more seats, which the Core worlds voted down; getting rid of appointed sector governors; freeing the Jedi from the ordinary courts; and writing any law against slavery that could actually be enforced in or near [[Galactic regions#Hutt Space|Hutt space]].
+
+Keeping the sector governors was another half-measure the Senate was forced to accept. The office was Palpatine's design, but during the [[The Long War|Long War]] many governors kept their sectors stable, which made the war easier on the Republic as a whole. After the war the Republic slowly and meticulously dismantled the governorships where it could, mostly among the Core worlds. Many sectors of the Mid and Outer Rim simply fared better with a governor in charge, and they were left as they were.
 
 The Convention also chose to say nothing whatsoever about how a sector might leave the Republic. The argument that won was that writing down a way out is an invitation to use it. So nothing was written down, keeping the status quo of no legal way to secede from the Republic. This turned out to prevent nothing.
 

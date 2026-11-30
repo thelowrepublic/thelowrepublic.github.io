@@ -69,7 +69,7 @@ Short definitions of the names and terms used across the wiki. Each one links to
 | Path of Light | A murder cult that holds the prophecy about Anakin Skywalker being the Chosen One to be real. | [[The Path of Light]] |
 | Reconstitution | The years from 18 to 12 BBY in which the clone army was dismissed and replaced by a recruited one. | [[The Manumission Act#The Reconstitution, 18–12 BBY]] |
 | Republic Corps | The Republic's recruited army, raised from 18 BBY. | [[The Republic Corps]] |
-| Republic Intelligence | The Republic's intelligence service, also called the Strategic Information Service or the SIS. | [[Republic Intelligence]] |
+| Republic Intelligence | The Republic's intelligence service, officially the Strategic Information Service, or SIS, since the Constitutional Convention. | [[Republic Intelligence]] |
 | Republic Reformists | The Senate stance that wants the Republic's machinery rebuilt from the ground up. | [[Senate Stances]] |
 | Rim self-rule bloc | The Senate bloc led by Lux Bonteri. It votes with the Core Isolationists. | [[Senate Stances]] |
 | Sector Rangers | The Republic's localised armed force that patrols ports, roads, outlying settlements and the lanes between worlds. | [[The Judicial Forces and the Sector Rangers]] |

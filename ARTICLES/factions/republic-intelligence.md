@@ -9,7 +9,7 @@ canon: false
 tags:
   affiliation: [Republic Intelligence, Galactic Republic]
   period: [15 BBY–0 ABY, Shadow War]
-redirects: [SIS, Strategic Information Service]
+redirects: [SIS, Strategic Information Service, "Senate Bureau of Intelligence#The reform, 13–11 BBY", "SBI#The reform, 13–11 BBY"]
 infobox:
   image: "republic-intelligence.svg"
   image_caption: ""
@@ -22,7 +22,13 @@ infobox:
   status: Active
 ---
 
-**Republic Intelligence** is the intelligence service of the [[The Galactic Republic|Republic]]. It is also called the Strategic Information Service, or the SIS. [[Wullf Yularen]] has directed the reformed service since 12 BBY.
+**Republic Intelligence** is the intelligence service of the [[The Galactic Republic|Republic]]. Since the [[The Republic Remade#The Constitutional Convention, 13–11 BBY|Constitutional Convention]] its official name has been the Strategic Information Service, or SIS, though nearly everyone still calls it Republic Intelligence. [[Wullf Yularen]] has directed the reformed service since 12 BBY.
+
+## The reform, 13–11 BBY
+
+*Main article: [[The Republic Remade#The Constitutional Convention, 13–11 BBY]]*
+
+Republic Intelligence was built as a military service, to serve the war against the Confederacy. The Constitutional Convention reformed it into the Strategic Information Service, and folded the Senate Bureau of Intelligence, the Senate's own civilian service, into it as well. The new service carries far less military overhead, and it is more strictly answerable to both the Senate and the [[The Galactic Republic#The Investigative Office|Investigative Office]], which can demand any record it holds. [[Wullf Yularen]] became director of the reformed service in 12 BBY.
 
 ## The Outland Command file, 11–1 BBY
 
@@ -60,7 +66,7 @@ Republic Intelligence rates [[Nadi Orl]], the Collective's chief of accounts, th
 
 ## In 2 ABY
 
-What the Republic has grown since [[The Battle of Yavin|Yavin]] is not the [[The Republic Corps|Corps]]. The [[The Judicial Forces and the Sector Rangers|Judicial Forces]] were revived in 1 ABY after forty years of neglect and the Sector Rangers were properly funded for the first time in a century. The Ministry now spends the most on intel, private detectives, bounty hunters and security funds.
+What the Republic has grown since [[The Battle of Yavin|Yavin]] is not the [[The Republic Corps|Corps]]. The [[The Judicial Forces and the Sector Rangers|Judicial Forces]] were properly funded in 1 ABY after decades of neglect, and the Sector Rangers for the first time in a century. The Ministry now spends the most on intel, private detectives, bounty hunters and security funds.
 
 [[The Shadow War#What each side fields|Taozin nodules]], which hide a wearer from Force detection, are prohibited to Republic personnel and are worn by perhaps a third of Republic Intelligence.
 
