@@ -37,7 +37,7 @@ Naboo recalled [[Jar Jar Binks]] in 18 BBY. He performed for children in Otoh Gu
 
 [[Ruko Tass]] left Naboo at fifteen, a world that had produced [[The Republic Remade#The Constitutional Convention, 13–11 BBY|a Sith Lord and a galactic clown]], a fact which Tass was always reminded of.
 
-[[The Secessions#Quelii and Gordian Reach, 2 ABY|Quelii]] left the Republic in 2 ABY. The Governor of Naboo, [[Quarsh Panaka]], filed the Chommell sector secession petition seven weeks after Quelii left and has never explained it past the filing.
+[[The Secessions#Quelii and Gordian Reach, 2 ABY|Quelii]] left the Republic in 2 ABY. The Governor of Naboo, [[Quarsh Panaka]], filed the Chommell sector secession petition seven weeks after Quelii left. It states no reasons.
 
 ## In 2 ABY
 

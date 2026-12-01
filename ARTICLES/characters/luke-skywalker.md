@@ -36,7 +36,7 @@ Luke was sent to [[Ossus]] at twelve, where his Force sensitivity proved off the
 
 Luke Skywalker is a Force prodigy, trained at [[Ossus]] under [[Obi-Wan Kenobi|Kenobi]] from twelve. He was one of five Jedi to survive [[The Battle of Yavin|Yavin]].
 
-[[Anakin Skywalker|Anakin]] met [[Obi-Wan Kenobi|Kenobi]] on the third day. They spoke for about a minute and hugged. Neither has ever said what they talked about. Luke Skywalker was in the northern landing zone, and did not find his father there.
+[[Anakin Skywalker|Anakin]] met [[Obi-Wan Kenobi|Kenobi]] on the third day. They spoke for about a minute and hugged. What they talked about has stayed between them. Luke Skywalker was in the northern landing zone, and did not find his father there.
 
 ## Rogue, 1 ABY
 

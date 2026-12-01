@@ -36,7 +36,7 @@ When the [[The Corporate Security Alliance|Alliance]] was signed in the fourth m
 
 ## In 2 ABY
 
-Gideon answers to the Alliance's board and to no one else. He has never given an interview. [[The Republic Corps|Republic Corps]] officers who have met him describe him as courteous, precise and entirely uninterested in their questions.
+Gideon answers to the Alliance's board and to no one else. He gives no interviews. [[The Republic Corps|Republic Corps]] officers who have met him describe him as courteous, precise and entirely uninterested in their questions.
 
 ## See also
 

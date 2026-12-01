@@ -40,7 +40,7 @@ Tarkin understood his position at once. He did not deny the connection. He descr
 
 It was an extraordinary performance for the investigators and it mostly worked. He was given command of the operation, and the whole of it would be recorded for Republic supervision. His gracious offer of funding and logistics meant it did not need formal authorisation from the Senate at all. Their hands would be clean, or so they thought.
 
-Several colleagues privately blame him for a share of [[The Battle of Yavin#The decision|Yavin]], on the argument that when cornered in 1 BBY, someone like Tarkin was always going to do something. Yularen has never disputed that accusation, yet did not resign from his post.
+Several colleagues privately blame him for a share of [[The Battle of Yavin#The decision|Yavin]], on the argument that when cornered in 1 BBY, someone like Tarkin was always going to do something. Yularen is still in his post.
 
 ## Analysts and agents
 

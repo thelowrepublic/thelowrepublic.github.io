@@ -43,7 +43,7 @@ Fifteen weeks after [[The Battle of Yavin|Yavin]] the Republic made the [[The Re
 
 ## Leading the Templars
 
-Luminara Unduli leads the [[The Jedi Templars|Templars]], taking on the old title of [[Yoda|Grand Master]]. She has never pretended her reasons are purely institutional. She trained [[Barriss Offee]], she did not see what was forming in her student, and she has said publicly that she should have. Every Force-sensitive the [[The Nightborn|Nightborn]] have taken in was taught by Barriss from what Unduli taught her first. A journalist asked her in 1 ABY whether the Templars existed to fight the [[The Shadow Collective|Shadow Collective]] or to fight her former student. She said both, and that she could see no useful distinction. [[Ki-Adi-Mundi]] and [[Stass Allie]] went with her and currently sit on her council. Both had been generals in the Clone Wars and neither had ever been reconciled to giving it up.
+Luminara Unduli leads the [[The Jedi Templars|Templars]], taking on the old title of [[Yoda|Grand Master]]. Her reasons are personal as much as institutional. She trained [[Barriss Offee]], she did not see what was forming in her student, and she has said publicly that she should have. Every Force-sensitive the [[The Nightborn|Nightborn]] have taken in was taught by Barriss from what Unduli taught her first. A journalist asked her in 1 ABY whether the Templars existed to fight the [[The Shadow Collective|Shadow Collective]] or to fight her former student. She said both, and that she could see no useful distinction. [[Ki-Adi-Mundi]] and [[Stass Allie]] went with her and currently sit on her council. Both had been generals in the Clone Wars and neither had ever been reconciled to giving it up.
 
 ## In 2 ABY
 

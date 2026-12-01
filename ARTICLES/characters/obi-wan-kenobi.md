@@ -54,7 +54,7 @@ Obi-Wan Kenobi held the northern landing zone for nineteen hours and gave the or
 
 [[Anakin Skywalker]], disgraced sixteen years ago, had arrived a day ahead of the fleet, uninvited and unannounced, and spent the last three days pulling people out of the collapse. On the sixth day [[Wilhuff Tarkin|Tarkin]] ordered the whole temple valley shelled from orbit. He did not pull anyone out first. More than a thousand living Republic soldiers were still inside the target area. The order could be defended in military terms and was. Most [[The Nightborn|Nightborn]] left the moon hours earlier. Maul was already gone by day four.
 
-Anakin met Kenobi on the third day. They spoke for about a minute and hugged. Neither has ever said what they talked about. A corporal standing nearby heard only the last thing Skywalker said: "Let him go, Obi-Wan." [[Luke Skywalker]] was in the northern landing zone, and did not find his father there.
+Anakin met Kenobi on the third day. They spoke for about a minute and hugged. What they talked about has stayed between them. A corporal standing nearby heard only the last thing Skywalker said: "Let him go, Obi-Wan." [[Luke Skywalker]] was in the northern landing zone, and did not find his father there.
 
 ## General of the Republic, 0 ABY
 

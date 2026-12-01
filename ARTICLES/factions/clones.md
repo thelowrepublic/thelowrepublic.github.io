@@ -81,7 +81,7 @@ The [[The Shadow Troopers|shadow troopers]] were among the first clones to go to
 
 The Collective also sponsors Ko Sai's procedure for all clones working for it. It is genome work followed by months of drug therapy to make the changes hold. It's done once, and after that every man takes a maintenance course of pills priced so low that nobody notices it. Naturally, the price is not the issue, but the availability is. Even if a clone purchases the procedure with independent funds, he will need to keep returning to the Collective for refills. For an old man, the procedure halves their accelerated ageing. If done when the clone is young enough, it returns him to ordinary ageing altogether.
 
-[[Rex]] refused Ko Sai's life extension procedure until the end. Slowing clone ageing has been possible for years but the Republic has never sponsored it. A man who ages twice as fast draws a pension for half as long.
+[[Rex]] refused Ko Sai's life extension procedure until the end. Slowing clone ageing has been possible for years, but the Republic does not pay for it. Clone pensions are the one line in the veterans' budget that shrinks every year.
 
 ## In 2 ABY
 

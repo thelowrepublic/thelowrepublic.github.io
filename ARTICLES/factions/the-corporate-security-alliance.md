@@ -64,7 +64,7 @@ What troubles the Ministry most is not what the Alliance does but how fast it be
 
 The Alliance says it hired its soldiers. Its recruitment and training are run by [[Director Gideon]]. Its recruiters supposedly took on mercenaries, [[Clones|clone]] veterans and anyone else willing to fight. That pool is well known to every intelligence service, and it is neither large nor easy to reach in such a short time. In the Outer Rim the Collective outbids everyone, which is why the Corps gets almost no recruits there. Most clone veterans still fit to fight joined the Collective years ago.
 
-The numbers do not add up. So far, [[Republic Intelligence]] has given the Senate three explanations. Either the Alliance recruited faster than any army in history, or it began recruiting long before it signed anything, or it has found a way for soldiers to spring out of the ground like mushrooms after rain. The Alliance has never left its dead on a field and has never published a casualty list. No trooper has deserted, or if one has, they have never spoken to the press. If the Collective has taken any of them alive, it has not said so.
+The numbers do not add up. So far, [[Republic Intelligence]] has given the Senate three explanations. Either the Alliance recruited faster than any army in history, or it began recruiting long before it signed anything, or it has found a way for soldiers to spring out of the ground like mushrooms after rain. The Alliance recovers its dead from every field before anyone else can reach them, and publishes no casualty lists. No trooper is known to have deserted, and the Collective, which takes prisoners from everyone, has produced none from the Alliance.
 
 ## In 2 ABY
 

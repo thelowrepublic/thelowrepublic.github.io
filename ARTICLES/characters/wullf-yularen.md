@@ -45,7 +45,7 @@ It was an extraordinary performance for the investigators and it mostly worked. 
 
 ## In 2 ABY
 
-Yularen is generally credited as the man who exposed Tarkin's machinations during the Long War. Several colleagues privately blame him for a share of [[The Battle of Yavin#The decision|Yavin]], on the argument that when cornered in 1 BBY, someone like Tarkin was always going to do something. Yularen has never disputed that accusation, yet did not resign from his post.
+Yularen is generally credited as the man who exposed Tarkin's machinations during the Long War. Several colleagues privately blame him for a share of [[The Battle of Yavin#The decision|Yavin]], on the argument that when cornered in 1 BBY, someone like Tarkin was always going to do something. Yularen is still in his post.
 
 [[Do'Kass]], a Jedi Knight, works for Yularen on no contract anyone has produced. [[Dedra Meero]] meticulously tracked and compiled Anakin Skywalker's [[Anakin Skywalker#The record|forty-one appearances]] in 1 ABY, and presented conclusions about their patterns and effects. The paper was suppressed and she was reassigned to a licensing desk. Yularen read her report anyway and had her recruited into Republic Intelligence within the year. Yularen has said she is the only one who truly reads every data point she is given.
 

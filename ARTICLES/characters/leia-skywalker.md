@@ -56,7 +56,7 @@ The [[Senate Stances|three stances]] pull in three directions and nothing moves.
 
 ## In 2 ABY
 
-[[Quarsh Panaka]], the Governor of Naboo, filed the Chommell sector secession petition seven weeks after [[The Secessions#Quelii and Gordian Reach, 2 ABY|Quelii]] left and has never explained it past the filing. The petition is one of the sixty in review. Leia Skywalker holds one of the sector's two Senate seats, and would be expelled from the Senate if the secession ever comes through.
+[[Quarsh Panaka]], the Governor of Naboo, filed the Chommell sector secession petition seven weeks after [[The Secessions#Quelii and Gordian Reach, 2 ABY|Quelii]] left. It states no reasons, and it is one of the sixty in review. Leia Skywalker holds one of the sector's two Senate seats, and would be expelled from the Senate if the secession ever comes through.
 
 [[C-3PO]], the protocol droid built by Anakin Skywalker, works in Leia Skywalker's office and has been barred from three committee rooms.
 

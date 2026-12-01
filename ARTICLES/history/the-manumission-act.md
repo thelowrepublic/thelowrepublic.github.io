@@ -58,7 +58,7 @@ The Manumission Act put about six million men out of service in a single year, e
 
 Around one and a half million of the eight million are still alive in 2 ABY. Most of them never fought. The men who served were those decanted before 27 BBY and most are physically approaching seventy. The ones raised as wards are physically between forty and sixty. The latter are the reason the survivor numbers are as high as they are. Two hundred thousand clones are still on [[The Shadow Collective|Collective]] payroll, which is where the medical care is.
 
-After the pension correction passed in 6 BBY, to account for clone ageing, the clones that were still alive at least got enough funds to settle down and live out the rest of their days on some humble planet in the Mid or Outer Rim. [[Clones#Ko Sai's procedure|Slowing clone ageing]] has been possible for years but the Republic has never sponsored it. A man who ages twice as fast draws a pension for half as long.
+After the pension correction passed in 6 BBY, to account for clone ageing, the clones that were still alive at least got enough funds to settle down and live out the rest of their days on some humble planet in the Mid or Outer Rim. [[Clones#Ko Sai's procedure|Slowing clone ageing]] has been possible for years, but the Republic does not pay for it. Clone pensions are the one line in the veterans' budget that shrinks every year.
 
 ## See also
 
