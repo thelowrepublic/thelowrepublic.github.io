@@ -31,7 +31,7 @@ The [[Senate Stances|Core Isolationists]]' answer is full withdrawal of the Repu
 
 ### The Deep Core
 
-The Deep Core lies at the very heart of the galaxy, around the supermassive black hole that holds it together. It is brightly lit and densely packed with stars, dangerous to navigate and thinly populated, and explorers have largely left it alone. It still holds city-worlds such as Troithe, once a rival to Coruscant, and the swamp world of [[Crystan V]], where the Republic found kolto early in the [[The Long War|Long War]]. Some Jedi scholars hold that the Order's first temple stood on Tython, in the Deep Core.
+The Deep Core lies at the very heart of the galaxy, around the supermassive black hole that holds it together. It is brightly lit and densely packed with stars, dangerous to navigate and thinly populated, and explorers have largely left it alone. It still holds city-worlds such as Empress Teta, home to one of the galaxy's oldest human civilisations, and the swamp world of [[Crystan V]], where the Republic found kolto early in the [[The Long War|Long War]]. Some Jedi scholars hold that the Order's first temple stood on Tython, in the Deep Core.
 
 ### The Colonies
 
