@@ -41,7 +41,7 @@ Tetan settlers went out under a crown charter in 16 BBY, on the fortune the crow
 
 ### The Republic's larder, 0–2 ABY
 
-After [[The Battle of Yavin|Yavin]] the farming worlds of the Mid and Outer Rim grew less dependable. Eleven sectors left the Republic in [[The Secessions]], others stopped remitting their levies or filed [[The Secessions#The petitions|petitions]] to follow, and [[The Shadow Collective|Collective]]-held ports took their cut of whatever passed through them. [[Coruscant]]'s buyers turned to a world at the heart of the Republic that no secession could reach.
+After [[The Battle of Yavin|Yavin]] the farming worlds of the Mid and Outer Rim grew less dependable. Eleven sectors left the Republic in [[The Secessions]], others stopped remitting their levies or filed [[The Secessions#The petitions|petitions]] to follow, and [[The Shadow Collective|Collective]]-held ports took their cut of whatever passed through them. [[Coruscant]]'s buyers turned to Byss, in the Deep Core, far from any seceding sector.
 
 ## In 2 ABY
 

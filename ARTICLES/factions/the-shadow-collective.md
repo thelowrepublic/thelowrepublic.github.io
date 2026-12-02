@@ -50,7 +50,7 @@ Between 16 and 7 BBY the Republic turned more than five million [[Clones|clones]
 
 A large number of Shadow Collective ground units are commanded by men the Republic grew, freed, and then could not find a use for. Many Collective soldiers are rigorously trained by those same men, and getting deadlier by the year. The Collective also sponsors [[Clones#Ko Sai's procedure|Ko Sai's procedure]] for all clones working for it. It is genome work followed by months of drug therapy to make the changes hold. It's done once, and after that every man takes a maintenance course of pills priced so low that nobody notices it. Naturally, the price is not the issue, but the availability is. Even if a clone purchases the procedure with independent funds, he will need to keep returning to the Collective for refills. For an old man, the procedure halves their accelerated ageing. If done when the clone is young enough, it returns him to ordinary ageing altogether.
 
-The rest of the recruiting pool is simpler. Rim worlds that the [[The Long War#The Concord of Raxus, 15 BBY|Concord]] promised self-rule and the Senate then forgot to pay for. Separatist officers pardoned straight into unemployment. Mandalorians who have lost three civil wars. And the ordinary poor of countless systems, who are offered solid wages for work that carries a real chance of dying, which is more than the Republic offers them at all. Desperation brought most of them in. What has kept many of them is the discovery that, inside the Collective, they have the power to make sure the same desperation never reaches anyone else.
+The rest of the recruiting pool is simpler. Rim worlds that the [[The Long War#The Concord of Raxus, 15 BBY|Concord]] promised self-rule and the Senate then forgot to pay for. Separatist officers pardoned straight into unemployment. Mandalorians who have lost three civil wars. And the ordinary poor of countless systems, who are offered solid wages for work that carries a real chance of dying, which is more than the Republic offers them at all. Most of them joined out of desperation. Many have stayed because, inside the Collective, they can protect others from the same hardship.
 
 ```image
 image: "the-shadow-troopers.jpg"
@@ -98,7 +98,7 @@ The Republic is a system of rules that has spent twenty years learning to tie it
 
 The Shadow Collective has no charter. It takes in whatever the Republic throws out. It changes its roster, bosses and bases week to week. It holds no ground it cannot walk away from and has never once had to explain itself to anybody. In a galaxy of law, orders and structures, that would be a weakness. In this one, chaos has been their strength for many years.
 
-It has also become a banner. Where a governor is corrupt, a board is cruel or the Republic does not answer, the Collective is the only power that can push back, and people who would never have called themselves criminals join it for that reason alone. Inside it, the line between a gangster and a rebel has never been harder to draw.
+It has also become a form of resistance. Where a governor is corrupt, a board is cruel or the Republic does not answer, the Collective is the only power that can push back, and people who would never have called themselves criminals join it for that reason alone. Many of its members are rebels as much as criminals.
 
 ## The Shadow War
 
@@ -108,7 +108,7 @@ The Shadow Collective has no military targets to lose because it has no military
 
 The difference in approach follows from the difference in cost. The Republic has to be everywhere and can only afford to pick targets. The Collective has no budget unless it actively extorts a population, so it fights only where it's already profitable to stay.
 
-The war has undone much of what the Collective was becoming. The Republic draws no line between a boss who keeps a hospital open and one who kills for hire, and its bounty list pays the same for both. The landlords now spend on guns what they used to spend on charity, and the warlords have found that a war makes them useful again.
+The war has undone much of the Collective's progress. The Republic's bounty list pays the same for a boss who keeps a hospital open as for one who kills for hire. Bosses who used to spend on charity now spend on weapons, and the warlords are useful to the Collective again.
 
 ```image
 image: "the-shadow-collective-black-sun.jpg"

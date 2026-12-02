@@ -47,7 +47,7 @@ That is also why they cannot be moved. A Ranger hired on [[Ord Mantell]] works o
 
 The Judicial Forces work under the Judicial Department, which answers to the Ministry of Security. Each sector has its own separate branch of the Department, which handles cases at the local level. Above the branches is the Judicial Oversight Office, a small central office led by chief criminal investigator [[Eogun Vidoc]]. It oversees the sector branches and handles the crimes that cross sector lines. It works alongside the central Judicial Department but does not answer to it, only to the Ministry of Security. Technically, that puts Vidoc in charge of all the Judicial Forces, but not of the Department itself, which is run by Republic bureaucrats.
 
-Vidoc hunted bounties for twenty-two years first, and that is where he learned the law. He moves faster than the Ministry can authorise and has never broken a law in his life. The [[The Shadow Collective|Collective]]'s bounty on his head has seven digits.
+Vidoc hunted bounties for twenty-two years first, and that is where he learned the law. He works faster than the Ministry can authorise, but always within the law. The [[The Shadow Collective|Collective]]'s bounty on his head has seven digits.
 
 ## Commissioners
 

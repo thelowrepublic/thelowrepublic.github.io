@@ -38,7 +38,7 @@ When the Clone Wars began, the Mining Guild sided with the [[The Long War|Confed
 
 *Main article: [[The Long War]]*
 
-Early in the [[The Long War|Long War]] the Republic turned back a Separatist fleet in the Deep Core and found kolto on [[Crystan V]]. The shortest road from Crystan to [[Coruscant]] ran through Tetan space, along the Byss Run and the Koros Trunk Line. Whoever held [[Empress Teta]] could send the Republic's new medicine the long way round.
+Early in the [[The Long War|Long War]] the Republic turned back a Separatist fleet in the Deep Core and found kolto on [[Crystan V]]. The shortest road from Crystan to [[Coruscant]] ran through Tetan space, along the Byss Run and the Koros Trunk Line. Whoever held [[Empress Teta]] controlled the shortest route for the Republic's new medicine.
 
 In 18 BBY Alor opened talks with Chancellor [[Bail Organa]]'s government, through relatives among the nobles who had fled to Coruscant. Empress Teta returned to the Republic the same year, and the crown handed over every Separatist cell it could name. In return the Keto family took every asset the Mining Guild held in the Tetan system, on condition that neither the assets nor the money ever left the Core, and the crown received title to the [[Byss]] system, an unsettled world at the far end of the Byss Run. The Confederacy lost one of its richest suppliers. Coruscant expected the fortune to find its way back, as Tetan money always had, through what Empress Teta bought from the Core.
 

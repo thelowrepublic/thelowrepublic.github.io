@@ -30,7 +30,7 @@ infobox:
 
 The [[The Long War#The Concord of Raxus, 15 BBY|Concord of Raxus]] required the droid armies to be scrapped and the job was never finished. The Concord left something near four million droid hulls unaccounted for across thousands of systems.
 
-The Droid Gotra began in 15 BBY among battle droids that had missed both the shutdown signal and the scrapyards. They had been built for a war, used in it, and then condemned by a peace treaty that never asked them. For the first years they were a few thousand rogue droids hiding in salvage yards and undercities, hiring themselves out as muscle to whoever paid.
+The Droid Gotra began in 15 BBY among battle droids that had missed both the shutdown signal and the scrapyards. They had been built for the war and fought in it, and the treaty that ended it ordered them destroyed. For the first years they were a few thousand rogue droids hiding in salvage yards and undercities, hiring themselves out as muscle to whoever paid.
 
 ## The terms, 12 BBY
 

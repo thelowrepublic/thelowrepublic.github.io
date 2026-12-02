@@ -34,7 +34,7 @@ She went back to the [[The Reckoning of the Jedi|Order]] and spent six years wat
 
 ## In 2 ABY
 
-Regarded as one of the best field commanders the Nightborn have available. She can mobilise other Nightborn into action like no other, but she has never taken an assignment from the Collective that did not fully align with her own moral outlook. She has halted a field operation twice to prevent deaths of Jedi padawans.
+Regarded as one of the best field commanders the Nightborn have available. She can mobilise other Nightborn into action like no other, but she has never taken an assignment from the Collective that did not fully align with her own moral outlook. She has halted a field operation twice to prevent deaths of Jedi Padawans.
 
 ## See also
 

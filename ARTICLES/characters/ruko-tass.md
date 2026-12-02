@@ -31,7 +31,7 @@ Ruko Tass left [[Naboo]] at fifteen, a world that had produced [[The Republic Re
 
 ## In 2 ABY
 
-Tass is a Nightborn and a field commander of the Collective. He is a Sith in everything but the title. He has bled his own [[The Nightborn#Magick|kyber crystal]] through the old Sith ways, mastered force lightning and trained his body until he could wrestle a Wookiee into submission through brute strength alone. [[Nyra Sull]] spares padawans. Tass has spared nobody.
+Tass is a Nightborn and a field commander of the Collective. He is a Sith in everything but the title. He has bled his own [[The Nightborn#Magick|kyber crystal]] through the old Sith ways, mastered Force lightning and trained his body until he could wrestle a Wookiee into submission through brute strength alone. [[Nyra Sull]] spares Padawans. Tass has spared nobody.
 
 ## See also
 

@@ -45,7 +45,7 @@ The arrangement failed for the reason such arrangements usually fail. Maul had b
 
 Forty kilometres away from Maul in the eastern highlands, Asajj Ventress holds the old rite, attempts a second shot at a peaceful life and diligently avoids contact with [[Quinlan Vos]] for reasons only she knows.
 
-[[Ahsoka Tano]] has been to the edge of Dathomiri space at least twice. A ship matching no registry breached the Nightsister territory and stayed there for five hours in the ninth month of 1 ABY and then left. Nobody came out to see it. Ventress's people meet questions about it the way they meet all questions, in silence.
+[[Ahsoka Tano]] has been to the edge of Dathomiri space at least twice. A ship matching no registry breached the Nightsister territory and stayed there for five hours in the ninth month of 1 ABY and then left. Nobody came out to see it.
 
 ## See also
 

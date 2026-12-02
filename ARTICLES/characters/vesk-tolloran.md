@@ -41,7 +41,7 @@ The best known of the earlier films:
 
 ## Moonraider, 2 ABY
 
-Moonraider is set on [[Yavin 4]], and this time the agent is Galen Starkiller. He goes in with the Republic force and discovers that the bad briefing was Coruscant's doing. He fights his way out beside [[Wilhuff Tarkin|Tarkin]] who is wise, grieving and right about everything. The orbital shelling is the film's moral climax: Tarkin gives the order in tears, to save a galaxy that will never thank him. In the final scene Starkiller hands his service credentials to a Union officer and defects.
+Moonraider is set on [[Yavin 4]], and this time the agent is Galen Starkiller. He goes in with the Republic force and discovers that the bad briefing was Coruscant's doing. He fights his way out beside [[Wilhuff Tarkin|Tarkin]], who is wise, grieving and right about everything. The orbital shelling is the film's moral climax: Tarkin gives the order in tears, to save a galaxy that will never thank him. In the final scene Starkiller hands his service credentials to a Union officer and defects.
 
 Nine thousand eight hundred Republic soldiers died at Yavin, less than two years before the film opened. The raised dead are played for cheap jumpscares and an overly long chase sequence. The film gives the agent the walk to the shuttles that the survivors remember making behind [[Anakin Skywalker]]. Veterans' associations called the film obscene, and several sector governments banned it from their holotheatres. It earned billions of credits anyway, a good share of them on Coruscant.
 
@@ -49,7 +49,7 @@ Nine thousand eight hundred Republic soldiers died at Yavin, less than two years
 
 Tolloran was making cheap holodramas for the Rim circuits in 18 BBY when [[Wilhuff Tarkin|Tarkin]]'s people first took an interest in him. Nobody has established who paid for his first large production. Since 1 ABY the Union's Ministry of Culture has donated generous funding to every film, and its books list him as a grant recipient and his movies are entered into the Union's cultural heritage list. He visits the Ministry so often it might as well be his home. Its licensing office, which passes every holodrama, song and news broadcast made in the Union, approved Moonraider in a day. The news that reached Seswenna through legal channels after Yavin passed through the same office.
 
-Watched in order, the films visibly drift in messaging. The early agent serves the Republic and the Republic deserves him. By the middle of the series his enemies are Republic clerks and senators, and the people he saves are from the Rim. In Live and Let Droid he defies his own service for the first time. In Moonraider he leaves it. Each film is a little more right about the Republic's failings than the last, even if the other ninety-percent of presented events are complete bullshit. Whether the films have followed Seswenna's mood or led it is not a question anyone in Seswenna asks aloud.
+Watched in order, the films visibly drift in messaging. The early agent serves the Republic and the Republic deserves him. By the middle of the series his enemies are Republic clerks and senators, and the people he saves are from the Rim. In Live and Let Droid he defies his own service for the first time. In Moonraider he leaves it. Each film is a little more right about the Republic's failings than the last, even if the other ninety percent of presented events are complete bullshit. Whether the films have followed Seswenna's mood or led it is not a question anyone in Seswenna asks aloud.
 
 ## In 2 ABY
 

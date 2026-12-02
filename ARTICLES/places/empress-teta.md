@@ -42,7 +42,7 @@ The Mining Guild made Empress Teta one of its first strongholds, and by the Clon
 
 Early in the [[The Long War|Long War]] the Republic found kolto on [[Crystan V]], in the Deep Core. Its shortest road to [[Coruscant]] ran up the Byss Run and the Koros Trunk Line, through the Tetan system. Emperor [[Alor Keto]] opened talks with Chancellor [[Bail Organa]]'s government, and in 18 BBY Empress Teta returned to the [[The Galactic Republic|Republic]].
 
-The crown handed over every Separatist cell it could name, and the Confederacy lost one of its richest suppliers. In return the Keto family took every asset the Mining Guild held in the Tetan system, on condition that neither the assets nor the money ever left the Core, and the crown received title to the [[Byss]] system at the far end of the Byss Run. Coruscant expected the fortune to find its way back through what Empress Teta bought from the Core. The kolto never had to take the long way round.
+The crown handed over every Separatist cell it could name, and the Confederacy lost one of its richest suppliers. In return the Keto family took every asset the Mining Guild held in the Tetan system, on condition that neither the assets nor the money ever left the Core, and the crown received title to the [[Byss]] system at the far end of the Byss Run. Coruscant expected the fortune to find its way back through what Empress Teta bought from the Core. The kolto route through Tetan space stayed open.
 
 ### After the war, 15 BBY–0 ABY
 
@@ -56,7 +56,7 @@ On [[Coruscant]] she is the face of the Deep Core, and a well-liked one. She spe
 
 ## In 2 ABY
 
-Empress Teta is a loyal and prosperous member of the [[The Galactic Republic|Republic]]. Since [[The Battle of Yavin|Yavin]], as more of the Mid and Outer Rim has seceded, petitioned to secede or stopped paying its levies, [[Coruscant]] has come to rely on [[Byss]] for much of its food, and all of it passes through the Tetan system. Kolto from [[Crystan V]] travels the same route. The Koros Trunk Line, built to carry carbonite, now carries some of the most valuable cargo in the Republic.
+Empress Teta is a loyal and prosperous member of the [[The Galactic Republic|Republic]]. Since [[The Battle of Yavin|Yavin]], as more of the Mid and Outer Rim has seceded, petitioned to secede or stopped paying its levies, [[Coruscant]] has come to rely on [[Byss]] for much of its food, and all of it passes through the Tetan system. Kolto from [[Crystan V]] travels the same route. The Koros Trunk Line, built to carry carbonite, is now one of Coruscant's most important supply routes.
 
 [[Alor Keto]] is old and rarely seen, and his household runs the daily business of the court. Eara Lota speaks for the Keto crown in public.
 

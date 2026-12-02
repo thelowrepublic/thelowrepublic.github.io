@@ -30,7 +30,7 @@ Tavia Orn is a [[The Jedi Templars|Templar]] of the first adult intake, with min
 
 ## In 2 ABY
 
-Despite her minimal Force-sensitivity, Orn handles a lightsaber like a woman who trained with it since childhood. Her raw talent outskilled most of her instructors before she even met them, and she has been one of the first people the Templars send into the field when a confrontation with the Nightborn is likely.
+Despite her minimal Force-sensitivity, Orn handles a lightsaber like a woman who has trained with it since childhood. Her raw talent outmatched most of her instructors before she even met them, and she has been one of the first people the Templars send into the field when a confrontation with the Nightborn is likely.
 
 ## See also
 

@@ -23,7 +23,7 @@ infobox:
   schism_camp: reformist
 ---
 
-**Plo Koon** is the Jedi Master at the head of the [[Ossus Order]], so far as it has a head. His two-sentence refusal of the [[The Jedi Templars#The offer|Templar offer]] is all he has ever said on the matter.
+**Plo Koon** is the Jedi Master at the head of the [[Ossus Order]], so far as it has a head. He refused the [[The Jedi Templars#The offer|Templar offer]] of 0 ABY in a reply of two sentences.
 
 ## Background
 
@@ -41,7 +41,7 @@ Plo Koon was the reformists' most persuasive voice through the schism years and 
 
 ## The Templar offer, 0 ABY
 
-Plo Koon declined the [[The Jedi Templars#The offer|Templar offer]] to join in a written reply of two sentences, which has been widely circulated since: "The path you are determined to re-tread will destroy you. We will not follow." He has let the two sentences stand on their own.
+Plo Koon declined the [[The Jedi Templars#The offer|Templar offer]] to join in a written reply of two sentences, which has been widely circulated since: "The path you are determined to re-tread will destroy you. We will not follow."
 
 [[Shaak Ti]] stayed with him. [[Ossus Order|Coleman Kcaj]] also stayed, and teaches. [[Aayla Secura]] has long since departed to [[Voss]] before any of this happened and knows nothing about it.
 

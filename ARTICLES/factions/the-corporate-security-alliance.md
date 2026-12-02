@@ -24,7 +24,7 @@ infobox:
   status: Active
 ---
 
-The **Corporate Security Alliance** is a standing security force paid for by the corporate boards of the Corporate Sector and its neighbours. They founded it in 2 ABY to drive the [[The Shadow Collective|Shadow Collective]] off their worlds, and it has done so wherever it has fought. How it raised its soldiers so quickly is a question the [[The Galactic Republic|Republic]] cannot answer.
+The **Corporate Security Alliance** is a standing security force paid for by the corporate boards of the Corporate Sector and its neighbours. They founded it in 2 ABY to drive the [[The Shadow Collective|Shadow Collective]] off their worlds, and it has done so wherever it has fought. By the end of 2 ABY, the year it was founded, it had declared a force of fifty thousand.
 
 ## The corporations and the Collective
 
@@ -42,7 +42,7 @@ The boards took note. Removing the Collective from a corporate world by force no
 
 The Corporate Security Alliance was signed a month later, in the fourth month of 2 ABY. Its members are the corporate boards of the Corporate Sector and of the sectors around it, which the same interests govern, directly or indirectly. They agreed to pool their security budgets into a single standing force. The agreement calls it a 'peacekeeping force' and gives it one stated purpose: to remove the Collective from member worlds. The first ground forces deployed in the sixth month of 2 ABY.
 
-The Alliance has broken no law. Corporate authorities have kept their own security forces for as long as there have been corporate authorities. The Concord that took the boards' Senate seats and broke up their droid armies said nothing about hired security force.
+The Alliance has broken no law. Corporate authorities have kept their own security forces for as long as there have been corporate authorities. The Concord that took the boards' Senate seats and broke up their droid armies said nothing about hired security forces.
 
 ## Troopers
 
@@ -52,7 +52,7 @@ Their armour is a mass-produced copy of the old Phase II clone pattern, from blu
 
 ## Operations
 
-On the ground the Alliance has been effective. On every world it has re-taken the Collective has not returned yet, though the old corporate quotas have. Every operation in the Alliance's reports is an operation against the Collective, but it is the Alliance that decides what counts as the Collective. On two mining worlds, that has included a strike, classified as 'Collective agitation'. In parts of the Rim, 'Collective' has become the boards' word for anyone who stands up to them, and a good many of those people have since decided to earn the name.
+On the ground the Alliance has been effective. The Collective has not returned to any world the Alliance has retaken, but the old corporate quotas have. The Alliance's reports list only operations against the Collective, and the Alliance decides what counts as the Collective. On two mining worlds it classed a strike as 'Collective agitation'. In parts of the Rim the boards now call anyone who opposes them 'Collective', and many of those people have since joined it.
 
 ## The Republic and the Alliance
 
@@ -60,7 +60,7 @@ For the Republic the Alliance is convenient. The [[The Republic Corps|Corps]] ga
 
 ## The numbers
 
-What troubles the Ministry most is not what the Alliance does but how fast it became able to do it. Its first troops were in the field, armed and armoured, two months after the signing. By the end of the year it had declared a force of fifty thousand at its shareholder meetings, with more supposedly on the way. The Corps took two years to stand up, and the [[The Grand Union Army#The armour|Union]] spent ten years readying its factories for its armour alone.
+What concerns the Ministry most is how quickly the Alliance raised its army. Its first troops were in the field, armed and armoured, two months after the signing. By the end of the year it had declared a force of fifty thousand at its shareholder meetings, with more supposedly on the way. The Corps took two years to stand up, and the [[The Grand Union Army#The armour|Union]] spent ten years readying its factories for its armour alone.
 
 The Alliance says it hired its soldiers. Its recruitment and training are run by [[Director Gideon]]. Its recruiters supposedly took on mercenaries, [[Clones|clone]] veterans and anyone else willing to fight. That pool is well known to every intelligence service, and it is neither large nor easy to reach in such a short time. In the Outer Rim the Collective outbids everyone, which is why the Corps gets almost no recruits there. Most clone veterans still fit to fight joined the Collective years ago.
 

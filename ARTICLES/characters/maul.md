@@ -24,7 +24,7 @@ infobox:
   formerly: ["Apprentice of [[The Death of Palpatine|Sidious]]"]
 ---
 
-**Maul** is the Zabrak warlord at the head of the [[The Shadow Collective|Shadow Collective]], a galaxy-spanning criminal empire. A son of [[Dathomir]], he escaped Republic custody in the confusion after [[The Death of Palpatine|Palpatine's death]], spending the next 9 years building up the largest crime syndicate the galaxy has seen in millennia. The earliest surviving record of his bargain with [[Wilhuff Tarkin]] dates from 17 BBY, and the bargain ended in 1 BBY.
+**Maul** is the Zabrak warlord at the head of the [[The Shadow Collective|Shadow Collective]], a galaxy-spanning criminal empire. A son of [[Dathomir]], he escaped Republic custody in the confusion after [[The Death of Palpatine|Palpatine's death]], spending the next nine years building up the largest crime syndicate the galaxy has seen in millennia. The earliest surviving record of his bargain with [[Wilhuff Tarkin]] dates from 17 BBY, and the bargain ended in 1 BBY.
 
 ## Background
 

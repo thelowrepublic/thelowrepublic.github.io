@@ -67,7 +67,7 @@ This is the main reason the Long War ended when it did. The Separatist remnants 
 
 *Main article: [[Wilhuff Tarkin]]*
 
-The Long War was [[Wilhuff Tarkin]]'s ladder. By 17 BBY he held the Outland Command. It was a theatre posting in the Rim with unusually wide freedom over supply, over who answered to whom, and over what happened to captured Separatist property. He used it to build something no Republic officer had held in a thousand years: a personal following in the officer corps, and a group of sectors that looked to him before they looked to Coruscant.
+[[Wilhuff Tarkin]] rose to prominence during the Long War. By 17 BBY he held the Outland Command. It was a theatre posting in the Rim with unusually wide freedom over supply, over who answered to whom, and over what happened to captured Separatist property. He used it to build something no Republic officer had held in a thousand years: a personal following in the officer corps, and a group of sectors that looked to him before they looked to Coruscant.
 
 ## See also
 

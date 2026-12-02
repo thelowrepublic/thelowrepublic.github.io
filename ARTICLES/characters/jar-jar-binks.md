@@ -35,7 +35,7 @@ Binks moved the motion that gave Palpatine emergency powers in 22 BBY. He was re
 
 ## In 2 ABY
 
-Every serious historian of the period has concluded he was a minor figure who was used. It has made no difference at all.
+Historians of the period agree that he was a minor figure who was used, but it has not changed his reputation.
 
 ## See also
 

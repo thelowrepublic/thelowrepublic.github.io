@@ -39,7 +39,7 @@ He came to believe that the Order's fall was no accident but the turn of a cycle
 
 Skoll was one of the six hundred and thirty-two Jedi who resigned after the [[The Reckoning of the Jedi#The schism, 14–8 BBY|Ossus Compact]] in 8 BBY. He gave up his rank and his lightsaber like the others, and the saber stayed with the Order on [[Ossus]]. He was among the roughly two hundred who crossed to [[Voss]], drawn like the rest to a place in the Force where attention would not go. Unlike the rest, he went looking for what lay behind it.
 
-Voss gave him no answers, only more questions, but also clues. In 2 ABY he took something from the Voss mystics and fled. What he took is known only to the [[Order of Voss]].
+On Voss he found no answers, but he did find clues. In 2 ABY he took something from the Voss mystics and fled. What he took is known only to the [[Order of Voss]].
 
 ## Ossus, 2 ABY
 
