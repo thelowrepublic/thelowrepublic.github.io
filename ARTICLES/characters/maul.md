@@ -96,7 +96,7 @@ Maul is fifty-six as of 2 ABY. He has spent seven years looking for something he
 
 The Shadow Collective is Maul's whole organisation and his own name for it. It takes in the criminal syndicates, meaning Black Sun, the trading arm that works under the name Crimson Dawn and formerly the Pyke Syndicate, now its cast-offs known as Shadow Pykes. It also takes in the Mandalorian Death Watch under [[Gar Saxon]], salvaged droid formations, clone legions saved from ageing by black market procedures, hired ground troops, and the [[The Nightborn|Nightborn]].
 
-[[Qi'ra]] runs Crimson Dawn since 6 BBY, the Shadow Collective's trading arm and its main source of money. She has met Maul in person on eleven recorded occasions and has outlasted three predecessors who met him more often than that. [[Sarn Vekh]] took about a fifth of the Pyke Syndicate and stayed loyal to Maul as the Shadow Pykes.
+[[Qi'ra]] has run Crimson Dawn since 6 BBY, the Shadow Collective's trading arm and its main source of money. She has met Maul in person on eleven recorded occasions and has outlasted three predecessors who met him more often than that. [[Sarn Vekh]] took about a fifth of the Pyke Syndicate and stayed loyal to Maul as the Shadow Pykes.
 
 Maul does not regulate the temperament of the syndicate bosses and does not care to. Every one of them is a criminal, and the only thing that can be asked of a criminal is if the money is right. And it always is. [[Nadi Orl]] audits all of them quarterly and checks if the ledgers are in order. If anything is amiss, they are warned once and severely fined. If they fail again, they are eliminated and replaced. Maul has never overruled Orl.
 

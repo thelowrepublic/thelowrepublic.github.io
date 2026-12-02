@@ -24,7 +24,7 @@ infobox:
 
 ## Crimson Dawn
 
-Qi'ra runs Crimson Dawn since 6 BBY, the Shadow Collective's trading arm and its main source of money. She has met [[Maul]] in person on eleven recorded occasions and has outlasted three predecessors who met him more often than that. She has said that the man she meets now is not the one she first met, in a tone nobody could read.
+Qi'ra has run Crimson Dawn since 6 BBY, the Shadow Collective's trading arm and its main source of money. She has met [[Maul]] in person on eleven recorded occasions and has outlasted three predecessors who met him more often than that. She has said that the man she meets now is not the one she first met, in a tone nobody could read.
 
 Since taking over, her main priority has been the prosperity of the [[Galactic regions#The Outer Rim|Outer Rim]], legal or illegal, because wealthier worlds bring the Collective more money, more recruits and more information. Before her, the syndicates under the Collective often competed with each other. Qi'ra negotiated agreements between them over routes and territory that left each of them better off. In 2 BBY she also negotiated the terms under which [[Sarn Vekh]]'s fifth of the Pyke Syndicate stayed with the Collective.
 

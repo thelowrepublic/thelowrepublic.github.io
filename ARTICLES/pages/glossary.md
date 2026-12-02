@@ -30,7 +30,7 @@ Short definitions of the names and terms used across the wiki. Each one links to
 | Contingency orders | The hundred and fifty standing orders held on a chip in every clone trooper. | [[The Kamino Findings#The contingency orders]] |
 | Core Isolationists | The Senate stance that wants the Republic withdrawn to the Core and the Colonies, with free trade beyond. | [[Senate Stances]] |
 | Cortosis | An extremely rare metal that has a very high energy absorption rate and transmission coefficients, which allow even the energy of a blaster bolt or lightsaber to be dissipated upon contact. | [[The Shadow War#What each side fields]] |
-| Crimson Dawn | The Shadow Collective's trading arm and its main source of money. | [[The Shadow Collective#Crimson Dawn]] |
+| Crimson Dawn | The Shadow Collective's trading arm and main source of income, as well as its espionage and recruitment branch. | [[The Shadow Collective#Crimson Dawn]] |
 | Cult of Light | The Republic's name for the Path of Light. | [[The Path of Light]] |
 | Dathomir-Yavin Accord | The defensive and economic alliance of Quelii and the Gordian Reach, formed in the sixth month of 2 ABY. | [[The Secessions#Quelii and Gordian Reach, 2 ABY]] |
 | Death Watch | The Mandalorian faction under Gar Saxon. It is part of the Shadow Collective and holds the southern half of Mandalore. | [[Mandalore#The armouries]] |
