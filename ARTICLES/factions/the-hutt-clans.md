@@ -34,7 +34,7 @@ The Governor of Taldot, [[Jhena Varrin]], called the other five sectors together
 
 ## The Collective
 
-The Hutt Clans deal with the [[The Shadow Collective|Shadow Collective]] constantly and have never once submitted to it. Jabba Desilijic Tiure has done business with [[The Shadow Collective#Crimson Dawn|Crimson Dawn]] for eighteen years. He defers to [[Maul]] in nothing and treats the whole relationship as trade between equals, which infuriates Maul and is probably the point.
+The Hutt Clans deal with the [[The Shadow Collective|Shadow Collective]] constantly and have never once submitted to it. In the years after the Clone Wars, clan Desilijic became the dominant Hutt clan, and it has remained so ever since. Jabba Desilijic Tiure has done business with [[The Shadow Collective#Crimson Dawn|Crimson Dawn]] for eighteen years. He defers to [[Maul]] in nothing and treats the whole relationship as trade between equals, which infuriates Maul and is probably the point.
 
 ## The Pykes
 
@@ -47,4 +47,5 @@ Open fights are frequent and settle nothing: contested spice routes, the Nal Hut
 - [[The Shadow Collective]]
 - [[The Kashyyyk Region Coalition]]
 - [[Sarn Vekh]]
+- [[Hoog Oboz]]
 - [[Salacious B. Crumb]]

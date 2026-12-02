@@ -345,7 +345,7 @@ The Shadow Collective has no charter. It takes in whatever the Republic throws o
 
 *Main article: [[The Hutt Clans]]*
 
-The Hutt Clans deal with the Shadow Collective constantly and have never once submitted to it. Jabba Desilijic Tiure has done business with Crimson Dawn for eighteen years. He defers to Maul in nothing and treats the whole relationship as trade between equals, which infuriates Maul and is probably the point.
+The Hutt Clans deal with the Shadow Collective constantly and have never once submitted to it. In the years after the Clone Wars, clan Desilijic became the dominant Hutt clan, and it has remained so ever since. Jabba Desilijic Tiure has done business with Crimson Dawn for eighteen years. He defers to Maul in nothing and treats the whole relationship as trade between equals, which infuriates Maul and is probably the point.
 
 Open fights are frequent and settle nothing: contested spice routes, the Nal Hutta dock seizures, and the four-year dispute over who owned the Pykes, which the Pykes ended by selling themselves to both sides at once. That arrangement lasted until 4 BBY. The Hutts survive because they are older, because they are satisfied with steady business, and because Maul was unable to prove that killing them would be more profitable than dealing with them. And on top of that, the galactic chaos makes the Republic completely unable to interfere within Hutt Space.
 
