@@ -268,6 +268,9 @@ class Site:
         self.hidden = set(config.get("hidden") or [])
         # hidden articles may still appear on their own category page (config `hidden_on_category_pages`)
         self.hidden_on_category_pages = bool(config.get("hidden_on_category_pages"))
+        # unlisted articles (config `unlisted`, the authors' easter eggs): off the category pages,
+        # search, the sitemap and the art credits, but still in random article and free to be linked
+        self.unlisted = set(config.get("unlisted") or [])
         self.quarantine = set(config.get("quarantine") or [])
         self.credits: dict[str, dict] = {}  # artist -> {"link", "articles": {title: count}}
         self.md = self._make_markdown()
@@ -300,7 +303,7 @@ class Site:
                 self.articles[art.title] = art
         if MAIN_PAGE not in self.articles:
             raise BuildError(f"there is no article titled `{MAIN_PAGE}`")
-        for name in self.hidden | self.quarantine:
+        for name in self.hidden | self.quarantine | self.unlisted:
             if name not in self.articles:
                 self.warn("config.yml", f"`{name}` is not an article title")
 
@@ -444,7 +447,7 @@ class Site:
             else:
                 author = str(self.config.get("default_artwork_author") or "")  # official art, as a rule
         art = env.get("article")
-        if author and author != self.config.get("unknown_artist_label") and art and art.title not in self.hidden:
+        if author and author != self.config.get("unknown_artist_label") and art and art.title not in self.hidden | self.unlisted:
             credit = self.credits.setdefault(author, {"link": "", "articles": {}})
             credit["articles"][art.title] = credit["articles"].get(art.title, 0) + 1
             credit["link"] = credit["link"] or link
@@ -676,11 +679,12 @@ class Site:
     def render_category(self, key: str) -> str:
         """An alphabetical index of one category, grouped by letter (a leading "The" is
         ignored for sorting), with period and region filters. Hidden articles are left out,
-        unless config `hidden_on_category_pages` lists them on their own category page."""
+        unless config `hidden_on_category_pages` lists them on their own category page.
+        Unlisted articles are always left out."""
         root = "../../"
         label = self.config["categories"][key]
         pool = self.articles.values() if self.hidden_on_category_pages else self.listed()
-        arts = sorted((a for a in pool if a.category == key), key=sort_key)
+        arts = sorted((a for a in pool if a.category == key and a.title not in self.unlisted), key=sort_key)
         groups: dict[str, list] = {}
         periods, regions = set(), set()
         for art in arts:
@@ -793,13 +797,14 @@ class Site:
         search/text.json (every article's plain text, for the results page), the results
         page itself, and random/, which opens a random article. The authors want every
         article findable by search, the hidden one included (it stays out of random/), and
-        anything in config `search_exclude` left out."""
+        anything in config `search_exclude` left out. Unlisted articles are out of search too,
+        but random/ can open them."""
         cats = self.config.get("categories") or {}
         titles, texts = [], []
-        excluded = set(self.config.get("search_exclude") or [])
+        excluded = set(self.config.get("search_exclude") or []) | self.unlisted
         for art in sorted(self.articles.values(), key=sort_key):
             if art.title in excluded:
-                continue  # left out of search entirely (config `search_exclude`)
+                continue  # left out of search entirely (config `search_exclude` and `unlisted`)
             redirects = []
             for entry in art.meta.get("redirects") or []:
                 name, _, heading = str(entry).partition("#")
@@ -818,11 +823,12 @@ class Site:
 
     def write_sitemap(self) -> None:
         """sitemap.xml for search engines: every listed article and page, the category pages
-        and the credits page. Hidden articles and redirect stubs are left out."""
+        and the credits page. Hidden and unlisted articles and redirect stubs are left out."""
         base = self.site_url()
         if not base:
             return
-        paths = [a.url for a in sorted(self.listed(), key=lambda a: (a.url != "", a.url))]
+        paths = [a.url for a in sorted(self.listed(), key=lambda a: (a.url != "", a.url))
+                 if a.title not in self.unlisted]
         paths += [f"category/{FOLDERS[k]}/" for k in self.config.get("categories") or {}] + ["wiki/art-credits/"]
         rows = "".join(f"  <url><loc>{html.escape(base + p)}</loc></url>\n" for p in paths)
         self.write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'

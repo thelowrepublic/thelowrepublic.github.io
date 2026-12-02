@@ -108,6 +108,7 @@ Edit it on GitHub like any other file. Indent with spaces (never tabs), and put 
 | `sidebar_links` | The links at the top of the sidebar, in order (article titles). "Random article" is always added after them. |
 | `categories` | The sidebar's Browse links and the category pages' names. |
 | `search_exclude` | Articles left out of search entirely (today none). |
+| `unlisted` | Easter eggs: left off their category page and out of search, but still opened by "Random article" and by links in other articles. Today Salacious B. Crumb. |
 | `notices` | Boxes above an article's first paragraph (today none). Text may use `[[links]]`. |
 | `hidden` | Hidden articles (see the two special rules). Today none. |
 | `hidden_on_category_pages` | `true` lists hidden articles on their own category page; `false` leaves them off it too. |

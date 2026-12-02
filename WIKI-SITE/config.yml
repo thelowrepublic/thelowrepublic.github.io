@@ -23,6 +23,11 @@ sidebar_links: [Main Page, Timeline, Glossary, Canon and sources]
 # Articles left out of search entirely: no suggestions, no results (authors' decision, 1 November 2026).
 search_exclude: []
 
+# Easter eggs: left off their category page, out of search, the sitemap and the Art credits page,
+# but still opened by "Random article" and reachable by address, redirects and links written in
+# other articles (authors' decision, 2 December 2026).
+unlisted: [Salacious B. Crumb]
+
 # Boxes shown at the top of an article, above its first paragraph: article title -> label and
 # text (Markdown, so [[links]] work).
 notices: {}

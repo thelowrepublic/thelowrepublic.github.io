@@ -13,6 +13,8 @@ so the live site stays on its last good version.
   hidden        no page names or links to a hidden article, except its own page,
                 its redirect stubs and (with `hidden_on_category_pages`) its own
                 category page; it is out of random/, but in search
+  unlisted      an unlisted article is on no category page, out of search, the
+                sitemap and the art credits, and still in random/
   quarantine    no generated box on a quarantined article links to another one
   search        search covers every article except those in `search_exclude`
   self-hosted   no page loads anything from another site (fonts included)
@@ -129,7 +131,8 @@ class Checks:
                 continue
             listed = re.findall(r'class="category-title" href="\.\./\.\./([^"]+)"', self.text[page])
             expected = sorted(a.url for a in site.articles.values() if a.category == key
-                              and (site.hidden_on_category_pages or a.title not in site.hidden))
+                              and (site.hidden_on_category_pages or a.title not in site.hidden)
+                              and a.title not in site.unlisted)
             if sorted(listed) != expected:
                 missing = set(expected) - set(listed)
                 extra = set(listed) - set(expected)
@@ -174,6 +177,33 @@ class Checks:
                 failures.append(f"{title} is missing from search (the authors want it findable)")
         return failures, f"{len(site.hidden)} hidden article(s) checked against {len(self.pages)} pages"
 
+    def check_unlisted(self):
+        failures = []
+        site = self.site
+        titles = json.loads((self.out / "search" / "titles.json").read_text(encoding="utf-8"))
+        texts = json.loads((self.out / "search" / "text.json").read_text(encoding="utf-8"))
+        random_page = self.text.get(self.out / "random" / "index.html", "")
+        credits = self.text.get(self.out / "wiki" / "art-credits" / "index.html", "")
+        for title in sorted(site.unlisted):
+            art = site.articles.get(title)
+            if art is None:
+                failures.append(f"unlisted article {title} does not exist")
+                continue
+            address = f"wiki/{art.slug}/"
+            if art.category in build.FOLDERS:
+                page = self.out / "category" / build.FOLDERS[art.category] / "index.html"
+                if address in self.text.get(page, ""):
+                    failures.append(f"{self.rel(page)} lists the unlisted article {title}")
+            if any(e["u"] == art.url for e in titles) or any(e["u"] == art.url for e in texts):
+                failures.append(f"search can find the unlisted article {title}")
+            if address in self.sitemap:
+                failures.append(f"sitemap.xml lists the unlisted article {title}")
+            if address in credits:
+                failures.append(f"the art credits page lists the unlisted article {title}")
+            if address not in random_page:
+                failures.append(f"random/ cannot pick the unlisted article {title}")
+        return failures, f"{len(site.unlisted)} unlisted article(s)"
+
     def check_quarantine(self):
         failures = []
         site = self.site
@@ -191,7 +221,7 @@ class Checks:
         site = self.site
         titles = json.loads((self.out / "search" / "titles.json").read_text(encoding="utf-8"))
         texts = json.loads((self.out / "search" / "text.json").read_text(encoding="utf-8"))
-        excluded = set(self.config.get("search_exclude") or [])
+        excluded = set(self.config.get("search_exclude") or []) | site.unlisted
         expected = sorted(a.url for a in site.articles.values() if a.title not in excluded)
         for name, data in (("titles.json", titles), ("text.json", texts)):
             urls = [e["u"] for e in data]
@@ -247,7 +277,7 @@ class Checks:
             path = local(url)
             if path is None or not (path / "index.html").exists():
                 failures.append(f"sitemap.xml: {url} has no page")
-        expected = {base + a.url for a in self.site.listed()}
+        expected = {base + a.url for a in self.site.listed() if a.title not in self.site.unlisted}
         missing = expected - set(listed)
         if missing:
             failures.append(f"sitemap.xml is missing {sorted(missing)[:5]}")
@@ -280,7 +310,8 @@ class Checks:
 
     def run(self) -> int:
         checks = [("links", self.check_links), ("completeness", self.check_completeness),
-                  ("hidden", self.check_hidden), ("quarantine", self.check_quarantine),
+                  ("hidden", self.check_hidden), ("unlisted", self.check_unlisted),
+                  ("quarantine", self.check_quarantine),
                   ("search", self.check_search), ("self-hosted", self.check_self_hosted),
                   ("previews", self.check_previews), ("disclaimer", self.check_disclaimer)]
         total = 0

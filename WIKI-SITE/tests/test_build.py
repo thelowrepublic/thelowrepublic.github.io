@@ -187,6 +187,13 @@ class Lists(unittest.TestCase):
         self.assertIn('href="../../wiki/vesk-tolloran/"', site.render_category("character"))
         self.assertNotIn("vesk-tolloran", site.render_category("faction"))
 
+    def test_salacious_b_crumb_is_an_easter_egg(self):
+        # authors' instruction, 2 December 2026: off the Characters page and out of search,
+        # but random article can still open him and other pages may link to him
+        self.assertIn("Salacious B. Crumb", SITE.unlisted)
+        self.assertNotIn("salacious-b-crumb", SITE.render_category("character"))
+        self.assertIn("Salacious B. Crumb", {a.title for a in SITE.listed()})  # the random/ pool
+
 
 
 class PageTransition(unittest.TestCase):

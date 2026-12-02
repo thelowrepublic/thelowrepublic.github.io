@@ -227,10 +227,11 @@ Every push to `main` runs, in order: the build, the rule checks (`tests/check_si
 | links | Every internal link, image, stylesheet and font points at a file that exists, and every `#anchor` exists on its page. |
 | completeness | Every article, redirect, category page and utility page was built; each category page lists exactly its category's listed articles. |
 | hidden | No page links to a hidden article (every link is resolved, however it is written) or names it by its title or redirect names, except its own page, its redirect stubs and its own category page (D35). It is never in `random/`, and it is in search (D7). |
+| unlisted | An unlisted article is on no category page and is out of search, the sitemap and the Art credits page, but `random/` can open it (D43). |
 | quarantine | No generated box on a quarantined article links to another quarantined article. |
-| search | Search covers every article except those in `search_exclude` (D24). |
+| search | Search covers every article except those in `search_exclude` (D24) and `unlisted` (D43). |
 | self-hosted | No page loads anything from another site, fonts included. |
-| previews | Every article has its link-preview tags with a picture that exists on the site; the sitemap lists every listed page and never a hidden one (D30). |
+| previews | Every article has its link-preview tags with a picture that exists on the site; the sitemap lists every listed page and never a hidden or unlisted one (D30, D43). |
 | disclaimer | Every article carries the entry disclaimer, and every configured notice appears on its article. |
 
 `tests/test_build.py` checks the generator's rules directly (slugs, anchors, links, hatnotes, image placement, credits, the "In the history" box, search text). `tests/test_checks.py` breaks each rule in a copy of the built site and expects the matching check to fail, so a check that silently stopped working would be caught. That test found and fixed one gap on 1 November 2026: a link written as `../vesk-tolloran/` slipped past the first version of the hidden check.
@@ -302,6 +303,7 @@ Work happens on the `claude/gifted-brown-x20p6v` branch and is merged into `main
 | D40 | The Entire History and the "In the history" box removed (authors' instruction, 4 November 2026) | The Entire History is no longer a page: it is kept for reference in `ARTICLES/_reference/the-entire-history.md`, which the build does not read, and leaves the sidebar, search exclusions and notices. The "In the history" box at the foot of articles is removed, with its template, styling and section-code markers; `sources` stay in the front matter as a record only. This supersedes D9, D17, D19 and D24. |
 | D41 | The hidden-article rule dropped (authors' instruction, 25 November 2026) | Vesk Tolloran is no longer hidden: `hidden` is empty, so any article may link to him or name him, and he now appears in the random article, the sitemap and the Art credits page like any other article. The publish of 25 November had failed because The Greater Seswenna Union linked to him. The `hidden` setting and its check stay in the code, unused; the tests now try them out with a test setting instead of the real one. This supersedes D7, D8 and D35. |
 | D42 | New galaxy map (authors' file, 26 November 2026) | The Main Page map is now `lowrepublicnewmap.jpg`, credited beneath it as "Artwork by Lucasfilm and Disney (edited by Pablito)" (config `main_page: map: artwork_author`, with an optional `artwork_author_link`), in the same style as article credits. The old `lowrepublicmap.jpg` stays in the repository, unused. |
+| D43 | Salacious B. Crumb as an easter egg (authors' instruction, 2 December 2026) | Articles listed in `unlisted` in `config.yml` are left off their category page and out of search, the sitemap and the Art credits page. They are still in the random article, at their address and redirects, and other articles may link to them, as The Hutt Clans' See also does. Salacious B. Crumb is the only one. |
 
 ---
 

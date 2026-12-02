@@ -75,6 +75,14 @@ class RuleChecks(unittest.TestCase):
         config = yaml.safe_load((check_site.HERE / "config.yml").read_text(encoding="utf-8"))
         self.assertIn("hidden", self.failed({**config, "hidden": ["Maul"]}))
 
+    def test_unlisted_catches_an_easter_egg_missing_from_random(self):
+        self.edit("random/index.html", "wiki/salacious-b-crumb/", "wiki/maul/")
+        self.assertIn("unlisted", self.failed())
+
+    def test_unlisted_catches_an_article_that_is_still_listed(self):
+        config = yaml.safe_load((check_site.HERE / "config.yml").read_text(encoding="utf-8"))
+        self.assertIn("unlisted", self.failed({**config, "unlisted": ["Maul"]}))
+
     def test_quarantine_catches_a_generated_link(self):
         self.edit("wiki/the-secessions/index.html", '<div class="article-after">',
                   '<div class="article-after"><a href="../../wiki/thrawn/">Thrawn</a>')
