@@ -59,7 +59,7 @@ The wider question could not be dealt with so easily, and three camps emerged. T
 
 [[Yoda]] moved towards the reformists over five years. His argument was that the Order's rigidity had been a worse failure than any particular teaching.
 
-The Ossus Compact of 8 BBY settled matters partly, between the first two camps. Younglings could keep contact with their birth families. Openly acknowledged bonds were permitted. Possessive attachment was still forbidden. Where exactly the line fell was left to be judged case by case, which meant it was left to whoever happened to be judging.
+The Ossus Compact of 8 BBY settled matters partly, between the first two camps. Younglings could keep contact with their birth families. Openly acknowledged bonds were permitted. Possessive attachment was still forbidden. Where exactly the line fell was decided case by case, by whoever was judging.
 
 The withdrawalists lost outright and did not argue further. Six hundred and thirty-two Jedi resigned in the eleven weeks after the Compact. They gave up their rank, their access, and their lightsabers, and scattered without saying where they were going. Among them was Master [[Aayla Secura]]. She had spent six years attached to the men she commanded and had been ordered to leave them. She came out of that decision agreeing with every word the withdrawalists said. A quarter of all the Jedi that survived the war left gradually over the whole reform period, not including the withdrawalist separation. Some became teachers, farmers and freight pilots. Some eventually found their way to [[Dathomir]]. The withdrawalists went [[Order of Voss#The withdrawalists|somewhere else entirely]], and it was five years before anyone found out where.
 

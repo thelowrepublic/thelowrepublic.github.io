@@ -70,7 +70,7 @@ The [[The Republic Remade#The Constitutional Convention, 13–11 BBY|Constitutio
 
 ## The commandos
 
-The familiar armour was the point, as the public already trusted it. A recruit in 16 BBY wore not just armour, but a cultural statement. Republic citizens who saw them simply assumed they were elite troops.
+The familiar armour was the point, as the public already trusted it. Republic citizens who saw them simply assumed they were elite troops.
 
 Every enlisted soldier holds the rank of commando, and the title is not only for show. A clone had to be only good enough to justify the batch he came from. The Corps could choose the best of the best from a large and varied pool of volunteers. They did and they were not afraid to put the ones they chose through the wringer. About six in ten finish the training, and the rest are sent home. On average a commando is better at the job than the clone he replaced. Whatever else the Republic economised on, it did not spare any expense on the Republic Corps.
 

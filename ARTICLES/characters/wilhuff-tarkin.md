@@ -33,9 +33,9 @@ Tarkin was a human of [[Eriadu]]. During the Clone Wars he was a captain in the 
 
 ## The ascent
 
-Wilhuff Tarkin had been [[The Death of Palpatine|Palpatine]]'s protégé but was not part of his conspiracy, having been a naval officer rather than a politician. He cooperated with the investigation immediately and completely, to the obvious ruin of several men who had thought of him as a friend. The investigators found him invaluable. It was the first of many occasions on which his usefulness outvalued anyone's willingness to look at him closely.
+Wilhuff Tarkin had been [[The Death of Palpatine|Palpatine]]'s protégé but was not part of his conspiracy, having been a naval officer rather than a politician. He cooperated with the investigation immediately and completely, to the obvious ruin of several men who had thought of him as a friend. The investigators found him invaluable. It was the first of many times his usefulness kept people from looking at him closely.
 
-The [[The Long War|Long War]] was his ladder. By 17 BBY he held the Outland Command. It was a theatre posting in the Rim with unusually wide freedom over supply, over who answered to whom, and over what happened to captured Separatist property. He used it to build something no Republic officer had held in a thousand years: a personal following in the officer corps, and a group of sectors that looked to him before they looked to [[Coruscant]].
+He rose to prominence during the [[The Long War|Long War]]. By 17 BBY he held the Outland Command. It was a theatre posting in the Rim with unusually wide freedom over supply, over who answered to whom, and over what happened to captured Separatist property. He used it to build something no Republic officer had held in a thousand years: a personal following in the officer corps, and a group of sectors that looked to him before they looked to [[Coruscant]].
 
 ## The bargain
 
@@ -59,7 +59,7 @@ The bargain ended in 1 BBY and neither man has moved against the other since. [[
 
 As a general of the [[The Republic Corps|Republic Corps]], not a Jedi or a Chosen One, [[Anakin Skywalker|Anakin]] destroyed a city. Intelligence said that there was a buried droid command node under it and that the population was complicit. The node was there. Whether the city's population knew about it is still debated to this day. About two hundred thousand civilians died and the campaign in that sector ended four months early. The intelligence had come to him through Outland Command. He said so at the inquiry. He said someone wanted him gone, but he could not prove it, and he sounded exactly like a man making excuses.
 
-Skywalker's and Tarkin's war theatres overlapped for three years and that was enough to sign the former Jedi's sentence. Skywalker fought to finish the war and Tarkin's position depended on the war continuing. The most effective commander in the Republic was in the wrong theatre, moving too fast, closing campaigns that had been budgeted for years. Of course, nothing has ever been proved. Outland Command has no surviving record of sending the reports. The inquiry reached no conclusion.
+Skywalker's and Tarkin's war theatres overlapped for three years, and that was enough for Tarkin to want him gone. Skywalker fought to finish the war and Tarkin's position depended on the war continuing. The most effective commander in the Republic was in the wrong theatre, moving too fast, closing campaigns that had been budgeted for years. Of course, nothing has ever been proved. Outland Command has no surviving record of sending the reports. The inquiry reached no conclusion.
 
 ## Seswenna, 10–1 BBY
 

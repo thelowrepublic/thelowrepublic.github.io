@@ -63,7 +63,7 @@ The Republic will not recognise any of it. The refusal cost nothing in 1 ABY and
 
 The Republic cannot bill them. Demanding levies from either sector means asserting that they are members in good standing, and a member in good standing is owed an answer on the reparations. Withdrawing the interdiction fleet from [[Yavin 4]] would be read everywhere as recognition, and recognition concedes that the fleet had been sitting in foreign territory for two years. Leaving it there costs nothing and admits nothing, so it stays. Oleth Kar's invitation to remove it is not just a taunt. It is an offer he knows cannot be accepted.
 
-The declaration is the part that cannot be conceded. Seswenna, Quelii and the Gordian Reach did not petition. They announced. Sixty sectors are currently asking permission, and the day the Republic recognises a sector that never asked, asking stops being necessary. Every course open to the Senate arrives at the same place at a different speed. It has chosen the one that arrives slowest.
+The declaration is the part that cannot be conceded. Seswenna, Quelii and the Gordian Reach did not petition. They announced. Sixty sectors are currently asking permission, and if the Republic recognises a sector that never asked, no other sector will need to ask. Every option open to the Senate leads to the same result at a different speed, and it has chosen the slowest.
 
 ## See also
 

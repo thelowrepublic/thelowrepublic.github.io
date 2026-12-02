@@ -70,7 +70,7 @@ The Senate never declared war and could not have. In 0 ABY there was no state to
 
 ## The Investigative Office
 
-The Investigative Office is also called the Office of the Inquiry. The new Investigative Office exposed the [[The Republic Remade#The Geonosis Programme|Geonosis Programme]] in 11 BBY at roughly eleven percent built. The Investigative Office published the [[The Republic Remade#The droid papers|droid papers]] in 6 BBY, together with the memoranda showing who had ordered them suppressed. Nothing has been done with this. There is no committee, no proposal and no law. The question of what exactly was scrapped under the [[The Long War#The Concord of Raxus, 15 BBY|Concord of Raxus]] is regarded on Coruscant as settled, in the sense that nobody will raise it.
+The Investigative Office is also called the Office of the Inquiry. The new Investigative Office exposed the [[The Republic Remade#The Geonosis Programme|Geonosis Programme]] in 11 BBY at roughly eleven percent built. The Investigative Office published the [[The Republic Remade#The droid papers|droid papers]] in 6 BBY, together with the memoranda showing who had ordered them suppressed. Nothing has been done with this. There is no committee, no proposal and no law. On Coruscant nobody raises the question of what exactly was scrapped under the [[The Long War#The Concord of Raxus, 15 BBY|Concord of Raxus]].
 
 ## The Bureau of Antiquities
 
@@ -104,7 +104,7 @@ The Republic can say that [[The Secessions#Quelii and Gordian Reach, 2 ABY|Queli
 
 Chancellor Dal is blatantly pushing for war against [[The Secessions#Quelii and Gordian Reach, 2 ABY|Quelii]], but has not managed to sway the Senate just yet. By the end of 2 ABY the Ministry of the Interior had over sixty formal secession petitions sitting in review, nearly all of them from Outer Rim sectors.
 
-The Republic will not recognise any of the secessions. The refusal cost nothing in 1 ABY and now has become the most expensive decision the Republic has made. Seswenna, Quelii and the Gordian Reach did not petition. They announced. Sixty sectors are currently asking permission, and the day the Republic recognises a sector that never asked, asking stops being necessary. Every course open to the Senate arrives at the same place at a different speed. It has chosen the one that arrives slowest.
+The Republic will not recognise any of the secessions. The refusal cost nothing in 1 ABY and now has become the most expensive decision the Republic has made. Seswenna, Quelii and the Gordian Reach did not petition. They announced. Sixty sectors are currently asking permission, and if the Republic recognises a sector that never asked, no other sector will need to ask. Every option open to the Senate leads to the same result at a different speed, and it has chosen the slowest.
 
 ## See also
 

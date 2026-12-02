@@ -66,7 +66,7 @@ The Trade Federation lost its Senate seats and reappeared within four years as t
 
 Between 21 and 15 BBY at least nine independent studies concluded that many Separatist droids displayed sentience and in some cases came out of the factories with faculties that bordered on self-awareness. Four of the nine studies were funded by Republic universities, and each one was buried. Two researchers lost their funding within a month. One was prosecuted for mishandling classified material, and the charge was quietly dropped after the war.
 
-The Investigative Office published the lot in 6 BBY, together with the memoranda showing who had ordered them suppressed. The reasoning in those memoranda was not complicated. The Republic was about to destroy tens of millions of those things and did not want a debate about it first. Nothing has been done with this. There is no committee, no proposal and no law. The question of what exactly was scrapped under the [[The Long War#The Concord of Raxus, 15 BBY|Concord of Raxus]] is regarded on [[Coruscant]] as settled, in the sense that nobody will raise it.
+The Investigative Office published the lot in 6 BBY, together with the memoranda showing who had ordered them suppressed. The reasoning in those memoranda was not complicated. The Republic was about to destroy tens of millions of those things and did not want a debate about it first. Nothing has been done with this. There is no committee, no proposal and no law. On [[Coruscant]] nobody raises the question of what exactly was scrapped under the [[The Long War#The Concord of Raxus, 15 BBY|Concord of Raxus]].
 
 ## The census, 4 BBY
 
@@ -74,7 +74,7 @@ The Investigative Office published the lot in 6 BBY, together with the memoranda
 
 The Convention ordered the first full census of the Republic in four centuries. With a galactic scale to work with, it took six years to finish. The Ministry of the Interior counted a little over eighty billion people in over a thousand sectors. To measure population change, the census needed older records. The Republic had none that reached back more than a few centuries, but the Jedi did. For over a thousand years the [[The Reckoning of the Jedi|Order]] had blood-tested newborns on member worlds, looking for Force-sensitive children, and it had kept every result. A thousand years ago, during the Republic Dark Age, the Candorian plague ravaged the galaxy. It killed two-thirds of the entire galactic population. Those who survived had fewer children, and so did their descendants. What the census also found is that the population decline had stopped.
 
-The report was published in 4 BBY, and it caused quite a stir, though not anything close to the outrage that the [[The Kamino Findings|Kamino findings]] provoked. Small families had never been thought of as a condition; it was simply how things were. Now it had a beginning, and an end in sight.
+The report was published in 4 BBY, and it caused quite a stir, though not anything close to the outrage that the [[The Kamino Findings|Kamino findings]] provoked. Small families had never been thought of as a condition; it was simply how things were. Now it was known when the decline began, and that it would end.
 
 ## See also
 

@@ -67,7 +67,7 @@ As the Jedi left [[Coruscant]], they left an open invitation for all clone veter
 
 ## In the Collective
 
-The [[The Shadow Collective|Shadow Collective]]'s strength is not exotic. Its strength is that it hires the people the Republic was finished with. [[The Shadow Collective#Crimson Dawn|Crimson Dawn]] offered contracts, quarters, rank, and medical care suited to men ageing at twice the ordinary rate. By the Republic's own cautious estimate, around ten percent took the deal and by 2 ABY around two hundred thousand of them still work for the Collective.
+The [[The Shadow Collective|Shadow Collective]]'s main strength is that it hires the people the Republic discarded. [[The Shadow Collective#Crimson Dawn|Crimson Dawn]] offered contracts, quarters, rank, and medical care suited to men ageing at twice the ordinary rate. By the Republic's own cautious estimate, around ten percent took the deal and by 2 ABY around two hundred thousand of them still work for the Collective.
 
 A large number of Shadow Collective ground units are commanded by men the Republic grew, freed, and then could not find a use for. Many Collective soldiers are rigorously trained by those same men, and getting deadlier by the year.
 

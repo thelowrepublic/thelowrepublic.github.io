@@ -38,7 +38,7 @@ A thousand years ago, during the Republic Dark Age, the Candorian plague ravaged
 
 What the census also found is that the population decline had stopped. Sometime in the last few decades, each generation began to replace itself again. People of the Republic are still mostly old, so the dead will outnumber the newborn for another thirty years, but after that the population should hold steady, for the first time in a thousand years.
 
-The report was published in 4 BBY, and it caused quite a stir, though not anything close to the outrage that the [[The Kamino Findings|Kamino findings]] provoked. Small families had never been thought of as a condition; it was simply how things were. Now it had a beginning, and an end in sight.
+The report was published in 4 BBY, and it caused quite a stir, though not anything close to the outrage that the [[The Kamino Findings|Kamino findings]] provoked. Small families had never been thought of as a condition; it was simply how things were. Now it was known when the decline began, and that it would end.
 
 ## In 2 ABY
 

@@ -44,7 +44,7 @@ No civilian employer would take [[Wolffe]] after his discharge. Crimson Dawn did
 
 ## The discarded
 
-The Shadow Collective's strength is not exotic. Its strength is that it hires the people the Republic was finished with. The law no longer puts food on the table or gives your children a roof to sleep under. The Collective does.
+The Shadow Collective's main strength is that it hires the people the Republic discarded. The law no longer puts food on the table or gives your children a roof to sleep under. The Collective does.
 
 Between 16 and 7 BBY the Republic turned more than five million [[Clones|clones]] out into the galaxy. They were new citizens on paper and more than half were elderly in the body, trained for a job that no longer existed, living on a pension worked out for a man in his thirties. The Senate debated protecting them four sessions in a row and passed nothing. Crimson Dawn offered contracts, quarters, rank, and medical care suited to men ageing at twice the ordinary rate. By the Republic's own cautious estimate, around ten percent took the deal and by 2 ABY around two hundred thousand of them still work for the Collective.
 
@@ -94,9 +94,9 @@ The [[The Hutt Clans|Hutt Clans]] deal with the Shadow Collective constantly and
 
 ## Why it is winning the argument
 
-The Republic is a system of rules that has spent twenty years learning to tie its own hands. Anything it attempts to do has to survive an investigating office, a ninety-day vote and four committees. It works at the speed it was built to work at, and it was built by people whose worst fear was a government that could move too fast.
+The Republic is a system of rules that has spent twenty years learning to tie its own hands. Anything it attempts to do has to survive an investigating office, a ninety-day vote and four committees. It is slow by design, because the people who built it feared a government that could act too quickly.
 
-The Shadow Collective has no charter. It takes in whatever the Republic throws out. It changes its roster, bosses and bases week to week. It holds no ground it cannot walk away from and has never once had to explain itself to anybody. In a galaxy of law, orders and structures, that would be a weakness. In this one, chaos has been their strength for many years.
+The Shadow Collective has no charter. It takes in whatever the Republic throws out. It changes its roster, bosses and bases week to week. It holds no ground it cannot walk away from and has never once had to explain itself to anybody. In an orderly galaxy that would be a weakness, but in this one it has been the Collective's strength for many years.
 
 It has also become a form of resistance. Where a governor is corrupt, a board is cruel or the Republic does not answer, the Collective is the only power that can push back, and people who would never have called themselves criminals join it for that reason alone. Many of its members are rebels as much as criminals.
 
