@@ -12,9 +12,9 @@ tags:
   region: [Hutt Space, Mid Rim]
 redirects: [Hutt Clans, Hutts, Jabba Desilijic Tiure, Jabba the Hutt, Jabba, "Pyke Syndicate#The Pykes", "Pyke dispute#The Pykes"]
 infobox:
-  image: ""
+  image: "the-hutt-clans.svg"
   image_caption: ""
-  artwork_author: ""
+  artwork_author: "Lucasfilm and Disney"
   artwork_author_link: ""
   type: Clans
   also_known_as: [The Hutts]
