@@ -33,7 +33,7 @@ The full numbers are in `analysis/survey-report.md`, produced by `analysis/surve
 2. **Dark emblems on a dark page.** The Mandalore, Nightsisters and Shadow Collective SVGs are black on transparent and almost vanish on a dark background. The Jedi Templars emblem is dark brown. See `analysis/emblems-on-dark.png`. They are shown as they are; the authors will replace the files with versions on a white background (D4).
 3. **Image weight.** The artwork totals about 13 MB, and `dedra-meero.png` alone is 2.4 MB. The build makes resized web copies for the page and links each one to the full-size original. The originals are not touched.
 4. **Empty captions.** Nothing is captioned yet, so the boxes must look finished without one. A caption appears automatically once the authors fill it in.
-5. **Files that are not articles.** `_FORMAT.md` and `handoff-wiki-website.md` sit at the root of `ARTICLES/`. The build reads only the five category folders, so neither is ever published.
+5. **Files that are not articles.** `_FORMAT.md` sits at the root of `ARTICLES/`, and the story reference is in `ARTICLES/_reference/`. The build reads only the five category folders, so neither is ever published. (The original website brief, `handoff-wiki-website.md`, was removed from the repository on 2 December 2026.)
 
 ---
 
@@ -205,7 +205,7 @@ The hidden article and its redirect names are listed in `config.yml`. It will be
 - **listed on:** the Characters category page, like any other character (D35; config `hidden_on_category_pages`).
 - **reachable by:** a direct URL (`/wiki/vesk-tolloran/`), the redirect stubs (`/wiki/agent-0006/`, `/wiki/moonraider/`), and search, **exactly like any other article**, suggestions and full text included (D7). The authors' aim is only that no article links to him directly, not that he is hard to find.
 
-One caveat outside the website's reach: the repository itself is public. Anyone browsing it on GitHub can see `characters/vesk-tolloran.md`, and `ARTICLES/handoff-wiki-website.md` names both secrets outright. If that matters, the options are to make the repository private (Pages on a private repository needs a paid GitHub plan), or to move the brief out of the repository. Your call; it does not change the build.
+One caveat outside the website's reach: the repository itself is public. Anyone browsing it on GitHub can see `characters/vesk-tolloran.md`. If that matters, the only option is to make the repository private (Pages on a private repository needs a paid GitHub plan). The original website brief, which named both secrets outright, was removed from the repository on 2 December 2026.
 
 ### The Union quarantine
 

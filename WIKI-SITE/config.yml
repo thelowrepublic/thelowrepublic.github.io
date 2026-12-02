@@ -41,7 +41,7 @@ hidden: []
 # true: hidden articles are still listed on their own category page (authors' choice, 1 November 2026).
 hidden_on_category_pages: true
 
-# No generated feature may join two of these (handoff brief, "No automatic links between the Union articles").
+# No generated feature may join two of these (GAMEPLAN, "The Union quarantine").
 quarantine:
   - Orson Krennic
   - The Republic Remade
