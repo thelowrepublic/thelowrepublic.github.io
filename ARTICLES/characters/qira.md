@@ -20,15 +20,15 @@ infobox:
   position: "Head of [[The Shadow Collective#Crimson Dawn|Crimson Dawn]]"
 ---
 
-**Qi'ra** has been at the head of [[The Shadow Collective#Crimson Dawn|Crimson Dawn]], the trading, intelligence and recruiting arm of the [[The Shadow Collective|Shadow Collective]], since 6 BBY. She brokered most of the agreements that hold the Collective's syndicates together, and she is the most liked person in the organisation. [[Han Solo]], whom she had known before either of them worked for anyone, flew for her for six years.
+**Qi'ra** has led [[The Shadow Collective#Crimson Dawn|Crimson Dawn]], the [[The Shadow Collective|Shadow Collective]]'s trading, espionage and recruitment branch, since 6 BBY. She negotiated most of the agreements between the Collective's syndicates, and she is the most liked person in the organisation. [[Han Solo]], whom she had known before either of them worked for anyone, flew for her for six years.
 
 ## Crimson Dawn
 
 Qi'ra runs Crimson Dawn since 6 BBY, the Shadow Collective's trading arm and its main source of money. She has met [[Maul]] in person on eleven recorded occasions and has outlasted three predecessors who met him more often than that. She has said that the man she meets now is not the one she first met, in a tone nobody could read.
 
-From her first year in charge she set one priority above the rest: that the [[Galactic regions#The Outer Rim|Outer Rim]] should prosper, lawfully where possible and otherwise where not. A world that does well pays better, recruits better and informs better. The syndicates under the Collective had spent years undercutting one another. Qi'ra sat their bosses down and brokered the agreements that let them stop: shared routes, divided territory, and a cut for each of them larger than the one they had been fighting over. When the Pyke Syndicate split in 2 BBY, it was she who settled the terms on which [[Sarn Vekh]]'s fifth came over.
+Since taking over, her main priority has been the prosperity of the [[Galactic regions#The Outer Rim|Outer Rim]], legal or illegal, because wealthier worlds bring the Collective more money, more recruits and more information. Before her, the syndicates under the Collective often competed with each other. Qi'ra negotiated agreements between them over routes and territory that left each of them better off. In 2 BBY she also negotiated the terms under which [[Sarn Vekh]]'s fifth of the Pyke Syndicate stayed with the Collective.
 
-Diplomacy is her preference, not her limit. In 3 BBY a Black Sun vigo broke one of her route agreements. His own lieutenants delivered him to her within the week, and his territory went to the syndicate he had cheated. He was not seen again.
+She prefers negotiation, but she can be as ruthless as Maul when she has to be. In 3 BBY a Black Sun vigo broke one of her agreements. Within a week his own lieutenants handed him over to her, and his territory was given to the syndicate he had cheated. He was not seen again.
 
 ## Han Solo
 
@@ -38,7 +38,7 @@ Diplomacy is her preference, not her limit. In 3 BBY a Black Sun vigo broke one 
 
 ## Nadi Orl
 
-Qi'ra works more closely with [[Nadi Orl]] than with anyone else in the Collective. Neither of them calls it a friendship. They meet far more often than either of them meets [[Maul]]. Since Maul withdrew from the Collective's daily business, it has been widely rumoured that their combined efforts have begun turning the Collective into something more noble than a crime syndicate.
+Qi'ra works more closely with [[Nadi Orl]] than with anyone else in the Collective, though neither of them would call it a friendship. The two meet far more often than either of them meets [[Maul]]. Since Maul stopped running the Collective day to day, it has been widely rumoured that the two women are slowly turning it into something more noble than a crime syndicate.
 
 ## In 2 ABY
 

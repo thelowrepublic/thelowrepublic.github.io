@@ -34,11 +34,11 @@ The Nightborn are only one part of it: the order of Force-users based on [[Datho
 
 ## Crimson Dawn
 
-Crimson Dawn is the Collective's trading arm and its main source of money, and trade is the least of what it does. It is also how the Collective listens and how it grows. Its agents sit in corporate offices, port authorities and planetary ministries across the Rim, bought or placed, and what they learn reaches Crimson Dawn first. On [[Ferrix]] it ran the corporate offices from within for at least three years before anyone outside noticed. Its recruiters bring in most of the people who join the Collective at all.
+Crimson Dawn is the Collective's trading arm and main source of income, as well as its espionage and recruitment branch. Its agents work inside corporate offices, port authorities and planetary governments across the Rim, either bribed or planted, and report what they learn. On [[Ferrix]] it secretly ran the corporate offices for at least three years before anyone outside found out. Most people who join the Collective are recruited by Crimson Dawn.
 
-[[Qi'ra]] has run Crimson Dawn since 6 BBY. She has met [[Maul]] in person on eleven recorded occasions and has outlasted three predecessors who met him more often than that. Most of the agreements that keep the Collective's syndicates from fighting one another are her work.
+[[Qi'ra]] has run Crimson Dawn since 6 BBY. She has met [[Maul]] in person on eleven recorded occasions and has outlasted three predecessors who met him more often than that. She negotiated most of the agreements that stop the Collective's syndicates from fighting each other.
 
-No civilian employer would take [[Wolffe]] after his discharge. Crimson Dawn did, in 7 BBY. He became a recruiter. Over half the clone veterans on Collective payroll came in, directly or indirectly, through him. He arrives with a contract, a medical plan, a life extension treatment and a rank. And he is a fellow clone. [[Cassian Andor]] does the same work among the dockers and miners of eleven Rim sectors.
+No civilian employer would take [[Wolffe]] after his discharge. Crimson Dawn did, in 7 BBY. He became a recruiter. Over half the clone veterans on Collective payroll came in, directly or indirectly, through him. He arrives with a contract, a medical plan, a life extension treatment and a rank. And he is a fellow clone. [[Cassian Andor]] recruits workers for Crimson Dawn across eleven Rim sectors.
 
 [[Han Solo]] flew for Crimson Dawn for six years under Qi'ra, whom he had known before either of them worked for anyone. He was good at it, paid well, and did not ask what was in the sealed crates. Crimson Dawn priced [[Hondo Ohnaka]] out of four routes in 3 BBY and he couldn't really fight it.
 
