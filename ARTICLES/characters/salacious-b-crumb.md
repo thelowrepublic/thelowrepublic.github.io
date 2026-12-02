@@ -12,9 +12,9 @@ tags:
   region: [Outer Rim]
 redirects: [Salacious Crumb]
 infobox:
-  image: ""
+  image: "salacious-b-crumb.webp"
   image_caption: ""
-  artwork_author: ""
+  artwork_author: "Lucasfilm and Disney"
   artwork_author_link: ""
   name: Salacious B. Crumb
   species: Kowakian monkey-lizard
