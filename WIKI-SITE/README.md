@@ -109,6 +109,7 @@ Edit it on GitHub like any other file. Indent with spaces (never tabs), and put 
 | `categories` | The sidebar's Browse links and the category pages' names. |
 | `search_exclude` | Articles left out of search entirely (today none). |
 | `unlisted` | Easter eggs: left off their category page and out of search, but still opened by "Random article" and by links in other articles. Today Salacious B. Crumb. |
+| `surprise_link` | The article a click on any wiki link may open instead, and the chance of it (`0.001` is one click in a thousand; `0` turns it off). Today Salacious B. Crumb. |
 | `notices` | Boxes above an article's first paragraph (today none). Text may use `[[links]]`. |
 | `hidden` | Hidden articles (see the two special rules). Today none. |
 | `hidden_on_category_pages` | `true` lists hidden articles on their own category page; `false` leaves them off it too. |

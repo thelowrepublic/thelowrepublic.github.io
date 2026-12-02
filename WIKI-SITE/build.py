@@ -271,6 +271,7 @@ class Site:
         # unlisted articles (config `unlisted`, the authors' easter eggs): off the category pages,
         # search, the sitemap and the art credits, but still in random article and free to be linked
         self.unlisted = set(config.get("unlisted") or [])
+        self.surprise: tuple[Article, float] | None = None  # config `surprise_link`, set by load()
         self.quarantine = set(config.get("quarantine") or [])
         self.credits: dict[str, dict] = {}  # artist -> {"link", "articles": {title: count}}
         self.md = self._make_markdown()
@@ -325,6 +326,25 @@ class Site:
                     self.warn(where, f"/wiki/{slug}/ already leads to {self.redirects[slug][0].title}; skipped")
                 else:
                     self.redirects[slug] = (art, heading, name)
+        self.load_surprise()
+
+    def load_surprise(self) -> None:
+        """Config `surprise_link`: the article a click on any wiki link may open instead, and the
+        chance of it (0.001 is one click in a thousand). Off if unset, zero or wrong."""
+        cfg = self.config.get("surprise_link") or {}
+        if not cfg:
+            return
+        target = self.articles.get(str(cfg.get("article") or ""))
+        try:
+            chance = float(cfg.get("chance") or 0)
+        except (TypeError, ValueError):
+            chance = -1.0
+        if target is None:
+            self.warn("config.yml", f"surprise_link article `{cfg.get('article')}` is not an article title")
+        elif not 0 <= chance <= 1:
+            self.warn("config.yml", f"surprise_link chance `{cfg.get('chance')}` is not between 0 and 1")
+        elif chance > 0:
+            self.surprise = (target, chance)
 
     # ---- links --------------------------------------------------------------
 
@@ -640,7 +660,9 @@ class Site:
                 "transition": "" if transition == "none" else transition, "transition_seconds": f"{seconds:g}",
                 "categories": cats, "footer": self.config.get("footer", ""),
                 "disclaimer": disclaimer, "credits_href": f"{root}wiki/art-credits/",
-                "has_icon": bool(self.config.get("icon"))}
+                "has_icon": bool(self.config.get("icon")),
+                "surprise": self.surprise and {"href": root + self.surprise[0].url,
+                                               "chance": f"{self.surprise[1]:g}"}}
 
     def render_article(self, art: Article) -> str:
         env = {"root": art.root, "where": art.title, "links": [], "article": art}

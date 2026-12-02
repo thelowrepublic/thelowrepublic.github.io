@@ -8,6 +8,7 @@ so the live site stays on its last good version.
 
   links         every internal link, image, stylesheet and font points at a file
                 that exists, and every #anchor exists on the page it points to
+                (the surprise link's target included)
   completeness  every article, redirect, category and utility page was built, and
                 each category page lists exactly its category's listed articles
   hidden        no page names or links to a hidden article, except its own page,
@@ -40,7 +41,7 @@ SITE = HERE / "_site"
 sys.path.insert(0, str(HERE))
 import build  # noqa: E402  (the generator: reused to know what should have been built)
 
-ATTR_RE = re.compile(r'\b(?:href|src|poster)="([^"]+)"')
+ATTR_RE = re.compile(r'\b(?:href|src|poster|data-surprise)="([^"]+)"')
 SRCSET_RE = re.compile(r'\bsrcset="([^"]+)"')
 ID_RE = re.compile(r'\bid="([^"]+)"')
 CSS_URL_RE = re.compile(r"url\(\s*['\"]?([^'\")]+)['\"]?\s*\)")
@@ -190,15 +191,17 @@ class Checks:
                 failures.append(f"unlisted article {title} does not exist")
                 continue
             address = f"wiki/{art.slug}/"
+            # a real link to it; every page names it once in <body data-surprise> (config surprise_link)
+            link = re.compile(rf'href="[^"]*{re.escape(address)}"')
             if art.category in build.FOLDERS:
                 page = self.out / "category" / build.FOLDERS[art.category] / "index.html"
-                if address in self.text.get(page, ""):
+                if link.search(self.text.get(page, "")):
                     failures.append(f"{self.rel(page)} lists the unlisted article {title}")
             if any(e["u"] == art.url for e in titles) or any(e["u"] == art.url for e in texts):
                 failures.append(f"search can find the unlisted article {title}")
             if address in self.sitemap:
                 failures.append(f"sitemap.xml lists the unlisted article {title}")
-            if address in credits:
+            if link.search(credits):
                 failures.append(f"the art credits page lists the unlisted article {title}")
             if address not in random_page:
                 failures.append(f"random/ cannot pick the unlisted article {title}")

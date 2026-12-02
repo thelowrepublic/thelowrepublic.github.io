@@ -1,5 +1,5 @@
 // The Low Republic wiki: menu drawer, "Redirected from" note, contents highlighting,
-// image lightbox and the entry disclaimer.
+// image lightbox, the entry disclaimer and the surprise link.
 (() => {
   const html = document.documentElement;
   const body = document.body;
@@ -236,10 +236,35 @@
     show();
   }
 
+  // ---- Surprise link (config surprise_link) -----------------------------------
+  // Now and then (one click in a thousand) a link to another page of the wiki opens the easter
+  // egg instead. Left alone: links within the same page, links that leave the wiki, images and
+  // other files, links opened in a new tab or window, clicks another script has already handled
+  // (the lightbox), and every link on the easter egg's own page.
+  function setupSurprise() {
+    const target = body.dataset.surprise;
+    const chance = parseFloat(body.dataset.surpriseChance);
+    if (!target || !(chance > 0)) return;
+    const dest = new URL(target, location.href);
+    if (location.pathname === dest.pathname) return;
+    document.addEventListener("click", (e) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const link = e.target.closest("a[href]");
+      if (!link || (link.target && link.target !== "_self") || link.hasAttribute("download")) return;
+      const url = new URL(link.href, location.href);
+      if (url.origin !== location.origin || !url.pathname.endsWith("/")) return; // pages end in "/"
+      if (url.pathname === location.pathname && url.search === location.search) return; // same page
+      if (Math.random() >= chance) return;
+      e.preventDefault();
+      location.href = dest.href;
+    });
+  }
+
   setupTransition();
   setupAnimationSwitch();
   setupMenu();
   setupRedirectNote();
   setupContents();
   setupLightbox();
+  setupSurprise();
 })();

@@ -59,6 +59,11 @@ class RuleChecks(unittest.TestCase):
         shutil.rmtree(self.site / "wiki" / "dathomir")
         self.assertIn("links", self.failed())
 
+    def test_links_catch_a_surprise_link_to_nowhere(self):
+        self.edit("wiki/maul/index.html", 'data-surprise="../../wiki/salacious-b-crumb/"',
+                  'data-surprise="../../wiki/nowhere/"')
+        self.assertIn("links", self.failed())
+
     def test_links_catch_a_missing_anchor(self):
         self.edit("wiki/maul/index.html", 'id="background"', 'id="renamed"')
         self.assertIn("links", self.failed())

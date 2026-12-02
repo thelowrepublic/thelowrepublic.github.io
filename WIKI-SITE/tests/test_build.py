@@ -191,9 +191,27 @@ class Lists(unittest.TestCase):
         # authors' instruction, 2 December 2026: off the Characters page and out of search,
         # but random article can still open him and other pages may link to him
         self.assertIn("Salacious B. Crumb", SITE.unlisted)
-        self.assertNotIn("salacious-b-crumb", SITE.render_category("character"))
+        self.assertNotIn('href="../../wiki/salacious-b-crumb/"', SITE.render_category("character"))
         self.assertIn("Salacious B. Crumb", {a.title for a in SITE.listed()})  # the random/ pool
 
+
+
+class SurpriseLink(unittest.TestCase):
+    # authors' idea, 2 December 2026: one click in a thousand opens Salacious B. Crumb
+    def test_the_setting_reaches_every_page(self):
+        html = SITE.render_page("Test", "../../", "<p>Text.</p>")
+        self.assertEqual(CONFIG["surprise_link"]["article"], "Salacious B. Crumb")
+        self.assertIn('data-surprise="../../wiki/salacious-b-crumb/"', html)
+        self.assertIn(f'data-surprise-chance="{float(CONFIG["surprise_link"]["chance"]):g}"', html)
+
+    def test_a_wrong_article_or_no_chance_turns_it_off(self):
+        for cfg, warns in (({"article": "Nobody", "chance": 0.001}, True),
+                           ({"article": "Salacious B. Crumb", "chance": 0}, False),
+                           ({"article": "Salacious B. Crumb", "chance": 5}, True)):
+            site = build.Site({**CONFIG, "surprise_link": cfg}, Path(_TMP.name))
+            site.load()
+            self.assertNotIn("data-surprise", site.render_page("Test", "../../", "<p>Text.</p>"))
+            self.assertEqual(any("surprise_link" in w for w in site.warnings), warns)
 
 
 class PageTransition(unittest.TestCase):

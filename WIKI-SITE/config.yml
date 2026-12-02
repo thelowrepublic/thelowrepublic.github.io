@@ -28,6 +28,13 @@ search_exclude: []
 # other articles (authors' decision, 2 December 2026).
 unlisted: [Salacious B. Crumb]
 
+# Now and then a click on a link to another page of the wiki opens this article instead
+# (authors' idea, 2 December 2026). chance 0.001 is one click in a thousand; 0 turns it off.
+# Links within a page, links that leave the wiki, images and new-tab clicks are never affected.
+surprise_link:
+  article: Salacious B. Crumb
+  chance: 0.001
+
 # Boxes shown at the top of an article, above its first paragraph: article title -> label and
 # text (Markdown, so [[links]] work).
 notices: {}

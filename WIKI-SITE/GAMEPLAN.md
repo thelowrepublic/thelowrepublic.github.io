@@ -224,7 +224,7 @@ Every push to `main` runs, in order: the build, the rule checks (`tests/check_si
 
 | Check | Rule |
 |---|---|
-| links | Every internal link, image, stylesheet and font points at a file that exists, and every `#anchor` exists on its page. |
+| links | Every internal link, image, stylesheet and font points at a file that exists, and every `#anchor` exists on its page. The surprise link's target counts as a link (D44). |
 | completeness | Every article, redirect, category page and utility page was built; each category page lists exactly its category's listed articles. |
 | hidden | No page links to a hidden article (every link is resolved, however it is written) or names it by its title or redirect names, except its own page, its redirect stubs and its own category page (D35). It is never in `random/`, and it is in search (D7). |
 | unlisted | An unlisted article is on no category page and is out of search, the sitemap and the Art credits page, but `random/` can open it (D43). |
@@ -304,6 +304,7 @@ Work happens on the `claude/gifted-brown-x20p6v` branch and is merged into `main
 | D41 | The hidden-article rule dropped (authors' instruction, 25 November 2026) | Vesk Tolloran is no longer hidden: `hidden` is empty, so any article may link to him or name him, and he now appears in the random article, the sitemap and the Art credits page like any other article. The publish of 25 November had failed because The Greater Seswenna Union linked to him. The `hidden` setting and its check stay in the code, unused; the tests now try them out with a test setting instead of the real one. This supersedes D7, D8 and D35. |
 | D42 | New galaxy map (authors' file, 26 November 2026) | The Main Page map is now `lowrepublicnewmap.jpg`, credited beneath it as "Artwork by Lucasfilm and Disney (edited by Pablito)" (config `main_page: map: artwork_author`, with an optional `artwork_author_link`), in the same style as article credits. The old `lowrepublicmap.jpg` stays in the repository, unused. |
 | D43 | Salacious B. Crumb as an easter egg (authors' instruction, 2 December 2026) | Articles listed in `unlisted` in `config.yml` are left off their category page and out of search, the sitemap and the Art credits page. They are still in the random article, at their address and redirects, and other articles may link to them, as The Hutt Clans' See also does. Salacious B. Crumb is the only one. |
+| D44 | The surprise link (authors' idea, 2 December 2026) | One click in a thousand on a link to another page of the wiki opens Salacious B. Crumb instead (config `surprise_link`: `article` and `chance`; a chance of 0 turns it off). Links within the same page, links that leave the wiki, images, new-tab clicks and every link on Crumb's own page are never affected. The page carries the target in `<body data-surprise>`, and the links check makes sure it exists. Tried in a browser on 2 December 2026 with the chance at 1: article, sidebar, category, Main Page, search-suggestion and keyboard clicks opened Crumb, and the other kinds of link did not. |
 
 ---
 
