@@ -34,9 +34,11 @@ The Nightborn are only one part of it: the order of Force-users based on [[Datho
 
 ## Crimson Dawn
 
-[[Qi'ra]] runs Crimson Dawn since 6 BBY, the Shadow Collective's trading arm and its main source of money. She has met [[Maul]] in person on eleven recorded occasions and has outlasted three predecessors who met him more often than that.
+Crimson Dawn is the Collective's trading arm and its main source of money, and trade is the least of what it does. It is also how the Collective listens and how it grows. Its agents sit in corporate offices, port authorities and planetary ministries across the Rim, bought or placed, and what they learn reaches Crimson Dawn first. On [[Ferrix]] it ran the corporate offices from within for at least three years before anyone outside noticed. Its recruiters bring in most of the people who join the Collective at all.
 
-No civilian employer would take [[Wolffe]] after his discharge. Crimson Dawn did, in 7 BBY. He became a recruiter. Over half the clone veterans on Collective payroll came in, directly or indirectly, through him. He arrives with a contract, a medical plan, a life extension treatment and a rank. And he is a fellow clone.
+[[Qi'ra]] has run Crimson Dawn since 6 BBY. She has met [[Maul]] in person on eleven recorded occasions and has outlasted three predecessors who met him more often than that. Most of the agreements that keep the Collective's syndicates from fighting one another are her work.
+
+No civilian employer would take [[Wolffe]] after his discharge. Crimson Dawn did, in 7 BBY. He became a recruiter. Over half the clone veterans on Collective payroll came in, directly or indirectly, through him. He arrives with a contract, a medical plan, a life extension treatment and a rank. And he is a fellow clone. [[Cassian Andor]] does the same work among the dockers and miners of eleven Rim sectors.
 
 [[Han Solo]] flew for Crimson Dawn for six years under Qi'ra, whom he had known before either of them worked for anyone. He was good at it, paid well, and did not ask what was in the sealed crates. Crimson Dawn priced [[Hondo Ohnaka]] out of four routes in 3 BBY and he couldn't really fight it.
 
