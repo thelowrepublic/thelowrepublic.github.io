@@ -348,9 +348,11 @@ When a section summarises a topic that has its own article, the first line under
 - **Slips and spelling:** obvious slips in the masterdoc are fixed, and American spellings are made British, wherever a sentence is carried. Both lists are in `WORKFILES/author-corrections.md`. A new slip goes to the authors before it is fixed.
 - **The general "you" stays.** The masterdoc's "you" in turns of phrase, such as "the benevolent authority that does not come for you", is general. It does not address the reader, so it is carried as written.
 - **The brief's sentence-length rules do not apply to articles.** These are the average of nine words, almost nothing over twenty, and one joining word. They were for writing the masterdoc.
-- **New text follows the masterdoc's own voice.** This covers what an article has to add itself: the lead, the Background, and a linking sentence where a passage needs one.
+- **New text is written plainly (authors' rule, 2 December 2026).** This covers everything an article adds itself: the lead, the Background, linking sentences and new sections. Say things directly and clearly, in as few words as needed, like a normal wiki. No literary flourishes, aphorisms or rhetorical build-ups.
+  - Not: "Crimson Dawn is the Collective's trading arm and its main source of money, and trade is the least of what it does. It is also how the Collective listens and how it grows."
+  - But: "Crimson Dawn is the Collective's trading arm and main source of income, as well as its espionage and recruitment branch."
+  - Do not end a paragraph with a pointer such as "X has never said / confirmed / denied it". Give the facts and let the reader draw the conclusion.
   - the historical register, never addressing the reader
-  - dry understatement
   - British spelling, and "magick"
 - **No em dashes anywhere, including the front matter.** En dashes are used only in ranges (`19–15 BBY`).
 - **Closing sentences:** when an article retells a masterdoc passage, it keeps that passage's closing sentence. Those sentences carry the weight.
