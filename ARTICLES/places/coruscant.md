@@ -19,6 +19,7 @@ infobox:
   type: Planet
   region: Core
   held_by: ["[[The Galactic Republic]]"]
+  population: About three billion organics and twenty-four billion droids
   locations: [Jedi Temple, the Sith shrine beneath it]
 ---
 
@@ -45,6 +46,14 @@ Fifteen weeks after [[The Battle of Yavin|Yavin]] the Republic made the Order an
 The Coruscant body took the name [[The Jedi Templars|Jedi Templars]] within the year. The Templars moved back into a Temple with a [[The Reckoning of the Jedi#The shrine, 18 BBY|Sith shrine]] under it. The shrine was sealed and reconsecrated in the first month and the Templars consider the matter closed. [[Ossus Order|Ossus]] raises it in every communication between the two bodies without fail, and has been asked to stop pestering.
 
 ## In 2 ABY
+
+Coruscant is home to about three billion organics, more than any other world, but only a thousandth of the three trillion who lived there before the [[The Census of 4 BBY|Candorian plague]]. About one in every twenty-seven people in the Republic lives on Coruscant.
+
+The city has over five thousand levels, numbered from the bottom up, and the surface is Level 5127. The inhabited districts are scattered across the planet like small bubbles in an ocean of concrete and steel, with stretches of empty city between them. Within each district the top levels are fully lived in, but below them the emptiness grows exponentially, with dozens of vacant levels between inhabited ones. Deep inhabited pockets such as Level 1313 are rare.
+
+Despite its empty stretches, Coruscant always looks busy. As the trade capital of the galaxy, it holds an enormous number of automated warehouses, freight lines and distribution centres. A single complex can run for hundreds of kilometres, all of it coordinated by one droid control core at its centre.
+
+Coruscant also has more droids than any other world: about twenty-four billion, eight for every organic and a fifth of all the droids in the galaxy. About a third of them work in homes, businesses and the city's trade. Most of the rest are deep within the bowels of the planet. They were set to work thousands of years ago and still maintain power plants and filtration systems that have not served any organic for generations.
 
 The Senate judges the [[The Judicial Forces and the Sector Rangers|Judicial Forces and the Sector Rangers]] only by two numbers. One is how much money went into a sector, and the other is how fast its crime rate fell. Nothing else reaches Coruscant. Where the local authority is honest, the arrangement works very well. Where it is not, the Republic is unknowingly paying for the [[The Shadow Collective|Collective]]'s police, and the crime is still kept in check, just for a different reason.
 

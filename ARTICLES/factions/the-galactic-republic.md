@@ -20,11 +20,11 @@ infobox:
   leader: ["[[Sevrin Dal]]"]
   seat: "[[Coruscant]]"
   territory: A thousand sectors
-  strength: About eighty billion people
+  strength: About eighty billion people and a hundred and twenty billion droids
   status: Active
 ---
 
-The **Galactic Republic** holds about eighty billion people in a thousand sectors. Since the death of [[The Death of Palpatine|Palpatine]] in 19 BBY it has been [[The Republic Remade|remade]] under a new charter. Since 0 ABY it has fought the [[The Shadow War|Shadow War]] against the [[The Shadow Collective|Shadow Collective]], a war the Senate never declared. Eleven sectors have declared [[The Secessions|secession]], and the Republic recognises none of it.
+The **Galactic Republic** holds about eighty billion people and a hundred and twenty billion droids in a thousand sectors. Since the death of [[The Death of Palpatine|Palpatine]] in 19 BBY it has been [[The Republic Remade|remade]] under a new charter. Since 0 ABY it has fought the [[The Shadow War|Shadow War]] against the [[The Shadow Collective|Shadow Collective]], a war the Senate never declared. Eleven sectors have declared [[The Secessions|secession]], and the Republic recognises none of it.
 
 ## The charter
 
