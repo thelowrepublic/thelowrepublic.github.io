@@ -55,8 +55,6 @@ Despite its empty stretches, Coruscant always looks busy. As the trade capital o
 
 Coruscant also has more droids than any other world: about twenty-four billion, eight for every organic and a fifth of all the droids in the galaxy. About a third of them work in homes, businesses and the city's trade. Most of the rest are deep within the bowels of the planet. They were set to work thousands of years ago and still maintain power plants and filtration systems that have not served any organic for generations.
 
-The Senate judges the [[The Judicial Forces and the Sector Rangers|Judicial Forces and the Sector Rangers]] only by two numbers. One is how much money went into a sector, and the other is how fast its crime rate fell. Nothing else reaches Coruscant. Where the local authority is honest, the arrangement works very well. Where it is not, the Republic is unknowingly paying for the [[The Shadow Collective|Collective]]'s police, and the crime is still kept in check, just for a different reason.
-
 ## See also
 
 - [[The Reckoning of the Jedi]]
