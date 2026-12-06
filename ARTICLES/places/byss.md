@@ -25,7 +25,7 @@ infobox:
 
 ## Background
 
-Byss is a terrestrial world in the [[Galactic regions#The Deep Core|Deep Core]], lit by a sun that gives it an eerie glow. It was discovered only late in the days of the Old Republic. It lies at the end of the Byss Run, which links it to [[Empress Teta]] by way of the volcanic world Prakith, and the run forms part of the longer Nexus Route between Byss and the Abregado system in the Core. In 19 BBY the Separatist fleet that struck [[Coruscant]] came that way.
+Byss is a terrestrial world in the [[Galactic regions#The Deep Core|Deep Core]], lit by a sun that gives it an eerie glow. It was discovered only late in the days of the Old Republic. It lies at the end of the Byss Run, which links it to [[Empress Teta]], and the run forms part of the longer Nexus Route between Byss and the Abregado system in the Core.
 
 ## History
 
