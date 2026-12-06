@@ -28,11 +28,7 @@ infobox:
 
 ## Background
 
-Alor Keto is a member of the Keto family, which rules [[Empress Teta]] and claims descent from the Empress Teta of the Qel-Droma Epics. By the time of the Clone Wars the family, like the planet's other noble houses, was under the control of the Mining Guild, then part of the Commerce Guild. Alor's reign has lasted several decades. For most of it he was thought weak and ineffectual, a puppet of the Guild.
-
-## The Clone Wars
-
-When the Clone Wars began, the Mining Guild sided with the [[The Long War|Confederacy of Independent Systems]] and took [[Empress Teta]] with it. Nobles loyal to the Republic fled to [[Coruscant]]. Alor stayed on his throne, signed what the Guild put in front of him and said nothing in public about the war.
+Alor Keto is a member of the Keto family, which rules [[Empress Teta]] and claims descent from the Empress Teta of the Qel-Droma Epics. By the time of the Clone Wars the family, like the planet's other noble houses, was under the control of the Mining Guild, then part of the Commerce Guild. Alor's reign has lasted several decades. For most of it he was thought weak and ineffectual, a puppet of the Guild. When the Clone Wars began, the Mining Guild sided with the [[The Long War|Confederacy of Independent Systems]] and took [[Empress Teta]] with it. Nobles loyal to the Republic fled to [[Coruscant]]. Alor stayed on his throne and signed what the Guild put in front of him.
 
 ## The Long War, 19–15 BBY
 
