@@ -24,11 +24,11 @@ infobox:
   locations: [Cinnagar, The Royal District]
 ---
 
-**Empress Teta** is an ancient city-world in the Koros sector of the [[Galactic regions#The Deep Core|Deep Core]], at the junction of the routes that lead into it from [[Coruscant]]. It sided with the Confederacy in the Clone Wars and returned to the [[The Galactic Republic|Republic]] early in the [[The Long War|Long War]], on terms that put the Mining Guild's fortune in the hands of its ruling Keto family and gave it the neighbouring world of [[Byss]].
+**Empress Teta** is an ancient city-world in the Koros sector of the [[Galactic regions#The Deep Core|Deep Core]]. It sided with the Confederacy in the Clone Wars and returned to the [[The Galactic Republic|Republic]] early in the [[The Long War|Long War]], on terms that put the Mining Guild's fortune in the hands of its ruling Keto family and gave it the neighbouring world of [[Byss]].
 
 ## Background
 
-Empress Teta is an ecumenopolis. Its capital, Cinnagar, has grown over millennia to cover the whole surface, and some of its buildings are dated to about 27,000 BBY. Known as Koros or Koros Major in its namesake's lifetime, it is home to one of the galaxy's oldest and most affluent human civilisations. Its carbonite mines supplied the sleeper ships that carried humanity through the Core, and the Koros Trunk Line that took the carbonite to [[Coruscant]] is still called the 'Carbonite Pipeline'. Andris spice was mined there as well. From Empress Teta the Byss Run continues deeper into the [[Galactic regions#The Deep Core|Deep Core]], by way of Prakith to [[Byss]].
+Empress Teta is an ecumenopolis. Its capital, Cinnagar, has grown over millennia to cover the whole surface, and some of its buildings are dated to about 27,000 BBY. Known as Koros or Koros Major in its namesake's lifetime, it is home to one of the galaxy's oldest and most affluent human civilisations. Its carbonite mines supplied the sleeper ships that carried humanity through the Core, and the Koros Trunk Line that took the carbonite to [[Coruscant]] is still called the 'Carbonite Pipeline'. Andris spice was mined there as well. From Empress Teta the [[Byss]] Run continues deeper into the [[Galactic regions#The Deep Core|Deep Core]].
 
 The planet's early history survives in the Qel-Droma Epics, a cycle of poems about the Empress Teta's conquest of the Koros system, her stand against the Sith Lord Naga Sadow in the Great Hyperspace War, and the Jedi Ulic Qel-Droma's years among the Krath. The Jedi taught the Epics as history. Archaeology has proved inconclusive.
 
