@@ -24,7 +24,7 @@ infobox:
   position: Emperor of Empress Teta
 ---
 
-**Alor Keto** is the Emperor of [[Empress Teta]], the ancient city-world at the gateway to the [[Galactic regions#The Deep Core|Deep Core]]. For decades he was taken for a figurehead of the Mining Guild. Early in the [[The Long War|Long War]] he brought his world back into the [[The Galactic Republic|Republic]] in exchange for the Guild's fortune, and spent it on turning the neighbouring world of [[Byss]] into the breadbasket of the Deep Core.
+**Alor Keto** is the Emperor of [[Empress Teta]], the ancient city-world at the gateway to the [[Galactic regions#The Deep Core|Deep Core]]. For decades he was a figurehead of the Mining Guild. Early in the [[The Long War|Long War]] he brought his world back into the [[The Galactic Republic|Republic]] in exchange for the Guild's fortune, and spent it on turning the neighbouring world of [[Byss]] into the breadbasket of the Deep Core.
 
 ## Background
 
