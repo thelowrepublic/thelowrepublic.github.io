@@ -30,7 +30,7 @@ infobox:
 
 Empress Teta is an ecumenopolis. Its capital, Cinnagar, has grown over millennia to cover the whole surface, and some of its buildings are dated to about 27,000 BBY. Known as Koros or Koros Major in its namesake's lifetime, it is home to one of the galaxy's oldest and most affluent human civilisations. Its carbonite mines supplied the sleeper ships that carried humanity through the Core, and the Koros Trunk Line that took the carbonite to [[Coruscant]] is still called the 'Carbonite Pipeline'. Andris spice was mined there as well. From Empress Teta the [[Byss]] Run continues deeper into the [[Galactic regions#The Deep Core|Deep Core]].
 
-The planet's early history survives in the Qel-Droma Epics, a cycle of poems about the Empress Teta's conquest of the Koros system, her stand against the Sith Lord Naga Sadow in the Great Hyperspace War, and the Jedi Ulic Qel-Droma's years among the Krath. The Jedi taught the Epics as history. Archaeology has proved inconclusive.
+The planet's early history survives in the Qel-Droma Epics, a cycle of poems about the Empress Teta's conquest of the Koros system, her stand against the Sith Lord Naga Sadow in the Great Hyperspace War, and the Jedi Ulic Qel-Droma's years among the Krath.
 
 The Mining Guild made Empress Teta one of its first strongholds, and by the Clone Wars it controlled the ruling Keto family and the other noble houses in all but name. When the Guild sided with the [[The Long War|Confederacy of Independent Systems]], Empress Teta went with it, and nobles loyal to the Republic fled to Coruscant. In 19 BBY the Separatist fleet that struck Coruscant came down the Nexus Route, through the Tetan system.
 
