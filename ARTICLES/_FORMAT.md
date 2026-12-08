@@ -339,16 +339,11 @@ When a section summarises a topic that has its own article, the first line under
 
 ### 5.5 Text conventions
 
-- **Masterdoc sentences stay as written (authors' rule, 15 October 2026).** An article reuses the masterdoc's sentences with the same wording, length and structure. Never split, shorten, merge or reword a masterdoc sentence for style. Change one only when the article's structure requires it:
-  - a pronoun, "also" or "the latter" that points at text the article does not carry
-  - an author correction
-  - a sentence of which only part belongs in the article
-
-  Make the smallest change that works, and keep the rest verbatim. If unsure about a sentence, ask the authors. `WORKFILES/tools/sentence_check.py` flags masterdoc sentences that an article has split or reworded.
+- **Masterdoc sentences may be reworded (authors' decision, 8 December 2026).** The earlier rule (15 October 2026) that articles keep the masterdoc's sentences word for word applied while the masterdoc was being turned into articles. It no longer applies: new and refined text may reword, split, merge or shorten them.
 - **Slips and spelling:** obvious slips in the masterdoc are fixed, and American spellings are made British, wherever a sentence is carried. Both lists are in `WORKFILES/author-corrections.md`. A new slip goes to the authors before it is fixed.
 - **The general "you" stays.** The masterdoc's "you" in turns of phrase, such as "the benevolent authority that does not come for you", is general. It does not address the reader, so it is carried as written.
 - **The brief's sentence-length rules do not apply to articles.** These are the average of nine words, almost nothing over twenty, and one joining word. They were for writing the masterdoc.
-- **New text is written plainly (authors' rule, 2 December 2026).** This covers everything an article adds itself: the lead, the Background, linking sentences and new sections. Say things directly and clearly, in as few words as needed, like a normal wiki. No literary flourishes, aphorisms or rhetorical build-ups.
+- **Text is written plainly (authors' rule, 2 December 2026).** This covers all article text, whether new or reworked from the masterdoc. Say things directly and clearly, in as few words as needed, like a normal wiki. No literary flourishes, aphorisms or rhetorical build-ups.
   - Not: "Crimson Dawn is the Collective's trading arm and its main source of money, and trade is the least of what it does. It is also how the Collective listens and how it grows."
   - But: "Crimson Dawn is the Collective's trading arm and main source of income, as well as its espionage and recruitment branch."
   - Do not end a paragraph with a pointer such as "X has never said / confirmed / denied it". Give the facts and let the reader draw the conclusion.
