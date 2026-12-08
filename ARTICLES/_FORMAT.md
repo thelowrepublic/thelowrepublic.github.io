@@ -350,7 +350,6 @@ When a section summarises a topic that has its own article, the first line under
   - the historical register, never addressing the reader
   - British spelling, and "magick"
 - **No em dashes anywhere, including the front matter.** En dashes are used only in ranges (`19–15 BBY`).
-- **Closing sentences:** when an article retells a masterdoc passage, it keeps that passage's closing sentence. Those sentences carry the weight.
 - **Keep the hedges:** compression must never drop the masterdoc's qualifiers, such as "supposedly", "about", "almost certainly", "nothing has ever been proved" or a named exception. Several of them guard deliberate ambiguities.
 - **Check inferred dates:** a year worked out from a relative date ("three months before Yavin", "at nineteen") must agree with the ages and dates elsewhere in the masterdoc.
 - **Nothing beyond the sources:** the cited passages and, in Background only, the canon notes. Nothing else. Where `WORKFILES/author-corrections.md` corrects the masterdoc, the correction wins.
