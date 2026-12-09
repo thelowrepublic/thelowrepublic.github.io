@@ -43,7 +43,7 @@ Palpatine had promised Anakin Skywalker knowledge that would prevent his wife's 
 
 *Main article: [[The Manumission Act]]*
 
-The Manumission Act of 16 BBY made every [[Clones|clone]] a citizen. Padmé Amidala drafted it and [[Bail Organa]] carried it. [[Ahsoka Tano]] and Captain [[Rex]] argued it through the Senate, giving more than four hundred hours of testimony between them. It passed as much out of necessity as conscience. Eight million living beings could not be released from service into nothing at all, with no standing under any law. Two million of them were children.
+The Manumission Act of 16 BBY made every [[Clones|clone]] a citizen. Padmé Amidala drafted it and [[Bail Organa]] carried it. [[Ahsoka Tano]] and Captain [[Rex]] argued it through the Senate, giving more than four hundred hours of testimony between them. It passed as much out of necessity as conscience. Kamino had delivered about sixty million clones between 22 and 17 BBY. The clone army peaked at about twenty million in 17 BBY, and by 16 BBY about forty-eight million clones had died. Fourteen million living beings could not be released from service into nothing at all, with no standing under any law. Two million of them were children.
 
 ## Murkhana, 16–14 BBY
 

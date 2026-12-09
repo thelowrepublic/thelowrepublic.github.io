@@ -17,7 +17,7 @@ infobox:
   artwork_author: ""
   artwork_author_link: ""
   type: Population group
-  strength: around one and a half million
+  strength: a little over three million
   status: Citizens since 16 BBY
 ---
 
@@ -39,15 +39,15 @@ Every clone trooper carried a small organic chip put in during growth, holding o
 
 The chips came out between 18 and 17 BBY and every surviving trooper was cleared. Production was stopped in 17 BBY and the Kaminoan contract was cancelled the same year.
 
-The Manumission Act of 16 BBY made every clone a citizen. [[Ahsoka Tano]] and Captain [[Rex]] argued it through the Senate, giving more than four hundred hours of testimony between them. It passed as much out of necessity as conscience. Eight million living beings could not be released from service into nothing at all, with no standing under any law. Two million of them were children.
+The Manumission Act of 16 BBY made every clone a citizen. [[Ahsoka Tano]] and Captain [[Rex]] argued it through the Senate, giving more than four hundred hours of testimony between them. It passed as much out of necessity as conscience. Kamino had delivered about sixty million clones between 22 and 17 BBY. The clone army peaked at about twenty million in 17 BBY, and by 16 BBY about forty-eight million clones had died. Fourteen million living beings could not be released from service into nothing at all, with no standing under any law. Two million of them were children.
 
-About half of the adults signed on again as volunteers. They served in the [[The Republic Corps#The Auxiliary Corps|Auxiliary Corps]], beside conscripted citizens who had been given a few weeks of training. The clones fought the rest of the [[The Long War|Long War]] as citizens of a Republic they had already defended for seven years without belonging to it. Most of them died before it ended. A little over three million adult clones were left alive when the Long War was over.
+About half of the adults signed on again as volunteers. They served in the [[The Republic Corps#The Auxiliary Corps|Auxiliary Corps]], beside conscripted citizens who had been given a few weeks of training. The clones fought the rest of the [[The Long War|Long War]] as citizens of a Republic they had already defended for seven years without belonging to it. Most of them died before it ended. About six million adult clones were left alive when the Long War was over.
 
-Beside them the Republic began raising a recruited army in 18 BBY, the first since the Ruusan Reformations. It was called the [[The Republic Corps|Republic Corps]]. The Republic has eight million under arms, one citizen in every ten thousand. That is a third more than the clone army numbered in 19 BBY, at three times the cost. A clone cost his growth, his armour and his rations. A commando costs a wage, a veteran pension and an allowance for their family.
+Beside them the Republic began raising a recruited army in 18 BBY, the first since the Ruusan Reformations. It was called the [[The Republic Corps|Republic Corps]]. The Republic has forty million under arms, one citizen in every ten thousand. That is twice what the clone army numbered at its peak, at five times the cost. A clone cost his growth, his armour and his rations. A commando costs a wage, a veteran pension and an allowance for their family.
 
 ## The wards
 
-Production of clone batches stopped in 17 BBY, but a clone takes ten years to reach deployment age. Everyone decanted after 27 BBY was still growing when the contract was cancelled. There were about two million of them, and the youngest were only days old.
+Production of clone batches stopped in 17 BBY, but a clone takes ten years to reach deployment age. Everyone decanted after 27 BBY was still growing when the contract was cancelled. Kamino had cut production sharply after 27 BBY, when the payments for the original order slowed. There were about two million of them, and the youngest were only days old.
 
 The Republic became their guardian overnight and had no plan for it. Although the main production contract was cancelled, the Kaminoans were kept on under a stripped-down agreement. Accusations and allegations about the immorality of their cloning practices were quietly dropped, in exchange for the Kaminoans taking on the duty to see the underaged clones to adulthood, because they already had the facilities and know-how to raise them. The work was done at cost and without enthusiasm on either side. A Ministry of the Interior programme advertised the children for adoption across the Core and the Inner Rim. It ran for nine years, and out of the pool of two million, sixty thousand were adopted by independent families, fifty thousand were adopted by adult clone troopers, and three thousand were adopted directly by the [[The Reckoning of the Jedi|Jedi Order]] when they moved.
 
@@ -57,7 +57,7 @@ Of course, this entire clone cohort was not a group with consistent age. The old
 
 The clones had grown fast and they aged fast to match. Troopers decanted in 32 BBY were physically thirty-six by 14 BBY, and fifty-six in 4 BBY. Their pensions had been worked out on the assumption that they would age like ordinary men. They were not corrected until 6 BBY, by which point most of the men they were meant for were dead. Laws to protect clone veterans looking for work were debated in four sessions running and passed in none of them.
 
-Between 16 and 7 BBY the Republic turned more than five million clones out into the galaxy. They were new citizens on paper and more than half were elderly in the body, trained for a job that no longer existed, living on a pension worked out for a man in his thirties. [[Wolffe]] was discharged in 12 BBY at a physical age of about forty. No civilian employer would take him.
+Between 16 and 7 BBY the Republic turned more than six million clones out into the galaxy. They were new citizens on paper and more than half were elderly in the body, trained for a job that no longer existed, living on a pension worked out for a man in his thirties. [[Wolffe]] was discharged in 12 BBY at a physical age of about forty. No civilian employer would take him.
 
 ## On Ossus
 
@@ -85,7 +85,7 @@ The Collective also sponsors Ko Sai's procedure for all clones working for it. I
 
 ## In 2 ABY
 
-Around one and a half million of the eight million are still alive in 2 ABY. Most of them never fought. The men who served were those decanted before 27 BBY and most are physically approaching seventy. The ones raised as wards are physically between forty and sixty. The latter are the reason the survivor numbers are as high as they are.
+A little over three million of the fourteen million are still alive in 2 ABY. Most of them never fought. The men who served were those decanted before 27 BBY and most are physically approaching seventy. The ones raised as wards are physically between forty and sixty. The latter are the reason the survivor numbers are as high as they are.
 
 ## See also
 

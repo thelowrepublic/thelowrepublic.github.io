@@ -18,7 +18,7 @@ infobox:
   artwork_author_link: ""
   type: Law enforcement
   leader: ["[[Eogun Vidoc]] (Judicial Forces, through the Judicial Oversight Office)"]
-  strength: About one hundred million Sector Rangers and one million Judicial Forces investigators
+  strength: About four hundred million full-time Sector Rangers, as many again since the Shadow War, and five million Judicial Forces investigators
   affiliated_with: ["[[The Galactic Republic]]", Ministry of Security]
   status: Active
 ---
@@ -35,7 +35,7 @@ What the Republic has grown since [[The Battle of Yavin|Yavin]] is not the [[The
 
 ## The two forces
 
-The Republic's real strength on the ground is not the Corps, but the Judicial Forces and the Sector Rangers. Their task is to keep conflicts from escalating into a war. If one does, the Corps is called upon to end it. The Judicial Forces serve the courts: they investigate, arrest and are entitled to pass judgement in local matters. The Sector Rangers patrol everything that the Corps doesn't: ports, roads, outlying settlements and the lanes between worlds. There are about one hundred million Sector Rangers, scattered across the galaxy, and about one million Judicial Forces investigators. Together they are more than twelve times what the Corps can muster.
+The Republic's real strength on the ground is not the Corps, but the Judicial Forces and the Sector Rangers. Their task is to keep conflicts from escalating into a war. If one does, the Corps is called upon to end it. The Judicial Forces serve the courts: they investigate, arrest and are entitled to pass judgement in local matters. The Sector Rangers patrol everything that the Corps doesn't: ports, roads, outlying settlements and the lanes between worlds. There are about four hundred million full-time Sector Rangers, scattered across the galaxy. Since the Shadow War began, about as many again serve beside them: some two hundred and forty million part-timers, volunteers and reservists, and some hundred and sixty million security droids. There are also about five million Judicial Forces investigators. Together they are about twenty times what the Corps can muster.
 
 ## How they are run
 

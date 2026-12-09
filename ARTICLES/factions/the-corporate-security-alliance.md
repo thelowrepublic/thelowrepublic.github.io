@@ -20,11 +20,11 @@ infobox:
   founded: Fourth month of 2 ABY
   founder: [The corporate boards of the Corporate Sector]
   territory: Member worlds in the Corporate Sector and the sectors around it
-  strength: Fifty thousand declared by the end of 2 ABY
+  strength: A hundred thousand declared by the end of 2 ABY
   status: Active
 ---
 
-The **Corporate Security Alliance** is a standing security force paid for by the corporate boards of the Corporate Sector and its neighbours. They founded it in 2 ABY to drive the [[The Shadow Collective|Shadow Collective]] off their worlds, and it has done so wherever it has fought. By the end of 2 ABY, the year it was founded, it had declared a force of fifty thousand.
+The **Corporate Security Alliance** is a standing security force paid for by the corporate boards of the Corporate Sector and its neighbours. They founded it in 2 ABY to drive the [[The Shadow Collective|Shadow Collective]] off their worlds, and it has done so wherever it has fought. By the end of 2 ABY, the year it was founded, it had declared a force of a hundred thousand.
 
 ## The corporations and the Collective
 
@@ -60,7 +60,7 @@ For the Republic the Alliance is convenient. The [[The Republic Corps|Corps]] ga
 
 ## The numbers
 
-What concerns the Ministry most is how quickly the Alliance raised its army. Its first troops were in the field, armed and armoured, two months after the signing. By the end of the year it had declared a force of fifty thousand at its shareholder meetings, with more supposedly on the way. The Corps took two years to stand up, and the [[The Grand Union Army#The armour|Union]] spent ten years readying its factories for its armour alone.
+What concerns the Ministry most is how quickly the Alliance raised its army. Its first troops were in the field, armed and armoured, two months after the signing. By the end of the year it had declared a force of a hundred thousand at its shareholder meetings, with more supposedly on the way. The Corps took two years to stand up, and the [[The Grand Union Army#The armour|Union]] spent ten years readying its factories for its armour alone.
 
 The Alliance says it hired its soldiers. Its recruitment and training are run by [[Director Gideon]]. Its recruiters supposedly took on mercenaries, [[Clones|clone]] veterans and anyone else willing to fight. That pool is well known to every intelligence service, and it is neither large nor easy to reach in such a short time. In the Outer Rim the Collective outbids everyone, which is why the Corps gets almost no recruits there. Most clone veterans still fit to fight joined the Collective years ago.
 

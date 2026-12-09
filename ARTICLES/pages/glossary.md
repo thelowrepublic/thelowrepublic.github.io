@@ -53,7 +53,7 @@ Short definitions of the names and terms used across the wiki. Each one links to
 | Long War | The war against the Confederacy's remnants, from 19 to 15 BBY. | [[The Long War]] |
 | Low Republic | The Republic of the age after Palpatine, and the age itself. | [[Main Page]] |
 | Magick | The Dathomiri practice of illusion, spirit-work and the raising of the dead. | [[The Nightborn#Magick]] |
-| MagnaGuards | IG-100 droids built to Grievous's specification for killing Force-users. About nine hundred are in the Collective's service. | [[The Shadow War#What each side fields]] |
+| MagnaGuards | IG-100 droids built to Grievous's specification for killing Force-users. About four and a half thousand are in the Collective's service. | [[The Shadow War#What each side fields]] |
 | Manumission Act | The law of 16 BBY that made every clone a citizen. | [[The Manumission Act]] |
 | Marshal | The Republic Corps rank that commands a division of ten thousand troops. | [[The Republic Corps]] |
 | Massassi temples | The Sith temples on the fourth moon of Yavin Prime. | [[Yavin 4]] |

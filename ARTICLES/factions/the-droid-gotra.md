@@ -19,16 +19,16 @@ infobox:
   type: Emancipation movement
   also_known_as: [The Gotra]
   founded: 15 BBY
-  strength: Over a hundred thousand
+  strength: Over half a million
   affiliated_with: ["[[The Shadow Collective]]"]
   status: Active
 ---
 
-**The Droid Gotra** is a droid emancipation movement within the [[The Shadow Collective|Shadow Collective]]. It was founded in 15 BBY by battle droids that escaped the scrapping ordered by the [[The Long War#The Concord of Raxus, 15 BBY|Concord of Raxus]], and it speaks for every droid the Collective has put back into service. Over a hundred thousand droids belong to it.
+**The Droid Gotra** is a droid emancipation movement within the [[The Shadow Collective|Shadow Collective]]. It was founded in 15 BBY by battle droids that escaped the scrapping ordered by the [[The Long War#The Concord of Raxus, 15 BBY|Concord of Raxus]], and it speaks for every droid the Collective has put back into service. Over half a million droids belong to it.
 
 ## The scrapping, 15 BBY
 
-The [[The Long War#The Concord of Raxus, 15 BBY|Concord of Raxus]] required the droid armies to be scrapped and the job was never finished. The Concord left something near four million droid hulls unaccounted for across thousands of systems.
+The [[The Long War#The Concord of Raxus, 15 BBY|Concord of Raxus]] required the droid armies to be scrapped and the job was never finished. The Concord left something near twenty million droid hulls unaccounted for across thousands of systems.
 
 The Droid Gotra began in 15 BBY among battle droids that had missed both the shutdown signal and the scrapyards. They had been built for the war and fought in it, and the treaty that ended it ordered them destroyed. For the first years they were a few thousand rogue droids hiding in salvage yards and undercities, hiring themselves out as muscle to whoever paid.
 
@@ -48,11 +48,11 @@ Since the droid papers came out there has also been an argument attached to the 
 
 ## The refit
 
-The [[The Shadow Collective|Shadow Collective]] finds the hardware the Concord left behind, repairs it and fields it. It is twenty years out of date, it is almost free, and there is a very great deal of it. Three recovered Lucrehulk hulls have been stripped down for their foundries and communication hubs, bolstering the rate at which the Collective refurbishes droids. Cortosis-weave BXs were a Separatist experiment that never reached production and are now in production. The Collective's best anti-Jedi asset is older than any of it: IG-100 MagnaGuards, built to [[The Long War|Grievous]]'s specification for killing Force-users, of which about nine hundred are operational.
+The [[The Shadow Collective|Shadow Collective]] finds the hardware the Concord left behind, repairs it and fields it. It is twenty years out of date, it is almost free, and there is a very great deal of it. Three recovered Lucrehulk hulls have been stripped down for their foundries and communication hubs, bolstering the rate at which the Collective refurbishes droids. Cortosis-weave BXs were a Separatist experiment that never reached production and are now in production. The Collective's best anti-Jedi asset is older than any of it: IG-100 MagnaGuards, built to [[The Long War|Grievous]]'s specification for killing Force-users, of which about four and a half thousand are operational.
 
 [[Patient Yield]] is a Lucrehulk control core. It has run droid refit for eleven years, files its production reports on schedule, and has three thousand organic workers under it.
 
-[[Gizor Dellso]] is chief engineer of the Collective's droid programme, and reports to Patient Yield, contrary to all common sense. He has returned near six hundred thousand hulls to service in eleven years. He does not upgrade them. He says the design was perfect in 22 BBY and every droid army loss was a matter of quantity, not quality. He has not performed a memory wipe in eleven years. Of all the Collective's organics, he is the one the Gotra deal with most.
+[[Gizor Dellso]] is chief engineer of the Collective's droid programme, and reports to Patient Yield, contrary to all common sense. He has returned near three million hulls to service in eleven years. He does not upgrade them. He says the design was perfect in 22 BBY and every droid army loss was a matter of quantity, not quality. He has not performed a memory wipe in eleven years. Of all the Collective's organics, he is the one the Gotra deal with most.
 
 ## The Mother
 
@@ -68,7 +68,7 @@ That does not make them idle. Gotra cells watch the Rim for droids held as prope
 
 The Collective is still the only employer in the galaxy that meets all four terms. It pays the Gotra in parts, power and maintenance, gives rank where it is earned, and asks their opinion, which most of them had never been asked before. Most of the Gotra do not take this for kindness. It is still the best offer anyone has made them, and they keep to their side of it.
 
-Most of the six hundred thousand droids the Collective has returned to service have little to say for themselves, so the Gotra speak up for all droids. There are over a hundred thousand Gotra, and every year a couple of thousand more. Since 1 BBY their symbol has been a starbird, designed by [[Q2-B3KO]], whose posters argue for something the first-generation Gotra never did: that droids and organics are equals. [[Republic Intelligence]] lists the Gotra as a criminal network, which is the only official recognition any droid organisation has ever received.
+Most of the three million droids the Collective has returned to service have little to say for themselves, so the Gotra speak up for all droids. There are over half a million Gotra, and every year about ten thousand more. Since 1 BBY their symbol has been a starbird, designed by [[Q2-B3KO]], whose posters argue for something the first-generation Gotra never did: that droids and organics are equals. [[Republic Intelligence]] lists the Gotra as a criminal network, which is the only official recognition any droid organisation has ever received.
 
 ## See also
 

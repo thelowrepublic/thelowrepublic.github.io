@@ -46,7 +46,7 @@ When life support started failing, Tano was released from confinement, but prior
 
 *Main article: [[The Manumission Act]]*
 
-The Manumission Act of 16 BBY made every [[Clones|clone]] a citizen. [[Padmé Amidala]] drafted it and [[Bail Organa]] carried it. Ahsoka Tano and Captain [[Rex]] argued it through the Senate, giving more than four hundred hours of testimony between them. It passed as much out of necessity as conscience. Eight million living beings could not be released from service into nothing at all, with no standing under any law. Two million of them were children.
+The Manumission Act of 16 BBY made every [[Clones|clone]] a citizen. [[Padmé Amidala]] drafted it and [[Bail Organa]] carried it. Ahsoka Tano and Captain [[Rex]] argued it through the Senate, giving more than four hundred hours of testimony between them. It passed as much out of necessity as conscience. Kamino had delivered about sixty million clones between 22 and 17 BBY. The clone army peaked at about twenty million in 17 BBY, and by 16 BBY about forty-eight million clones had died. Fourteen million living beings could not be released from service into nothing at all, with no standing under any law. Two million of them were children.
 
 Tano never went back to the Order and never took another field command. She spent seven years as the most effective campaigner in the Republic who held no seat, first as the public face of manumission alongside Rex and then of the settlements bringing Separatist worlds back in. The [[The Manumission Act#The abandonment|pension correction]] she had spent seven years arguing for passed in 6 BBY, by which point most of the men it was for were dead.
 

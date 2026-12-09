@@ -19,7 +19,7 @@ infobox:
   type: Military
   founded: 18 BBY
   founder: ["[[The Galactic Republic|The Senate]]"]
-  strength: Eight million
+  strength: Forty million
   affiliated_with: ["[[The Galactic Republic]]"]
   predecessor: "[[Clones|The clone army]]"
   status: Active
@@ -39,7 +39,7 @@ The ceremonial Senate Guard was left as it was. When the Commandos left the Sena
 
 The Corps was not ready in time for most of the [[The Long War|Long War]], so the war was finished by the Auxiliary Corps. Its regiments were filled with [[Clones|clones]] who had signed on again and conscripted citizens given only a few weeks of training.
 
-About half of the adult clones signed on again as volunteers after the [[The Manumission Act#The Reconstitution, 18–12 BBY|Manumission Act]] of 16 BBY. The clones fought the rest of the Long War as citizens of a Republic they had already defended for seven years without belonging to it. Most of them died before it ended. A little over three million adult clones were left alive when the Long War was over.
+About half of the adult clones signed on again as volunteers after the [[The Manumission Act#The Reconstitution, 18–12 BBY|Manumission Act]] of 16 BBY. The clones fought the rest of the Long War as citizens of a Republic they had already defended for seven years without belonging to it. Most of them died before it ended. About six million adult clones were left alive when the Long War was over.
 
 The Auxiliary regiments took most of the war's last casualties. They were disbanded between 15 and 12 BBY, though there was not much left to disband.
 
@@ -95,9 +95,9 @@ Any citizen of a member world may enlist at the age of maturity for their specie
 
 ## In 2 ABY
 
-The Republic has eight million under arms, one citizen in every ten thousand. That is a third more than the clone army numbered in 19 BBY, at three times the cost. A clone cost his growth, his armour and his rations. A commando costs a wage, a veteran pension and an allowance for their family. If they die, they will need a funeral, and such a funeral will make their neighbours think about the cost of war.
+The Republic has forty million under arms, one citizen in every ten thousand. That is twice what the clone army numbered at its peak, at five times the cost. A clone cost his growth, his armour and his rations. A commando costs a wage, a veteran pension and an allowance for their family. If they die, they will need a funeral, and such a funeral will make their neighbours think about the cost of war.
 
-Spread across a thousand sectors, the Corps would come to eight thousand soldiers each, but that is not how they are distributed in reality. The Core is fully garrisoned, and around half of the Inner Rim is too, mostly along its borders. The [[Galactic regions#The Colonies|Colonies]] between them are only sparsely garrisoned, as their worlds feel protected by the Core garrisons on one side and the Inner Rim border garrisons on the other. Beyond that, in the Mid and Outer Rim, the Corps only garrisons tactically vital worlds and chokepoints along important trade lanes. Most of the Corps stands guard, and that is by design. Keeping conflicts from escalating into a war is the work of the Judicial Forces and the Sector Rangers. The Corps is held back to end a war once it has started.
+Spread across a thousand sectors, the Corps would come to forty thousand soldiers each, but that is not how they are distributed in reality. The Core is fully garrisoned, and around half of the Inner Rim is too, mostly along its borders. The [[Galactic regions#The Colonies|Colonies]] between them are only sparsely garrisoned, as their worlds feel protected by the Core garrisons on one side and the Inner Rim border garrisons on the other. Beyond that, in the Mid and Outer Rim, the Corps only garrisons tactically vital worlds and chokepoints along important trade lanes. Most of the Corps stands guard, and that is by design. Keeping conflicts from escalating into a war is the work of the Judicial Forces and the Sector Rangers. The Corps is held back to end a war once it has started.
 
 The largest postings face the borders of the [[The Greater Seswenna Union|Greater Seswenna Union]] and the Collective foothold in [[The Secessions#Quelii and Gordian Reach, 2 ABY|Quelii and Gordian Reach]]. The interdiction fleet at [[Yavin 4]] is the only Republic force inside either sector, and it cannot leave. The garrisons that were inside [[The Greater Seswenna Union#Seswenna|Seswenna]] were absorbed by the Union. Corps posts on the Union border take in a few hundred people every month who have crossed without exit permits. The Union lists every one of them as a deserter, whether or not they ever served, and asks for them back. The requests are filed and left unanswered, as answering would mean admitting there is a border, or worse, handing those people back to the Union. The [[The Shadow War|Shadow War]] itself is fought mostly by the [[The Judicial Forces and the Sector Rangers|Judicial Forces and the Sector Rangers]]. The Corps is called in when a raid needs numbers or a gang war escalates into an actual planetary war.
 

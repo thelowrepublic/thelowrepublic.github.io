@@ -19,7 +19,7 @@ infobox:
   type: Planet
   region: Core
   held_by: ["[[The Galactic Republic]]"]
-  population: About three billion organics and twenty-four billion droids
+  population: About fifteen billion organics and sixty billion droids
   locations: [Jedi Temple, the Sith shrine beneath it]
 ---
 
@@ -47,13 +47,13 @@ The Coruscant body took the name [[The Jedi Templars|Jedi Templars]] within the 
 
 ## In 2 ABY
 
-Coruscant is home to about three billion organics, more than any other world, but only a thousandth of the three trillion who lived there before the [[The Census of 4 BBY|Candorian plague]]. About one in every twenty-seven people in the Republic lives on Coruscant.
+Coruscant is home to about fifteen billion organics, more than any other world, but only a two-hundredth of the three trillion who lived there before the [[The Census of 4 BBY|Candorian plague]]. About one in every twenty-seven people in the Republic lives on Coruscant.
 
 The city has over five thousand levels, numbered from the bottom up, and the surface is Level 5127. The inhabited districts are scattered across the planet like small bubbles in an ocean of concrete and steel, with stretches of empty city between them. Within each district the top levels are fully lived in, but below them the emptiness grows exponentially, with dozens of vacant levels between inhabited ones. Deep inhabited pockets such as Level 1313 are rare.
 
 Despite its empty stretches, Coruscant always looks busy. As the trade capital of the galaxy, it holds an enormous number of automated warehouses, freight lines and distribution centres. A single complex can run for hundreds of kilometres, all of it coordinated by one droid control core at its centre.
 
-Coruscant also has more droids than any other world: about twenty-four billion, eight for every organic and a fifth of all the droids in the galaxy. About a third of them work in homes, businesses and the city's trade. Most of the rest are deep within the bowels of the planet. They were set to work thousands of years ago and still maintain power plants and filtration systems that have not served any organic for generations.
+Coruscant also has more droids than any other world: about sixty billion, four for every organic and about one in seven of all the droids in the galaxy. About a third of them work in homes, businesses and the city's trade. Most of the rest are deep within the bowels of the planet. They were set to work thousands of years ago and still maintain power plants and filtration systems that have not served any organic for generations.
 
 ## See also
 

@@ -32,7 +32,7 @@ Little of Gideon's earlier career is on record. He is known to have spent the [[
 
 *Main article: [[The Corporate Security Alliance#The numbers]]*
 
-When the [[The Corporate Security Alliance|Alliance]] was signed in the fourth month of 2 ABY, Gideon was made its Director of Recruitment and Training. Its first troops were in the field two months later, armed, armoured and drilled, and by the end of the year it had declared fifty thousand. Asked at a shareholder meeting where so many recruits had come from, Gideon answered that the Alliance pays well, and took the next question.
+When the [[The Corporate Security Alliance|Alliance]] was signed in the fourth month of 2 ABY, Gideon was made its Director of Recruitment and Training. Its first troops were in the field two months later, armed, armoured and drilled, and by the end of the year it had declared a hundred thousand. Asked at a shareholder meeting where so many recruits had come from, Gideon answered that the Alliance pays well, and took the next question.
 
 ## In 2 ABY
 

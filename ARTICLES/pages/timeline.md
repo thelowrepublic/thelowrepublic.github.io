@@ -77,7 +77,7 @@ The dated events of the Low Republic, from the ancient past to the end of 2 ABY.
 
 ### 16 BBY
 
-- The [[The Manumission Act|Manumission Act]] made every clone a citizen. Eight million clones were living, and two million of them were children.
+- The [[The Manumission Act|Manumission Act]] made every clone a citizen. Fourteen million clones were living, and two million of them were children.
 - About half the adult clones signed on again and served in the Auxiliary Corps. Most of them died before the Long War ended.
 - Jedi military rank was abolished. Several thousand Jedi were called home from the people who had come to rely on them. See [[The Reckoning of the Jedi#Demilitarisation, 16 BBY]].
 - The Republic's shadow troopers were discharged like everybody else. See [[The Shadow Troopers]].

@@ -20,11 +20,11 @@ infobox:
   leader: ["[[Sevrin Dal]]"]
   seat: "[[Coruscant]]"
   territory: A thousand sectors
-  strength: About eighty billion people and a hundred and twenty billion droids
+  strength: About four hundred billion people and four hundred and forty billion droids
   status: Active
 ---
 
-The **Galactic Republic** holds about eighty billion people and a hundred and twenty billion droids in a thousand sectors. Since the death of [[The Death of Palpatine|Palpatine]] in 19 BBY it has been [[The Republic Remade|remade]] under a new charter. Since 0 ABY it has fought the [[The Shadow War|Shadow War]] against the [[The Shadow Collective|Shadow Collective]], a war the Senate never declared. Eleven sectors have declared [[The Secessions|secession]], and the Republic recognises none of it.
+The **Galactic Republic** holds about four hundred billion people and four hundred and forty billion droids in a thousand sectors. Since the death of [[The Death of Palpatine|Palpatine]] in 19 BBY it has been [[The Republic Remade|remade]] under a new charter. Since 0 ABY it has fought the [[The Shadow War|Shadow War]] against the [[The Shadow Collective|Shadow Collective]], a war the Senate never declared. Eleven sectors have declared [[The Secessions|secession]], and the Republic recognises none of it.
 
 ## The charter
 
@@ -80,7 +80,7 @@ Senator Ilai Vess of the Quelii sector, which contains Dathomir, stood up in the
 
 ## The armed forces
 
-The Senate began raising the [[The Republic Corps|Republic Corps]] in 18 BBY, within weeks of the Kamino findings. The Republic has eight million under arms, one citizen in every ten thousand. A marshal commands the garrison of one sector. Above the marshals sit the generals, who answer to the civilian ministry and do not take the field, although that was not always the case. [[Anakin Skywalker]] commanded at Murkhana as a boots-on-the-ground general in 16 BBY. The Constitutional Convention of 11 BBY ended the practice for good. No general has led troops in person since, with [[Obi-Wan Kenobi]] as the sole exception, and his commission had to be written specially to allow it.
+The Senate began raising the [[The Republic Corps|Republic Corps]] in 18 BBY, within weeks of the Kamino findings. The Republic has forty million under arms, one citizen in every ten thousand. A marshal commands the garrison of one sector. Above the marshals sit the generals, who answer to the civilian ministry and do not take the field, although that was not always the case. [[Anakin Skywalker]] commanded at Murkhana as a boots-on-the-ground general in 16 BBY. The Constitutional Convention of 11 BBY ended the practice for good. No general has led troops in person since, with [[Obi-Wan Kenobi]] as the sole exception, and his commission had to be written specially to allow it.
 
 The Core is fully garrisoned, and around half of the Inner Rim is too, mostly along its borders. The [[Galactic regions#The Colonies|Colonies]] between them are only sparsely garrisoned, as their worlds feel protected by the Core garrisons on one side and the Inner Rim border garrisons on the other. Beyond that, in the Mid and Outer Rim, the Corps only garrisons tactically vital worlds and chokepoints along important trade lanes. Most of the Corps stands guard. It is held back to end wars once they have started, while the Judicial Forces and the Sector Rangers keep conflicts from escalating into one. The largest postings face the borders of the [[The Greater Seswenna Union|Greater Seswenna Union]] and the Collective foothold in [[The Secessions#Quelii and Gordian Reach, 2 ABY|Quelii and Gordian Reach]]. The interdiction fleet at [[Yavin 4]] is the only Republic force inside either sector, and it cannot leave. The Shadow War itself is fought mostly by the [[The Judicial Forces and the Sector Rangers|Judicial Forces and the Sector Rangers]].
 
