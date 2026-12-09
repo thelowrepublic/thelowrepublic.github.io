@@ -91,4 +91,5 @@ This wiki describes the galaxy from 19 BBY to the end of 2 ABY.
 
 - [[Timeline]]
 - [[Glossary]]
+- [[Statistics]]
 - [[Canon and sources]]
