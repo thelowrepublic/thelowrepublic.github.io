@@ -136,7 +136,7 @@ The part-timers, volunteers, reservists and security droids have served beside t
 
 | | |
 |---|---|
-| [[The Corporate Security Alliance]] | 250,000 declared by the end of 2 ABY |
+| [[The Corporate Security Alliance]] | 100,000 declared by the end of 2 ABY |
 
 ## Battles
 
