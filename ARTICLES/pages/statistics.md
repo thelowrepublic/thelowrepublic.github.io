@@ -42,24 +42,6 @@ The Republic's figures come from the [[The Census of 4 BBY|census of 4 BBY]], wh
 | Population before the Candorian plague | 3 trillion |
 | Share of that population living today | 1 in 200 |
 
-## The Candorian plague
-
-| | |
-|---|---|
-| Date | About 1000 BBY, during the Republic Dark Age |
-| Killed by the plague itself | Two-thirds of the galaxy |
-| Galactic population before the plague | About 560 trillion |
-| Galactic population today | About 410 billion organics, 1 in 1,400 of the population before the plague |
-| End of the decline | The last few decades before 4 BBY |
-
-| Region | Share of the population before the plague living today | Population before the plague |
-|---|---|---|
-| Coruscant, the Core and the Colonies | 1 in 200 | 29 trillion |
-| The Inner Rim | 1 in 400 | 26 trillion |
-| The Expansion Region | 1 in 600 | 18 trillion |
-| The Mid Rim | 1 in 1,000 | 90 trillion |
-| The Outer Rim and beyond | 1 in 5,000 | 400 trillion |
-
 ## Armed forces of the Republic
 
 | Force | Strength | Share of the population |
@@ -86,18 +68,10 @@ The part-timers, volunteers, reservists and security droids have served beside t
 | Re-enlisted in the Auxiliary Corps | About 6 million | 16 BBY |
 | Auxiliary clones who survived the Long War | About 300,000 | 15 BBY |
 | Adults alive at the end of the Long War | About 6 million | 15 BBY |
-| Turned out into the galaxy | More than 6 million | 16–7 BBY |
 | Alive in 2 ABY | A little over 3 million | 2 ABY |
 | Veterans alive in 2 ABY | About 1.5 million | 2 ABY |
 | Wards alive in 2 ABY | About 1.8 million | 2 ABY |
 | Working for the Collective | About 200,000 | 2 ABY |
-
-| The wards | Number |
-|---|---|
-| Still growing when production stopped | About 2 million |
-| Adopted by independent families | 60,000 |
-| Adopted by clone troopers | 50,000 |
-| Adopted by the Jedi Order | 3,000 |
 
 ## Force-users
 
@@ -127,8 +101,7 @@ The part-timers, volunteers, reservists and security droids have served beside t
 |---|---|
 | People working for [[The Shadow Collective]] | Hundreds of millions |
 | Clone veterans | About 200,000 |
-| Droid hulls the Concord left unaccounted for | About 20 million |
-| Hulls returned to service | About 3 million |
+| Droids returned to service | About 3 million |
 | IG-100 MagnaGuards | About 4,500 |
 | [[The Droid Gotra]] | Over 500,000, about 10,000 more each year |
 
