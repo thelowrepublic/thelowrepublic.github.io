@@ -15,7 +15,7 @@ The numbers behind the Low Republic, gathered in one place. Figures are for the 
 | | Organics | Droids | Total |
 |---|---|---|---|
 | The Republic | 400 billion | 440 billion | 840 billion |
-| The rest of the charted galaxy | 10 billion | 5 billion | 15 billion |
+| Outside the Republic's borders | 10 billion | 5 billion | 15 billion |
 | The charted galaxy | 410 billion | 445 billion | 855 billion |
 
 The Republic's figures come from the [[The Census of 4 BBY|census of 4 BBY]], which counted droids separately, as property. They leave out the battle droids of the Clone Wars, which the [[The Long War#The Concord of Raxus, 15 BBY|Concord of Raxus]] ordered scrapped.
@@ -31,7 +31,7 @@ The Republic's figures come from the [[The Census of 4 BBY|census of 4 BBY]], wh
 | The Expansion Region | 30 billion | 0.9 | 27 billion |
 | The Mid Rim | 90 billion | 0.8 | 72 billion |
 | The Outer Rim | 70 billion | 0.5 | 35 billion |
-| Outside the Republic | 10 billion | 0.5 | 5 billion |
+| Outside the Republic's borders | 10 billion | 0.5 | 5 billion |
 
 ## Coruscant
 
