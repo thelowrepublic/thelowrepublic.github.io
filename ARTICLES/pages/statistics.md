@@ -90,8 +90,8 @@ The part-timers, volunteers, reservists and security droids have served beside t
 
 | | |
 |---|---|
-| Population of [[The Greater Seswenna Union]] | About 3.5 billion |
-| [[The Grand Union Army]] | Close to 15 million under arms, about 1 in 250 citizens |
+| Population of [[The Greater Seswenna Union]] | About 10 billion |
+| [[The Grand Union Army]] | Close to 40 million under arms, about 1 in 250 citizens |
 | Corps commandos who joined the Union | About 500,000 |
 | Pass rate of the full training course | About 1 in 10 |
 

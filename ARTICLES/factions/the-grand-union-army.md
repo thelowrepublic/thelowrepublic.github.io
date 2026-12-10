@@ -20,7 +20,7 @@ infobox:
   also_known_as: [Union Army]
   founded: 1 ABY
   leader: ["[[Deran Kolt]], First Marshal"]
-  strength: "Close to fifteen million under arms, with more in training"
+  strength: "Close to forty million under arms, with more in training"
   affiliated_with: ["[[The Greater Seswenna Union]]"]
   status: Active
 ---
@@ -33,7 +33,7 @@ The [[The Republic Corps|Corps]] garrisons stationed in the eight sectors of the
 
 ## Conscription and training
 
-Naturally, half a million soldiers do not make an army, but they can make its officers. The sector forces [[Wilhuff Tarkin|Tarkin]] had raised as governor were folded in, and the rest was conscripted from the local population. From the age of twelve, every child in the Union spends one day a week in cadet training. Every able adult in the Union is liable to be called, if they do not already hold a job within the Union government or under Union-owned industry sectors. The training is much longer than the Corps' and far harsher, with a full-course success rate of only about ten percent. Those who fail are not punished, just sent home. Those who succeed receive so many privileges that those who fail are effectively second-class citizens. The result is written into a citizen's papers, and stays there until the citizen voluntarily re-enlists and passes training the second time. The Union holds about three and a half billion people. By 2 ABY close to fifteen million of them were under arms, with more in training. That is one citizen in every two hundred and fifty, while in the [[The Galactic Republic|Republic]] it is one in ten thousand.
+Naturally, half a million soldiers do not make an army, but they can make its officers. The sector forces [[Wilhuff Tarkin|Tarkin]] had raised as governor were folded in, and the rest was conscripted from the local population. From the age of twelve, every child in the Union spends one day a week in cadet training. Every able adult in the Union is liable to be called, if they do not already hold a job within the Union government or under Union-owned industry sectors. The training is much longer than the Corps' and far harsher, with a full-course success rate of only about ten percent. Those who fail are not punished, just sent home. Those who succeed receive so many privileges that those who fail are effectively second-class citizens. The result is written into a citizen's papers, and stays there until the citizen voluntarily re-enlists and passes training the second time. The Union holds about ten billion people. By 2 ABY close to forty million of them were under arms, with more in training. That is one citizen in every two hundred and fifty, while in the [[The Galactic Republic|Republic]] it is one in ten thousand.
 
 ## The only force on the ground
 

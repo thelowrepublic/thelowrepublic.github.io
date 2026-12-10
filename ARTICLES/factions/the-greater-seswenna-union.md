@@ -20,7 +20,7 @@ infobox:
   founded: 1 ABY
   leader: ["[[Wilhuff Tarkin]], Governor-General"]
   territory: Seswenna and seven neighbouring sectors
-  strength: "Close to fifteen million under arms, with more in training"
+  strength: "Close to forty million under arms, with more in training"
   status: "Active, unrecognised by the Republic"
 ---
 
@@ -54,7 +54,7 @@ The Republic will not recognise any of the secessions. The refusal cost nothing 
 
 The [[The Republic Corps|Corps]] garrisons stationed in the eight sectors of the Greater Seswenna Union did not come home. There were about half a million commandos in them, which was much more than the sectors reasonably needed. Officers from [[Wilhuff Tarkin|Tarkin]]'s old Outland Command had spent ten years arranging postings there, quietly accumulating military presence exactly where they wanted it to be. When the Union was declared, the soldiers were offered a universal one-step rank promotion and double the pay. Nobody could find a single person that rejected that offer. The Republic has never recognised the secession, so it has never listed those soldiers as deserters. In law they are still at their posts.
 
-Naturally, half a million soldiers do not make an army, but they can make its officers. The sector forces Tarkin had raised as governor were folded in, and the rest was conscripted from the local population. The Union holds about three and a half billion people. By 2 ABY close to fifteen million of them were under arms, with more in training. That is one citizen in every two hundred and fifty, while in the Republic it is one in ten thousand.
+Naturally, half a million soldiers do not make an army, but they can make its officers. The sector forces Tarkin had raised as governor were folded in, and the rest was conscripted from the local population. The Union holds about ten billion people. By 2 ABY close to forty million of them were under arms, with more in training. That is one citizen in every two hundred and fifty, while in the Republic it is one in ten thousand.
 
 The Union Army is the state's only force on the ground. There are no [[The Judicial Forces and the Sector Rangers|Sector Rangers]] and no Judicial Forces under Tarkin's new government. The same elite soldiers who hold the sector borders are also the ones that patrol the streets of [[Eriadu]]. That is how the Union found the [[The Shadow Collective|Collective]]'s people inside it, and no other state has managed the same. The Union Army kept the Corps ranks from commando to marshal and added one above them, the First Marshal, which Deran Kolt holds.
 
