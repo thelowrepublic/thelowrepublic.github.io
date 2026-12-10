@@ -74,7 +74,7 @@ The Investigative Office is also called the Office of the Inquiry. The new Inves
 
 ## The Bureau of Antiquities
 
-[[Maul]] registered a dig on the fourth moon of Yavin Prime with the Republic Bureau of Antiquities in 5 BBY. It went through a shell company, on the correct forms, with the correct fees, renewed every year. It was one of eleven hundred such permits active in the Outer Rim that year and drew no attention whatsoever.
+[[Maul]] registered a dig on the fourth moon of Yavin Prime with the Republic Bureau of Antiquities in 5 BBY. It went through a shell company, on the correct forms, with the correct fees, renewed every year. It was one of eleven hundred such permits active in the Outer Rim that year and completely unremarkable to the Republic bureaucratic machine.
 
 Senator Ilai Vess of the Quelii sector, which contains Dathomir, stood up in the Senate in the second month of 2 ABY and read the Bureau of Antiquities permit for the [[The Battle of Yavin#The dig|Yavin 4 dig]] into the record. The site had been legally established for five years, registered, renewed and fully in order. It was the start of [[The Secessions#The Vess case|the Vess case]].
 

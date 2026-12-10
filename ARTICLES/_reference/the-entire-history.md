@@ -35,7 +35,7 @@ All other media are to be assumed as non-canon to this AU in their entirety. If 
 
 Four Jedi entered the Supreme Chancellor's private office to arrest him on suspicion of being a Sith Lord. Agen Kolar, Saesee Tiin and Kit Fisto were dead within nine seconds. Mace Windu duelled Palpatine alone, disarmed him, and forced him against the window.
 
-Anakin Skywalker arrived. He did not intervene. Windu struck.
+Anakin Skywalker arrived, but he did not intervene as Windu struck Palpatine down.
 
 Skywalker gave his account many times over the following decades and never changed it. He described a failure to decide in time, not any noble conviction. Palpatine had promised him knowledge that would prevent his wife's death in childbirth. That promise was extinguished in front of him. Padmé Amidala survived the birth of twins four months later. Whether the danger or the promise to avoid it had ever been genuine was never established, but Skywalker did not stop considering the question.
 
@@ -43,7 +43,7 @@ Skywalker gave his account many times over the following decades and never chang
 
 Skywalker's testimony destroyed Palpatine's reputation within a week. It did not dismantle what Palpatine had built, because Skywalker did not know its full shape.
 
-He could establish that Palpatine was Darth Sidious, that Dooku had been his apprentice, and that the Separatist crisis had been steered from both ends. He knew nothing else. Not the Kaminoan contingency orders. Not the Sifo-Dyas commission. Not the Sith shrine beneath the Jedi Temple. Not the name of a single one of Palpatine's people outside the Chancellery. Accountants found them later, and those discoveries changed the Republic more than Palpatine's death had.
+He could establish that Palpatine was Darth Sidious, that Dooku had been his apprentice, and that the Separatist crisis had been steered from both ends. But he did not know the extent of Palpatine's machinations and how much of the Clone Wars was orchestrated by one man. Accountants found them later, and those discoveries changed the Republic more than Palpatine's death had.
 
 ### The first weeks
 
@@ -413,7 +413,7 @@ Master Aayla Secura is among them and is understood to have some standing there.
 
 ### The dig
 
-Maul registered a dig on the fourth moon of Yavin Prime with the Republic Bureau of Antiquities in 5 BBY. It went through a shell company, on the correct forms, with the correct fees, renewed every year. It was one of eleven hundred such permits active in the Outer Rim that year and drew no attention whatsoever. The Massassi temples there were raised by the Sith of Naga Sadow's day and abandoned for four thousand years. They are also where Exar Kun put his spirit at the end of the Great Sith War. He escaped the destruction of his body by pouring himself into the stone, and he stayed there for four thousand years. Maul had not gone to Yavin for riches or power. He had gone to find something else.
+Maul registered a dig on the fourth moon of Yavin Prime with the Republic Bureau of Antiquities in 5 BBY. It went through a shell company, on the correct forms, with the correct fees, renewed every year. It was one of eleven hundred such permits active in the Outer Rim that year and completely unremarkable to the Republic bureaucratic machine. The Massassi temples there were raised by the Sith of Naga Sadow's day and abandoned for four thousand years. They are also where Exar Kun put his spirit at the end of the Great Sith War. He escaped the destruction of his body by pouring himself into the stone, and he stayed there for four thousand years. Maul had not gone to Yavin for riches or power. He had gone to find something else.
 
 Maul is fifty-six as of 2 ABY. He has spent seven years looking for something he refuses to name, but has apparently not found yet. However, he has still uncovered troves of Sith knowledge for the Nightborn's benefit. Nobody in the Shadow Collective knows Maul's end goal. Neither Merrin nor Barriss Offee knows. Both have privately concluded that no matter how much Maul has ingratiated himself with them, he will remain at his core a creature of hatred and solitude, and neither of them is entirely wrong about that. As Maul's case proves, the legacy of paranoia does seem to run from master to apprentice among the Sith.
 
@@ -685,7 +685,7 @@ The difference in approach follows from the difference in cost. The Republic has
 
 *Main article: [[Anakin Skywalker]]*
 
-As a general of the Republic Corps, not a Jedi or a Chosen One, Anakin destroyed a city. Intelligence said that there was a buried droid command node under it and that the population was complicit. The node was there. Whether the city's population knew about it is still debated to this day. About two hundred thousand civilians died and the campaign in that sector ended four months early. The intelligence had come to him through Outland Command. He said so at the inquiry. He said someone wanted him gone, but he could not prove it, and he sounded exactly like a man making excuses.
+As a general of the Republic Corps, not a Jedi or a Chosen One, Anakin destroyed a city. Intelligence said that there was a buried droid command node under it and that the population was complicit. The command node's presence and destruction were documented. Whether this justified the casualties or not is another matter entirely. Whether the city's population knew about it is still debated to this day. About two hundred thousand civilians died and the campaign in that sector ended four months early. The intelligence had come to him through Outland Command. He said so at the inquiry. He said someone wanted him gone, but he could not prove it, and he sounded exactly like a man making excuses.
 
 Skywalker's and Tarkin's war theatres overlapped for three years, and that was enough for Tarkin to want him gone. Skywalker fought to finish the war and Tarkin's position depended on the war continuing. The most effective commander in the Republic was in the wrong theatre, moving too fast, closing campaigns that had been budgeted for years. Of course, nothing has ever been proved. Outland Command has no surviving record of sending the reports. The inquiry reached no conclusion. His wife's enemies wanted a conviction and her allies wanted it buried, and the compromise between them finished both of their public careers. He was discharged with honour in 14 BBY.
 
@@ -727,21 +727,21 @@ Work of that kind leaves marks. It marked Palpatine, visibly, and the Sith befor
 
 *Main article: [[The Battle of Yavin]]*
 
-He arrived at Yavin 4 the day before the Republic fleet. Nobody sent him. Nobody knew he was coming. He had been seen four weeks earlier on Umbara and had given no indication of any destination. He fought at the temple complex on the second day. Most of the soldiers around him did not know who he was. Some officers did, and could do nothing about it. On the third night, when the ground force came apart, he was on the eastern approach.
+He arrived at Yavin 4 the day before the Republic fleet. He arrived, as usual, without anyone's prior knowledge or request. He had been seen four weeks earlier on Umbara and had given no indication of any destination. He fought at the temple complex on the second day. Most of the soldiers around him did not know who he was. Some officers did, and could do nothing about it. On the third night, when the ground force came apart, he was on the eastern approach.
 
 ### What the survivors describe
 
 *Main article: [[The Battle of Yavin]]*
 
-The Sith nexus did not confine itself to Force-users. This is the single most important thing in the Yavin record and the Republic has never known what to do with it. Eleven thousand four hundred ordinary soldiers were on that moon. Every survivor was tested afterwards, and none showed any measurable Force sensitivity, nothing that could be trained. From the third night onward almost all of them felt it. The choking terror of the dark side.
+The Sith nexus did not confine itself to Force-users. Eleven thousand four hundred ordinary soldiers were on that moon. Every survivor was tested afterwards, and none showed any measurable Force sensitivity, nothing that could be trained. From the third night onward almost all of them felt it. The choking terror of the dark side.
 
-The descriptions converge on drowning. Weight on the chest. Cold in the mouth. A pressure that came from underneath and rotted their minds. Men who had never in their lives had an unusual experience reported the same one within an hour of each other, across forty kilometres of jungle. A hundred and ninety survivors have since been diagnosed with psychiatric conditions the Republic medical service has no scientific name for.
+All survivors described the sensation as akin to drowning. A pressure that came from underneath and rotted their minds. Men who had never in their lives had an unusual experience reported the same one within an hour of each other, across forty kilometres of jungle. A hundred and ninety survivors have since been diagnosed with psychiatric conditions the Republic medical service has no scientific name for.
 
-And in the middle of all the horrors, they saw Him. Two hundred and sixty of them describe it the same way and none of them can say what they mean by it. Skywalker did not glow, and nobody claims that he did. What they say is that they knew where he was, at any distance, even through rock and rubble. The closer they got to him the more the pressure eased. Following him was the only navigation anyone had for three days. He walked them to the shuttles. Then he went back and did it again. The Jedi accounts are the ones that unsettle the Order.
+And in the middle of all the horrors, they saw Him. Two hundred and sixty of them describe it the same way and none of them can say what they mean by it. Nobody claims that Skywalker glowed like a beacon or spoke to them telepathically. What they say is that they knew where he was, at any distance, even through rock and rubble. The closer they got to him the more the pressure eased. Following him was the only navigation anyone had for three days. He walked them to the shuttles. Then he went back and did it again. The Jedi accounts are the ones that unsettle the Order.
 
-Five Jedi survived. All five have said, separately and in almost the same words, that what they felt was not a Jedi. A Jedi in the Force is a light. It pushes at the dark and the dark pushes back. You can feel the effort of it. You can feel it costing something. You can feel when the light is snuffed out.
+Five Jedi survived. All five have said, separately and in almost the same words, that what they felt was not a Jedi. A Jedi in the Force is a light. It pushes at the dark and the dark pushes back. You can feel the effort of it, and you can feel when the fight is lost and light is snuffed out.
 
-Skywalker was not pushing at anything. What they describe is emptiness. Not absence in the sense of a hole in a wall, but a space so completely serene that the darkness could not reach into it. It had no edges to press on and nothing inside to work against. He was not winning, because he was not even fighting. He was simply a space the Sith nexus could not reach, and as he moved, the people followed him out. Kenobi has been asked about this eleven times and has answered the same. He said he had known Anakin Skywalker for thirty-two years and had never felt anything remotely like it. In private conversations that were never recorded, he said one thing: that whatever Anakin was supposed to become, everyone has just witnessed it.
+Skywalker was not pushing at anything. What they describe is emptiness. A space so completely serene, unmoved by the usual tug of the Force, that the infectious darkness could not reach into it. It had no edges to press on and nothing inside to work against. Kenobi has been asked about this eleven times and has answered the same. He said he had known Anakin Skywalker for thirty-two years and had never felt anything remotely like it. In private conversations that were never recorded, he said one thing: that whatever Anakin was supposed to become, everyone has just witnessed it.
 
 ### The rest of it
 

@@ -34,7 +34,7 @@ Mace Windu was a Jedi Master and a senior member of the Jedi High Council in the
 
 Four Jedi entered the Supreme Chancellor's private office to arrest him on suspicion of being a Sith Lord. Agen Kolar, Saesee Tiin and Kit Fisto were dead within nine seconds. Mace Windu duelled [[The Death of Palpatine|Palpatine]] alone, disarmed him, and forced him against the window.
 
-[[Anakin Skywalker]] arrived. He did not intervene. Windu struck.
+[[Anakin Skywalker]] arrived, but he did not intervene as Windu struck Palpatine down.
 
 ## The first morning
 

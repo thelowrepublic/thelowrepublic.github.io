@@ -32,7 +32,7 @@ infobox:
 
 Four Jedi entered the Supreme Chancellor's private office to arrest him on suspicion of being a Sith Lord. Agen Kolar, Saesee Tiin and Kit Fisto were dead within nine seconds. [[Mace Windu]] duelled Palpatine alone, disarmed him, and forced him against the window.
 
-[[Anakin Skywalker]] arrived. He did not intervene. Windu struck.
+[[Anakin Skywalker]] arrived, but he did not intervene as Windu struck Palpatine down.
 
 Skywalker gave his account many times over the following decades and never changed it. He described a failure to decide in time, not any noble conviction. Palpatine had promised him knowledge that would prevent his wife's death in childbirth. That promise was extinguished in front of him. [[Padmé Amidala]] survived the birth of twins four months later. Whether the danger or the promise to avoid it had ever been genuine was never established, but Skywalker did not stop considering the question.
 
@@ -40,7 +40,7 @@ Skywalker gave his account many times over the following decades and never chang
 
 [[Anakin Skywalker|Skywalker]]'s testimony destroyed Palpatine's reputation within a week. It did not dismantle what Palpatine had built, because Skywalker did not know its full shape.
 
-He could establish that Palpatine was Darth Sidious, that [[The Long War|Dooku]] had been his apprentice, and that the Separatist crisis had been steered from both ends. He knew nothing else. Not the [[The Kamino Findings#The contingency orders|Kaminoan contingency orders]]. Not the Sifo-Dyas commission. Not the [[The Reckoning of the Jedi#The shrine, 18 BBY|Sith shrine]] beneath the Jedi Temple. Not the name of a single one of Palpatine's people outside the Chancellery. [[The Kamino Findings#The audit|Accountants]] found them later, and those discoveries changed the Republic more than Palpatine's death had.
+He could establish that Palpatine was Darth Sidious, that [[The Long War|Dooku]] had been his apprentice, and that the Separatist crisis had been steered from both ends. But he did not know the extent of Palpatine's machinations and how much of the Clone Wars was orchestrated by one man. [[The Kamino Findings#The audit|Accountants]] found them later, and those discoveries changed the Republic more than Palpatine's death had.
 
 ## The first weeks
 
