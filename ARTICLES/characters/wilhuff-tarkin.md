@@ -45,7 +45,7 @@ The deal was simple, as far as anyone could piece it together afterwards. Maul's
 
 What made it work was that none of the killings looked like what they were. Separatist commanders appeared to have been purged by their own side. The bankers appeared to have been dealt with by syndicates they owed money to. And the Republic officials appeared to be victims of Separatist terror. A magistrate on [[Ord Mantell]] died in 16 BBY while examining the Outland Command accounts. Two admirals who had asked about the same accounts died within the year. Senator Fang Zar of Sern Prime was shot in a transit tunnel in 15 BBY. He was due to give evidence the following week about where the captured Separatist property had gone.
 
-Tarkin never gave an order anyone could follow back to him. He described a problem in front of the right person and let them reach their own conclusion. He seems to have understood from the start that what Maul wanted out of the arrangement was not money but leverage. He decided that was a price worth paying. And to a large extent, he was right.
+Tarkin never gave an order anyone could follow back to him. He described a problem in front of the right person and let them reach their own conclusion. He seems to have understood from the start that what Maul wanted out of the arrangement was not money but leverage. He decided that was a price worth paying, and to a large extent, he was right.
 
 ## What it bought
 

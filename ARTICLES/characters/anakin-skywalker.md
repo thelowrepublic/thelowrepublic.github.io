@@ -114,7 +114,7 @@ Of the sixteen hundred who came off that moon, six hundred escaped because of hi
 
 [[Padmé Amidala]] has never accepted her husband's reasoning about himself and has never stopped telling him so on the rare occasions she can. [[Obi-Wan Kenobi|Kenobi]] testified on Skywalker at the Murkhana inquiry. They have spoken perhaps six times since, most recently for about a minute on the third day at [[The Battle of Yavin|Yavin]].
 
-[[Ahsoka Tano]] is following Skywalker and she is behind him. She was on Vandor four weeks after he was and on [[Ryloth]] nine days after he was. Both were confirmed by people who recognised her and had no reason to invent it. She has not caught him. Nobody catches him. She is trying to intercept the one man in the galaxy who does not decide where he is going. There is no evidence that she has reached Skywalker. Nobody in the Republic knows what she is attempting.
+[[Ahsoka Tano]] is following Skywalker and she is behind him. She was on Vandor four weeks after he was and on [[Ryloth]] nine days after he was. Both were confirmed by people who recognised her and had no reason to invent it. She has not caught him. She is trying to intercept the one man in the galaxy who does not decide where he is going. There is no evidence that she has reached Skywalker. Nobody in the Republic knows what she is attempting.
 
 The [[The Path of Light|Path of Light]] appeared in 1 ABY, about eight months after the last survivors came home. Their belief is straightforward: the prophecy is real. Skywalker is the Chosen One. Nobody has been able to ask him what he thinks of the Path. Two Walkers have been recorded saying that he does not need to approve of them. Approval, they said, is a thing that people who choose require.
 

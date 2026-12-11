@@ -33,7 +33,7 @@ Luminara Unduli was a Mirialan Jedi Master. In 22 BBY she fought at [[Geonosis]]
 
 *Main article: [[The Reckoning of the Jedi#The survivors]]*
 
-Because [[The Kamino Findings#The contingency orders|Order 66]] was never sent, the Order kept a generation of senior masters who would have otherwise died within an hour of one another. [[Plo Koon]], [[Ki-Adi-Mundi]], [[Aayla Secura]], [[Shaak Ti]], Luminara Unduli, [[Stass Allie]] and [[Ossus Order|Coleman Kcaj]] all came through the [[The Long War|Long War]]. The preserved knowledge and continuity of leadership made the Order's restructuring smoother than it could've otherwise been. None of it prevented what followed.
+Because [[The Kamino Findings#The contingency orders|Order 66]] was never sent, the Order kept a generation of senior masters who would have otherwise died within an hour of one another. [[Plo Koon]], [[Ki-Adi-Mundi]], [[Aayla Secura]], [[Shaak Ti]], Luminara Unduli, [[Stass Allie]] and [[Ossus Order|Coleman Kcaj]] all came through the [[The Long War|Long War]]. The preserved knowledge and continuity of leadership made the Order's restructuring smoother than it could've otherwise been.
 
 ## The Templar offer, 0 ABY
 

@@ -64,7 +64,7 @@ Ahsoka Tano had lived quietly in the [[Galactic regions#The Outer Rim|Outer Rim]
 
 ## In 2 ABY
 
-She is following [[Anakin Skywalker|Skywalker]] and she is behind him. She was on Vandor four weeks after he was and on [[Ryloth]] nine days after he was. Both were confirmed by people who recognised her and had no reason to invent it. She has not caught him. Nobody catches him. She is trying to intercept the one man in the galaxy who does not decide where he is going. She has also been to the edge of [[Dathomir|Dathomiri]] space at least twice. A ship matching no registry breached the [[The Nightsisters|Nightsister]] territory and stayed there for five hours in the ninth month of 1 ABY and then left. Nobody came out to see it.
+She is following [[Anakin Skywalker|Skywalker]] and she is behind him. She was on Vandor four weeks after he was and on [[Ryloth]] nine days after he was. Both were confirmed by people who recognised her and had no reason to invent it. She has not caught him. She is trying to intercept the one man in the galaxy who does not decide where he is going. She has also been to the edge of [[Dathomir|Dathomiri]] space at least twice. A ship matching no registry breached the [[The Nightsisters|Nightsister]] territory and stayed there for five hours in the ninth month of 1 ABY and then left.
 
 There is no evidence that she has actually spoken to Ventress, to [[Merrin]] or to [[Barriss Offee]]. There is no evidence that she has reached Skywalker either. Nobody in the Republic knows what she is attempting. Investigator [[Eogun Vidoc|Vidoc]] has her filed as someone he would like to talk to, but doesn't yet have a reason to track her down.
 

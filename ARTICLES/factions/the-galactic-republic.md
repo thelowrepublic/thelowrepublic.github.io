@@ -90,7 +90,7 @@ Withdrawing the interdiction fleet from Yavin 4 would be read everywhere as reco
 
 *Main article: [[Republic Intelligence]]*
 
-Director [[Wullf Yularen]] of the reformed Strategic Information Service, known to everyone as Republic Intelligence or SIS, opened a file on the Outland Command accounts in 11 BBY and did not close it for nine years. Yularen has directed it since 12 BBY. Inside [[The Secessions#Quelii and Gordian Reach, 2 ABY|Quelii]]'s borders the Collective's conduct has been immaculate. No extortion, no seizures, no unexplained deaths. Republic Intelligence has spent two years looking for one clean incident of Collective aggression against the Republic inside Quelii and has not produced one. Outside those borders the syndicate has done all of it, constantly, rampaging through thousands of systems.
+Director [[Wullf Yularen]] of the reformed Strategic Information Service, known to everyone as Republic Intelligence or SIS, opened a file on the Outland Command accounts in 11 BBY and did not close it for nine years. Yularen has directed it since 12 BBY. Inside [[The Secessions#Quelii and Gordian Reach, 2 ABY|Quelii]]'s borders the Collective's conduct has been immaculate. Republic Intelligence has spent two years looking for one clean incident of Collective aggression against the Republic inside Quelii and has not produced one. Outside those borders the syndicate has done all of it, constantly, rampaging through thousands of systems.
 
 ## The Rim
 

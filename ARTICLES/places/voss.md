@@ -34,7 +34,7 @@ The Voss did this after the Sith and the Jedi both came for them in the ancient 
 
 Roughly two hundred of the [[Order of Voss#The withdrawalists|withdrawalists]] made the crossing.
 
-The welcome was not warm. The Voss had spent four thousand years making sure this exact thing would not happen, and the arrivals were, whatever they called themselves now, Jedi. There was confinement, a long argument, and at least one death that neither side has ever discussed. What settled it was a vision. The Voss treat visions as instructions, but revealing them too early can cause undue steps and excessive worry. Mystics reveal their visions when they deem the time is right. The arrivals were let in on that basis and on no other.
+The welcome was not warm. The Voss had spent four thousand years making sure this exact thing would not happen, and the arrivals were, whatever they called themselves now, Jedi. There was confinement, a long argument, and at least five brawls between Jedi newcomers and Voss natives. What settled it was a vision. The Voss treat visions as instructions, but revealing them too early can cause undue steps and excessive worry. Mystics reveal their visions when they deem the time is right. The arrivals were let in on that basis and on no other.
 
 ## In 2 ABY
 

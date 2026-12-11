@@ -44,7 +44,7 @@ For some years the Gotra still sold their services elsewhere as well, but by 6 B
 
 In 6 BBY the Investigative Office published the droid papers, which found innate sentience in many Separatist droids. The Gotra read them as an admission the Republic made about itself and then filed away. [[Q2-B3KO]], a former Separatist propaganda droid and current Gotra spokeswoman, has made sure that every literate droid in the Collective has a copy.
 
-Since the droid papers came out there has also been an argument attached to the Collective's droids. The Republic scrapped them, despite the fact that some of them were self-aware beings. The Collective repairs them, gives them orders, and even gives some units rank. The ranks are real. The Republic and most of the galaxy take them for a performance, and even as a performance they do wonders for public perception.
+Since the droid papers came out there has also been an argument attached to the Collective's droids. The Republic scrapped them, despite the fact that some of them were self-aware beings. The Collective repairs them, gives them orders, and even gives some units rank. The Republic and most of the galaxy take the ranks for a performance, and even as a performance they do wonders for public perception.
 
 ## The refit
 

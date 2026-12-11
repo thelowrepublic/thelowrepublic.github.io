@@ -39,7 +39,7 @@ Four days before Palpatine's killing, the Zabrak warlord [[Maul]] had been captu
 
 ### The armouries
 
-Twenty-one hundred trained Force-users went into the field for the Republic in 0 ABY. The [[The Nightborn|Nightborn]] number around six hundred. They are on average more skilled individually and they choose where and when to fight. And they will still lose a war of attrition by a wide margin. Everyone involved can do the arithmetic. The Shadow Collective's answer was not to make more Nightborn, but to stop needing them.
+Twenty-one hundred trained Force-users went into the field for the Republic in 0 ABY. The [[The Nightborn|Nightborn]] number around six hundred. They are on average more skilled individually and they choose where and when to fight. And they will still lose a war of attrition by a wide margin. So, the Shadow Collective's answer to this conundrum is to make the Nightborn not necessary for combating the Templars.
 
 A lightsaber will not go through beskar. A solid slug does not stop for a light-blade the way a blaster bolt does. Both facts are a thousand years old and both have been largely forgotten. The great armouries were sealed in the southern ruins of Mandalore, and the Mandalorians who might have opened them had spent forty years losing wars to one another. Gar Saxon's Death Watch fought over the southern half of Mandalore, which is the half that contains the most ruins, and had been working the old vaults without much spare time since 4 BBY.
 

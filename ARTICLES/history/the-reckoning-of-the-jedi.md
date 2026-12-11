@@ -35,7 +35,7 @@ Two years, and the most closely watched trial in Republic history. [[Mace Windu|
 
 ## The shrine, 18 BBY
 
-Digging beneath the [[Coruscant#The Jedi Temple|Jedi Temple]] turned up an ancient Sith shrine over which the Temple had been deliberately built. The Council chamber stood directly above it. The Order had a little over ten thousand members when the Clone Wars began, and close to two thousand of them died in the two wars. Five hundred Jedi resigned within eighteen months. The question that drove them out was not why the Order had failed to spot [[The Death of Palpatine|Sidious]]; that was already obvious. It was what the Order had been meditating on top of for a thousand years.
+Digging beneath the [[Coruscant#The Jedi Temple|Jedi Temple]] turned up an ancient Sith shrine over which the Temple had been deliberately built. The Council chamber stood directly above it. The Order had a little over ten thousand members when the Clone Wars began, and close to two thousand of them died in the two wars. Five hundred Jedi resigned within eighteen months.
 
 ## Demilitarisation, 16 BBY
 
@@ -49,7 +49,7 @@ As the Jedi left Coruscant, they left an open invitation for all clone veterans 
 
 ## The survivors
 
-Because [[The Kamino Findings#The contingency orders|Order 66]] was never sent, the Order kept a generation of senior masters who would have otherwise died within an hour of one another. [[Plo Koon]], [[Ki-Adi-Mundi]], [[Aayla Secura]], [[Shaak Ti]], [[Luminara Unduli]], [[Stass Allie]] and [[Ossus Order|Coleman Kcaj]] all came through the [[The Long War|Long War]]. The preserved knowledge and continuity of leadership made the Order's restructuring smoother than it could've otherwise been. None of it prevented what followed.
+Because [[The Kamino Findings#The contingency orders|Order 66]] was never sent, the Order kept a generation of senior masters who would have otherwise died within an hour of one another. [[Plo Koon]], [[Ki-Adi-Mundi]], [[Aayla Secura]], [[Shaak Ti]], [[Luminara Unduli]], [[Stass Allie]] and [[Ossus Order|Coleman Kcaj]] all came through the [[The Long War|Long War]]. The preserved knowledge and continuity of leadership made the Order's restructuring smoother than it could've otherwise been.
 
 ## The schism, 14–8 BBY
 

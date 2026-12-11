@@ -60,7 +60,7 @@ Several colleagues privately blame him for a share of [[The Battle of Yavin#The 
 
 Members of the [[Order of Voss]] have turned up at four recorded incidents in Republic space since 3 BBY and at least two in [[The Shadow Collective|Shadow Collective]] territory. The Voss have refused contact with both, consistently and without hostility. Republic Intelligence keeps a thin file. The [[Ossus Order|Ossus Council]] knows they exist, has made three approaches, and has been politely turned down three times.
 
-Inside [[The Secessions#Quelii and Gordian Reach, 2 ABY|Quelii]]'s borders the Collective's conduct has been immaculate. No extortion, no seizures, no unexplained deaths. Republic Intelligence has spent two years looking for one clean incident of Collective aggression against the Republic inside Quelii and has not produced one. Outside those borders the syndicate has done all of it, constantly, rampaging through thousands of systems.
+Inside [[The Secessions#Quelii and Gordian Reach, 2 ABY|Quelii]]'s borders the Collective's conduct has been immaculate. Republic Intelligence has spent two years looking for one clean incident of Collective aggression against the Republic inside Quelii and has not produced one. Outside those borders the syndicate has done all of it, constantly, rampaging through thousands of systems.
 
 Republic Intelligence rates [[Nadi Orl]], the Collective's chief of accounts, the highest-value target in the organisation. [[Barriss Offee]] instructs the Nightborn's Jedi defectors and wrote its doctrine. Republic Intelligence considers her the most influential person in the organisation.
 
