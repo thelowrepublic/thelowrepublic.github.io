@@ -10,7 +10,7 @@ tags:
   affiliation: [Greater Seswenna Union]
   period: [Long War, 15 BBY–0 ABY, Shadow War]
   region: [Outer Rim]
-redirects: [Grand Union Army, Union Army, "First Marshal#The only force on the ground", "Union armour#The armour"]
+redirects: [Grand Union Army, Union Army, "First Marshal#The only force on the ground", "Union armour#The armour", "Wardens#The armour", "Union Wardens#The armour", "Elite Guard#The armour"]
 infobox:
   image: "the-grand-union-army.jpg"
   image_caption: ""
@@ -45,11 +45,11 @@ The units are those of the [[The Republic Corps#Ranks and colours|Corps]]: a squ
 
 The Union did not keep the blue uniforms of the [[The Republic Corps|Corps]]. Its soldiers wear white plates over a black bodyglove. The design began as a prototype third pattern of [[Clones|clone]] armour. It was in field trials with the Outland Command when the clone contract was cancelled in 17 BBY, and the local garrisons simply decided to keep it instead of sending it back to Republic armouries. Seswenna's engineers then spent ten years improving it in secret, and preparing the factories with proper blueprints. The new and improved Union Commando armour went into full production the same month that the Union was declared, in 1 ABY. Armour and weapons are identical throughout the army, with any kind of personalisation being against the army's strict policy. The only thing that tells one Union soldier from another is a small badge printed on both the chest plate and back-plate, which details a soldier's rank and identification number. Every single Union soldier is intensively trained to be able to read that identification in a split-second, even in minimal visibility conditions. 
 
-The one exception to the uniform is the Elite Guard, which protects the Union's highest officials. Its members wear all-black cortosis-weave armour with a cape, and carry beskar spears. They are suspected of being Force-sensitive to some degree.
+The one exception to the uniform is the Wardens, who protect the Union's highest officials and are sent against the gravest threats to the Union. They wear all-black cortosis-weave armour with a cape, and carry beskar spears. They are suspected of being Force-sensitive to some degree.
 
 ```image
 image: "the-grand-union-army-elite-guard.jpg"
-image_caption: "Union Elite Guard"
+image_caption: "Union Warden"
 artwork_author: "Emre Yasar"
 artwork_author_link: "https://www.artstation.com/emreyasardesign"
 ```
