@@ -10,7 +10,7 @@ tags:
   affiliation: [Greater Seswenna Union]
   period: [15 BBY–0 ABY, Shadow War]
   region: [Wild Space, Outer Rim]
-redirects: [Mitth'raw'nuruodo, Grand Admiral Thrawn]
+redirects: [Mitth'raw'nuruodo, Grand Admiral Thrawn, "Thrawn Initiative#The Thrawn Initiative"]
 infobox:
   image: "thrawn.jpg"
   image_caption: ""
@@ -29,6 +29,12 @@ infobox:
 ## Wild Space, 14 BBY
 
 Thrawn was found adrift in [[Galactic regions#Wild Space|Wild Space]] by an Outland Command survey in 14 BBY. Recruited by [[Wilhuff Tarkin|Tarkin]], he quickly became his protégé.
+
+## The Thrawn Initiative
+
+The Thrawn Initiative is the [[The Greater Seswenna Union|Union]]'s institute for research and exploration, led by Thrawn. It was founded in 9 BBY on his proposal and paid for out of Seswenna's sector funds. On paper it was a research auxiliary of the [[The Republic Corps|Republic Corps]], but it was headquartered on [[Eriadu]] and had little contact with the rest of the Republic. Its task was to find unconventional civic and military assets, work out how to use them, and give Seswenna an edge of its own. It also gave [[Wilhuff Tarkin|Tarkin]] a force he could use in Seswenna and beyond, while he was officially only a civilian governor.
+
+Since the secession it has been a full government institution with the same task. As a military body it outranks the civilian ministries, and in many matters it carries more weight than they do. Its explorers, scientists and engineers take on projects too eccentric or uncertain for the Union's main industries. Most of its projects stay secret until they are ready for wider use, as the [[The Grand Union Army#The armour|Wardens]] were. Its cultural research division, Thrawn's own pet project, does exactly what it says it does. Working for it is one of the few ways a Union citizen can freely study other cultures and information beyond the censored Union datastreams.
 
 ## In 2 ABY
 

@@ -34,7 +34,7 @@ The new [[The Galactic Republic#The Investigative Office|Investigative Office]] 
 
 ## In 2 ABY
 
-Krennic is the director of advanced projects for the Greater Seswenna Union. His work now is moving kalkite through Republic customs or finding something to replace it.
+Krennic is the director of advanced projects for the [[Thrawn#The Thrawn Initiative|Thrawn Initiative]]. His work now is moving kalkite through Republic customs or finding something to replace it.
 
 ## See also
 

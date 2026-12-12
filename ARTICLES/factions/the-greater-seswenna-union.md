@@ -65,6 +65,12 @@ artwork_author: "Jesus Blones"
 artwork_author_link: "https://www.artstation.com/jesusblones"
 ```
 
+## The Thrawn Initiative
+
+*Main article: [[Thrawn#The Thrawn Initiative]]*
+
+In 9 BBY [[Thrawn]] proposed a programme of research and exploration to [[Wilhuff Tarkin|Tarkin]], by then governor of Seswenna. The Thrawn Initiative was paid for out of Seswenna's sector funds and registered as a research auxiliary of the [[The Republic Corps|Republic Corps]], with its headquarters on [[Eriadu]]. Its task was to find unconventional civic and military assets and work out how to use them, and it gave Tarkin a force he could use beyond his powers as a civilian governor. Since the secession it has been a full institution of the Union government, outranking the civilian ministries, and Thrawn still leads it. Most of its projects stay secret until they are ready. Its cultural research division is his own pet project, and one of the few places where a Union citizen can freely study other cultures.
+
 ## Life in the Union
 
 The Union has held no election since 1 ABY. Tarkin's title of Governor-General was conferred by the eight sector assemblies, which still meet twice a year and have not yet voted against anything put before them. Of the twenty-three Seswenna delegates who voted against secession, none still holds office. Only four are known to have reached Republic space.
