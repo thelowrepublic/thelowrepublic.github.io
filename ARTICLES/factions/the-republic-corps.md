@@ -80,7 +80,7 @@ Ranks are marked as increasingly elaborate white markings on the armour. The fan
 
 Field command has four ranks: commando, sergeant, captain and marshal. A marshal commands the garrison of one sector. Above the marshals sit the generals, who answer to the civilian ministry and do not take the field, although that was not always the case.
 
-Ten commandos make a squad, led by a sergeant. A hundred sergeants and their squads make a squadron, led by a captain, and ten squadrons make a division, led by a marshal. A marshal therefore leads a small army of about ten thousand troops, and the Corps has about eight hundred of them. Every rank up to and including marshal is an active combatant. Everything above that chain of command is left to the generals, who do not fight and can each command several divisions at once, as many as a conflict requires.
+Ten commandos make a squad, led by a sergeant. A hundred sergeants and their squads make a squadron, led by a captain, and ten squadrons make a division, led by a marshal. A marshal therefore leads a small army of about ten thousand troops. Every rank up to and including marshal is an active combatant. Everything above that chain of command is left to the generals, who do not fight and can each command several divisions at once, as many as a conflict requires.
 
 ```image
 image: "the-republic-corps-marshal.jpg"
